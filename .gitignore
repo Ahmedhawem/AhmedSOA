@@ -10,7 +10,9 @@ target/
 
 # Git nested old project
 PawCare/
-
+!stitch_pawcare_veterinary_platform_frontend/
+!stitch_pawcare_veterinary_platform_frontend/pawcare/
+!stitch_pawcare_veterinary_platform_frontend/pawcare/DESIGN.md
 # Secrets and credentials
 .env
 .env.*

@@ -1,0 +1,1004 @@
+<!DOCTYPE html><html lang="en" data-pawcare-palette="deep"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><title>PawCare</title><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><link rel="stylesheet" href="../../assets/pawcare-tailwind.css"/></head><body class="bg-background font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(32,47,70,0.06)]"><div class="h-20 max-w-[1280px] mx-auto px-margin flex items-center justify-between"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm" data-path="find-pets" href="#"><img alt="Modern, friendly, and trustworthy vector-style logo for 'PawCare', a digital veterinary and pet-care platform. Combine a stylized paw print with a heart or subtle veterinary medical cross inside the main pad. Use Vibrant Teal (#087F8C) as the primary mark color, Coral (#FF6B6B) for the heart accent, and Midnight Navy (#202F46) for clean, rounded geometric typography. Clean white background, flat vector aesthetic, high contrast, no clutter.. Design context: - Primary color: #087f8c - Font: plusJakartaSans - Mode: light - Roundness: rounded-full . The logo should be visually consistent with these brand tokens." class="h-8 w-auto object-contain" src="../../assets/pawcare-logo.png"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">PawCare</span></a><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-primary font-label-lg font-bold"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="find-pets" href="#">Find Pets</a><a aria-current="page" class="transition-colors text-primary font-label-lg font-bold" data-path="lost-and-found-portal" href="#">Lost &amp; Found</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="clinics-directory" href="#">Clinics</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="about-us" href="#">About</a></nav></div><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center justify-center h-10 px-space-md rounded-full bg-secondary-container text-on-secondary font-label-lg text-label-lg shadow-[0_2px_8px_rgba(174,47,52,0.18)] hover:bg-secondary transition-colors" data-path="report-pet" href="#" onclick="openReportModal(); return false;">Report Lost/Found</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-background min-h-screen"><div class="flex flex-col w-full">
+<!-- Simulation Persistent Banner -->
+<div class="w-full bg-surface-container-high py-space-xs px-space-md shadow-sm">
+<div class="max-w-[1280px] mx-auto flex items-center justify-between gap-space-sm text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-space-xs truncate">
+<span class="inline-block w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+<span class="font-bold text-secondary tracking-wider">DEMO SIMULATION • DEMO-CLINIC-005</span>
+<span class="hidden md:inline">— Public Lost &amp; Found Community Hub. All community listings represent fictional simulation prototypes.</span>
+</div>
+<div class="flex items-center gap-space-xs shrink-0 font-body-sm text-body-sm text-primary font-semibold">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Simulated date: Friday, Nov 20, 2026</span>
+</div>
+</div>
+</div>
+<div class="max-w-[1280px] w-full mx-auto px-margin py-space-lg flex flex-col gap-space-xl">
+<!-- Hero / Top Action Canvas with Tonal Depth -->
+<div class="relative overflow-hidden rounded-lg bg-surface-container-lowest p-space-lg md:p-space-xl shadow-md">
+<div class="absolute -right-16 -top-16 w-80 h-80 rounded-full bg-primary/5 blur-3xl pointer-events-none"></div>
+<div class="absolute right-32 bottom-0 w-64 h-64 rounded-full bg-secondary-container/10 blur-2xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-space-lg">
+<div class="max-w-2xl space-y-space-xs">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-primary-fixed/30 text-on-primary-fixed-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">radar</span>
+<span>Real-time Animal Reunion Network • 18 Active Cases</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            Pine Valley Community <span class="text-primary">Pet Recovery</span> Portal
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            Coordinate with neighborhood pet parents, verified shelters, and 24/7 veterinary stations to bring loved companions home safely.
+          </p>
+</div>
+<!-- View Switcher & Primary Action Pill -->
+<div class="flex flex-wrap items-center gap-space-sm shrink-0">
+<div class="bg-surface-container-low p-1.5 rounded-full flex items-center shadow-sm">
+<button class="flex items-center gap-space-xs px-space-md py-2 rounded-full font-label-lg text-label-lg transition-all bg-primary text-on-primary shadow-sm" id="viewListingsBtn" onclick="switchMainView('listings')">
+<span class="material-symbols-outlined text-[18px]">grid_view</span>
+<span>Community Hub</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-md py-2 rounded-full font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface" id="viewReportBtn" onclick="openReportModal()">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>Submit Alert</span>
+</button>
+</div>
+<button class="inline-flex items-center gap-space-xs h-11 px-space-lg rounded-full bg-secondary-container text-on-secondary font-label-lg text-label-lg shadow-md hover:bg-secondary transition-all transform hover:-translate-y-0.5" onclick="openReportModal()">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span>Report Lost / Found</span>
+</button>
+</div>
+</div>
+</div>
+<!-- VIEW 1: COMMUNITY LISTINGS & DIRECTORY -->
+<section class="flex flex-col gap-space-lg transition-opacity duration-300" id="viewListingsContainer">
+<!-- Search & Smart Filter Control Bar -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm flex flex-col md:flex-row gap-space-md items-stretch md:items-center justify-between">
+<!-- Search Input -->
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-space-md top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full pl-11 pr-space-md py-3 rounded-full bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest transition-all" id="searchInput" oninput="handleSearch(this.value)" placeholder="Search by pet name, microchip, markings, or neighborhood..." type="text">
+</div>
+<!-- Filter Chips -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1 md:pb-0 scrollbar-none shrink-0">
+<button class="filter-chip active-filter px-space-md py-2 rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm transition-all whitespace-nowrap" onclick="setFilter('all', this)">
+            All Listings (18)
+          </button>
+<button class="filter-chip px-space-md py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all whitespace-nowrap" onclick="setFilter('lost', this)">
+            Lost Pets (11)
+          </button>
+<button class="filter-chip px-space-md py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all whitespace-nowrap" onclick="setFilter('found', this)">
+            Found Animals (7)
+          </button>
+<button class="filter-chip px-space-md py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all whitespace-nowrap" onclick="setFilter('cat', this)">
+            Cats
+          </button>
+<button class="filter-chip px-space-md py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all whitespace-nowrap" onclick="setFilter('dog', this)">
+            Dogs
+          </button>
+<button class="filter-chip px-space-md py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all whitespace-nowrap" onclick="setFilter('recent', this)">
+            Recent (24h)
+          </button>
+</div>
+</div>
+<!-- Quick Alert Notice Banner -->
+<div class="rounded-lg bg-primary-fixed/20 p-space-md flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[24px]">campaign</span>
+</div>
+<div>
+<p class="font-title-lg text-title-lg text-on-surface">Lost or Found a Companion in Pine Valley?</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Submit an alert in under 2 minutes to immediately alert 6 local veterinary clinics and 140+ registered neighborhood guardians.</p>
+</div>
+</div>
+<button class="px-space-md py-2 rounded-full bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-all whitespace-nowrap shadow-sm shrink-0" onclick="openReportModal()">
+          + Report Lost / Found Animal
+        </button>
+</div>
+<!-- Main Directory Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg" id="listingGrid">
+<!-- Card 1: LOST: Mochi -->
+<div class="pet-card group bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-xl cursor-pointer" data-category="lost cat recent" onclick="openPetDrawer('mochi')">
+<div>
+<div class="relative w-full h-52 rounded-DEFAULT overflow-hidden mb-space-sm bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sweet female Calico cat with vibrant patches of orange, black, and crisp white fur sitting gently near a lush suburban garden pathway. Daylight with soft warm sun flare, cinematic close-up veterinary photography, teal collar accent visible." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt0ZeKfXzydWnLC6csFB720BXsblzmKbTTex2YU3_Orn-CQavRjw0qcZ0EIeNjhPIrfk6rEqdETo48Apd1WMqJr2YNaw_j2CaBzS436CQFlsT3QJ6wUKx0R-buF5VbxWVCSN7ecNdaD2ckXJXyLtStE8CXuU20gL3GwYxfMsM1R1mN-T9BbZlqKex-iWT01WyAp476kFVl2bQcY2EZQz4bWT_Zt5j2_MRPZcj3a3c">
+<div class="absolute top-2 left-2 flex flex-col gap-1">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary font-label-sm text-label-sm font-bold shadow-sm">
+                  LOST • ACTIVE
+                </span>
+<span class="px-2.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm shadow-sm">
+                  $250 REWARD
+                </span>
+</div>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-on-surface/70 text-surface font-label-sm text-label-sm backdrop-blur-sm">
+                Tag #LF-8821
+              </span>
+</div>
+<div class="flex items-baseline justify-between mb-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Mochi</h3>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">2 days ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-sm">Calico Cat • Female • 3 yrs</p>
+<div class="space-y-1.5 mb-space-md text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+<span class="truncate">Pine Valley Park, North Ridge trail</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">sell</span>
+<span class="truncate">Teal break-away collar with bell</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm bg-surface-container-low -mx-space-md -mb-space-md p-space-md rounded-b-lg flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">verified_user</span> Relay Guarded
+            </span>
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:translate-x-1 transition-transform flex items-center">
+              Inspect Case <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</span>
+</div>
+</div>
+<!-- Card 2: FOUND: Gentle Golden Retriever -->
+<div class="pet-card group bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-xl cursor-pointer" data-category="found dog recent" onclick="openPetDrawer('golden')">
+<div>
+<div class="relative w-full h-52 rounded-DEFAULT overflow-hidden mb-space-sm bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A friendly, mature Golden Retriever dog with a gentle expression and honey-golden coat resting indoors on a clean soft mat in a modern veterinary clinic lobby. Natural soft lighting, teal and warm wood tones in background, calm and healthy appearance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUcJlqTaFYdkkjIp-aRnpq7tWPOs_BH-2JGX4UgLTICaqO1pZNkCGARt4g0ipKa3TphmhNn2GC4DsXMnOc3CGcFUlH2MwmM_ZTYtqmnV4Yan-DiB-DVUVFhBlhGBH3qGcCRRDg80kpII8OsYIi85xqTmmzDeHn2RQrDKdGwnYBcBDjV12jIgYmvjL89fR6ELZhkXuHkRtNH0kHUzZipbjx6PyYSCf-l7YVfiA-XtY">
+<div class="absolute top-2 left-2 flex flex-col gap-1">
+<span class="px-2.5 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-bold shadow-sm">
+                  FOUND • IN SHELTER
+                </span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm shadow-sm">
+                  SAFE &amp; HOUSED
+                </span>
+</div>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-on-surface/70 text-surface font-label-sm text-label-sm backdrop-blur-sm">
+                Tag #LF-8822
+              </span>
+</div>
+<div class="flex items-baseline justify-between mb-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Gentle Golden</h3>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Today (5h ago)</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-sm">Golden Retriever • Male • Adult</p>
+<div class="space-y-1.5 mb-space-md text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+<span class="truncate">Elmwood Ave &amp; 4th Street corner</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">medical_services</span>
+<span class="truncate">Scanned at Pine Valley Clinic</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm bg-surface-container-low -mx-space-md -mb-space-md p-space-md rounded-b-lg flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">qr_code_scanner</span> Chip Scanned
+            </span>
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:translate-x-1 transition-transform flex items-center">
+              Inspect Case <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</span>
+</div>
+</div>
+<!-- Card 3: LOST: Jasper -->
+<div class="pet-card group bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-xl cursor-pointer" data-category="lost cat recent" onclick="openPetDrawer('jasper')">
+<div>
+<div class="relative w-full h-52 rounded-DEFAULT overflow-hidden mb-space-sm bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sleek tuxedo cat with striking black and white coat markings, green eyes, and white paws sitting cautiously on a wooden deck railing. Soft evening ambient light, sharp detailed animal portrait with clean background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaZo5qG6L9ayXNbbNoZZC--ZfUj6wfnbBnQr2PbJWIr2SesOFd0H_DKlYGuZuwMKzC73h41M28LiNxT6ikkEMg7G7mX1Bs6--NOhSpa33v6HZsHu2ZI0VvVgAyAootYhetJA6lLafqwY8ZBv4BOFJCrqDlxcok480Rg63gTICQMY7wCxaLIwvNMtno5Ps2hGfMxr_kd9DSqJsx9-gK01j5N7rxDvE-x_zyvpCjn4w">
+<div class="absolute top-2 left-2 flex flex-col gap-1">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary font-label-sm text-label-sm font-bold shadow-sm">
+                  LOST • RECENT
+                </span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm shadow-sm">
+                  CHIPPED
+                </span>
+</div>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-on-surface/70 text-surface font-label-sm text-label-sm backdrop-blur-sm">
+                Tag #LF-8823
+              </span>
+</div>
+<div class="flex items-baseline justify-between mb-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Jasper</h3>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">14 hours ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-sm">Tuxedo Cat • Male • 4 yrs</p>
+<div class="space-y-1.5 mb-space-md text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+<span class="truncate">Oakridge Heights cul-de-sac</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">fingerprint</span>
+<span class="truncate">Microchip: #985-1410-0097</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm bg-surface-container-low -mx-space-md -mb-space-md p-space-md rounded-b-lg flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">notifications_active</span> Urgent Alert
+            </span>
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:translate-x-1 transition-transform flex items-center">
+              Inspect Case <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</span>
+</div>
+</div>
+<!-- Card 4: FOUND: Young Tabby Kitten -->
+<div class="pet-card group bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-xl cursor-pointer" data-category="found cat" onclick="openPetDrawer('tabby')">
+<div>
+<div class="relative w-full h-52 rounded-DEFAULT overflow-hidden mb-space-sm bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An adorable small brown striped tabby kitten with bright curious hazel eyes being gently held in a soft pastel teal blanket inside a veterinary examination clinic room. Clean sterile yet friendly setting, macro pet portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjmvLVHdkYc8kYQIW3m1Czj_8F5qAK6NW_TwkVFfE_CRGBBT5t0uY94C_-fYwLIckxLD-e9UsHONZhtHdykKiJ1BDrhotkXam14n7Tb83Ki-cvFtnMrg6X-k397TyMUiurPPbejlJBBfydUsihznUsz-V-cWIhKpn5E1S4tzVu_IiilAiYlY5mINjRB7qutVOBOnr567IWGa20omO4-N4z8IsnXL1SzdjMb2cz8R8">
+<div class="absolute top-2 left-2 flex flex-col gap-1">
+<span class="px-2.5 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-bold shadow-sm">
+                  FOUND • CLINIC CARE
+                </span>
+<span class="px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm shadow-sm">
+                  EXAM IN PROGRESS
+                </span>
+</div>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-on-surface/70 text-surface font-label-sm text-label-sm backdrop-blur-sm">
+                Tag #LF-8824
+              </span>
+</div>
+<div class="flex items-baseline justify-between mb-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Tabby Kitten</h3>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Yesterday</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-sm">Domestic Shorthair • ~3-4 mos</p>
+<div class="space-y-1.5 mb-space-md text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+<span class="truncate">Oakridge Shopping Center lot</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">local_hospital</span>
+<span class="truncate">Under observation at Central Vet</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm bg-surface-container-low -mx-space-md -mb-space-md p-space-md rounded-b-lg flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">health_and_safety</span> Safe in Clinic
+            </span>
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:translate-x-1 transition-transform flex items-center">
+              Inspect Case <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Community Map / Live Sightings Hub -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md flex flex-col gap-space-md">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Pine Valley Incident Heatmap</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Live coordinated geographic pins for active search circles and partner shelter intake stations.</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-1 text-label-sm font-label-sm text-secondary font-bold">
+<span class="w-3 h-3 rounded-full bg-secondary-container"></span> Lost Alert (11)
+            </span>
+<span class="inline-flex items-center gap-1 text-label-sm font-label-sm text-primary font-bold">
+<span class="w-3 h-3 rounded-full bg-primary-container"></span> Found Shelter (7)
+            </span>
+</div>
+</div>
+<div class="w-full h-80 rounded-DEFAULT bg-cover bg-center shadow-inner relative overflow-hidden flex items-end p-space-md" data-location="Pine Valley Central, California" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCsVmYgndlTZlG2uWgsmV1Z-j3oswy_rlHnWNtLfKtas99QePqL4EqnbvkEcxfOO8QsY9A6VuD92nJ5QnLXGASKpy936hLrl9iIhOUbZF6GX7jzngxLqr-Id_z67dbduaNfj5E9S71-aK58ds5F0D2rBnvdrkstGUNZtpA9pWoygVZiLOaYQJFsRcgysg-2z6B6LM4ZLbQ07H4Ec5GYabVp67pdIOpLIFskKXykXck')">
+<div class="bg-surface-container-lowest/90 backdrop-blur-md p-space-sm rounded-DEFAULT shadow-md max-w-md">
+<p class="font-label-md text-label-md text-primary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">my_location</span> Pine Valley Central Grid
+            </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">4 veterinary triage kiosks actively monitoring automated microchip lookup scanners in this perimeter.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- VIEW 2: REPORT LOST OR FOUND ANIMAL INTAKE WIZARD -->
+<section class="hidden flex-col gap-space-lg transition-opacity duration-300" id="viewReportContainer">
+<!-- Stepper / Form Header -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+<div>
+<button class="inline-flex items-center gap-1 font-label-md text-label-md text-primary hover:underline mb-1" onclick="switchMainView('listings')">
+<span class="material-symbols-outlined text-[16px]">arrow_back</span> Back to Community Hub
+          </button>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Community Animal Incident Intake</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Every alert instantly syndicates across member veterinary practices, microchip databases, and local patrol alerts.</p>
+</div>
+<!-- Incident Type Radio Selector -->
+<div class="bg-surface-container-low p-1.5 rounded-full flex items-center shadow-inner w-full md:w-auto">
+<button class="flex-1 md:flex-initial flex items-center justify-center gap-space-xs px-space-lg py-2.5 rounded-full font-label-lg text-label-lg transition-all bg-secondary-container text-on-secondary shadow-md font-bold" id="typeLostBtn" onclick="selectReportType('lost')">
+<span class="material-symbols-outlined text-[18px]">search</span>
+<span>I LOST MY PET</span>
+</button>
+<button class="flex-1 md:flex-initial flex items-center justify-center gap-space-xs px-space-lg py-2.5 rounded-full font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface font-medium" id="typeFoundBtn" onclick="selectReportType('found')">
+<span class="material-symbols-outlined text-[18px]">pets</span>
+<span>I FOUND AN ANIMAL</span>
+</button>
+</div>
+</div>
+<!-- Main Form Wrapper -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-lg">
+<!-- Left 2 Cols: Form Content -->
+<div class="lg:col-span-2 space-y-space-lg">
+<!-- Step 1: Pet Physical Profile -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md space-y-space-md">
+<div class="flex items-center gap-space-sm pb-space-sm border-b-0">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-label-md">1</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Pet Profile &amp; Identifiers</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="space-y-1">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold" id="petNameLabel">Pet Name *</label>
+<input class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all" id="inputPetName" placeholder="e.g., Milo or Barnaby" type="text">
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="petNameHint">If known or responding to specific call names.</p>
+</div>
+<div class="space-y-1">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold">Species • Family *</label>
+<div class="grid grid-cols-3 gap-space-xs">
+<button class="species-btn active-species py-2.5 rounded-DEFAULT font-label-md text-label-md bg-primary text-on-primary font-bold shadow-sm transition-all flex items-center justify-center gap-1" onclick="setSpecies('cat', this)" type="button">
+<span>🐱 Cat</span>
+</button>
+<button class="species-btn py-2.5 rounded-DEFAULT font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all flex items-center justify-center gap-1" onclick="setSpecies('dog', this)" type="button">
+<span>🐶 Dog</span>
+</button>
+<button class="species-btn py-2.5 rounded-DEFAULT font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all flex items-center justify-center gap-1" onclick="setSpecies('other', this)" type="button">
+<span>🐰 Other</span>
+</button>
+</div>
+</div>
+<div class="space-y-1">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold">Breed or Physical Likeness</label>
+<input class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all" id="inputBreed" placeholder="e.g. Calico, Golden Mix, Siamese" type="text">
+</div>
+<div class="space-y-1">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold">Primary Fur / Coat Colors</label>
+<input class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all" id="inputCoatColor" placeholder="e.g. Cream and Ginger patches" type="text">
+</div>
+<div class="md:col-span-2 space-y-1">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold">Collar, Microchip &amp; Distinctive Markings</label>
+<textarea class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all" id="inputMarkings" placeholder="Describe collar color, tags, distinct white chest patch, clipped left ear tip, microchip ID # (if known)..." rows="3"></textarea>
+</div>
+</div>
+</div>
+<!-- Step 2: Incident Location & Timing -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md space-y-space-md">
+<div class="flex items-center gap-space-sm pb-space-sm">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-label-md">2</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Incident Details &amp; Area Pin</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="space-y-1">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold" id="dateIncidentLabel">Date &amp; Estimated Time *</label>
+<input class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all" type="datetime-local" value="2026-11-20T10:30">
+</div>
+<div class="space-y-1">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold">Pine Valley District / Neighborhood *</label>
+<select class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all">
+<option>Pine Valley Park &amp; North Ridge</option>
+<option>Elmwood Corridor</option>
+<option>Oakridge Shopping District</option>
+<option>Highland Valley Estates</option>
+<option>Riverbed Greenbelt Reserve</option>
+</select>
+</div>
+<div class="md:col-span-2 space-y-1">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold">Specific Street Address or Cross-streets</label>
+<input class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all" placeholder="e.g. Near corner of Elmwood Ave and 4th St, by the bakery" type="text">
+</div>
+<div class="md:col-span-2 space-y-1">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold">Circumstances / Behavioral Observations</label>
+<textarea class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all" placeholder="e.g. Slipped collar during delivery truck noise; extremely gentle but timid; will approach for treats..." rows="2"></textarea>
+</div>
+</div>
+</div>
+<!-- Step 3: Photo Upload Dropzone Prototype -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md space-y-space-md">
+<div class="flex items-center gap-space-sm pb-space-sm">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-label-md">3</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Photographic Evidence</h3>
+</div>
+<div class="rounded-DEFAULT p-space-lg bg-surface-container-low/60 hover:bg-surface-container-low transition-colors text-center cursor-pointer flex flex-col items-center justify-center gap-space-xs" id="dropzoneBox" onclick="simulateUpload()">
+<div class="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center text-primary mb-1">
+<span class="material-symbols-outlined text-[32px]">add_a_photo</span>
+</div>
+<p class="font-title-lg text-title-lg text-on-surface">Drag &amp; drop pet photo here, or <span class="text-primary underline">browse device</span></p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Clear eye level photos significantly increase automated clinic recognition matches. JPG, PNG up to 15MB.</p>
+<!-- Mock preview indicator -->
+<div class="hidden mt-space-sm items-center gap-space-sm p-2 rounded-full bg-surface-container-highest px-space-md text-primary font-label-sm text-label-sm" id="uploadPreviewIndicator">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span>photo-highres-pet-profile-2026.jpg attached (1.8 MB)</span>
+</div>
+</div>
+</div>
+<!-- Step 4: Reporter & Intermediary Protection -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md space-y-space-md">
+<div class="flex items-center gap-space-sm pb-space-sm">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-label-md">4</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Guardian / Finder Contact Setup</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="space-y-1">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold">Your Full Name *</label>
+<input class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all" type="text" value="Dr. Eleanor Vance">
+</div>
+<div class="space-y-1">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold">Phone Number *</label>
+<input class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all" type="tel" value="(555) 729-2819">
+</div>
+<div class="space-y-1">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold">Email Address *</label>
+<input class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all" type="email" value="e.vance@pinevalleyvet.org">
+</div>
+<div class="space-y-1">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold">Preferred Relay Method</label>
+<select class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all">
+<option selected="">PawCare Anonymous Relay (Recommended)</option>
+<option>Direct Phone &amp; SMS</option>
+<option>Clinic Reception Intermediary Only</option>
+</select>
+</div>
+</div>
+<!-- Privacy Guarantee Callout -->
+<div class="p-space-md rounded-DEFAULT bg-primary-fixed/20 flex items-start gap-space-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[22px] shrink-0 mt-0.5">verified_user</span>
+<div class="space-y-0.5">
+<p class="font-label-lg text-label-lg font-bold text-primary">PawCare Intermediary Privacy Guarantee</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Your personal phone and email remain private. Community members and searchers communicate via encrypted intermediary SMS/Voice relays to protect guardian safety and avoid scam solicitations.</p>
+</div>
+</div>
+<!-- Action Submissions -->
+<div class="pt-space-md flex flex-col sm:flex-row items-center justify-end gap-space-md">
+<button class="w-full sm:w-auto px-space-lg py-3 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface bg-surface-container-low hover:bg-surface-container transition-all" onclick="switchMainView('listings')" type="button">
+                Cancel • Discard
+              </button>
+<button class="w-full sm:w-auto px-space-xl py-3 rounded-full bg-primary text-on-primary font-label-lg text-label-lg font-bold shadow-lg hover:bg-primary-container transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-space-xs" onclick="submitSimulationForm()" type="button">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span>Publish Community Alert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Right 1 Col: Checklist & Clinic Network Sidecard -->
+<div class="space-y-space-lg">
+<!-- Immediate Action Checklist -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md space-y-space-md">
+<h4 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[22px]">emergency</span>
+<span>First 60 Minutes Protocol</span>
+</h4>
+<ul class="space-y-space-sm font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span>Check immediate perimeter (decks, crawlspaces, open garages within 300ft).</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span>Place unwashed blanket or clothing with familiar scent outside home entrance.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span>Alert your microchip vendor registry (24Petwatch, HomeAgain, AKC Reunite).</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span>Our system automatically transmits this docket to 6 partner clinics upon submission.</span>
+</li>
+</ul>
+</div>
+<!-- Network Clinics on Active Duty -->
+<div class="bg-surface-container-low rounded-lg p-space-lg shadow-sm space-y-space-sm">
+<p class="font-label-md text-label-md text-primary font-bold">24/7 Verified Microchip Scanner Triage</p>
+<div class="space-y-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="bg-surface-container-lowest p-space-sm rounded-DEFAULT shadow-sm flex items-center justify-between">
+<div>
+<p class="font-semibold text-on-surface">Pine Valley Animal Emergency</p>
+<p class="text-[11px]">0.8 mi away • Open 24h</p>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm">Active Hub</span>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-DEFAULT shadow-sm flex items-center justify-between">
+<div>
+<p class="font-semibold text-on-surface">Oakridge Veterinary Hospital</p>
+<p class="text-[11px]">1.9 mi away • Open till 10 PM</p>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm">Active Hub</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- INSPECTION MODAL / DETAILS DRAWER -->
+<div id="reportPetModal" class="fixed inset-0 z-50 bg-inverse-surface/60 backdrop-blur-sm hidden items-center justify-center p-space-md overflow-y-auto"><div class="relative bg-surface-container-lowest max-w-2xl w-full rounded-lg shadow-2xl overflow-hidden my-auto animate-in fade-in zoom-in-95 duration-200 border border-outline-variant/30 flex flex-col max-h-[92vh]"><div class="p-space-md bg-surface-container-low border-b border-outline-variant/20 flex items-center justify-between shrink-0"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]">campaign</span></div><div><h2 class="font-headline-sm text-headline-sm text-on-surface leading-tight" id="modalMainTitle">Report Lost or Found Companion</h2><p class="font-body-sm text-body-sm text-on-surface-variant" id="modalStepSubtitle">Step 1 of 2: Animal &amp; Incident Details</p></div></div><button onclick="closeReportModal()" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors" aria-label="Close modal"><span class="material-symbols-outlined text-[20px]">close</span></button></div><div class="overflow-y-auto p-space-md md:p-space-lg space-y-space-md flex-1"><div id="modalStepForm" class="space-y-space-md"><div class="bg-surface-container-low p-1.5 rounded-full flex items-center shadow-inner"><button type="button" id="modalTypeLostBtn" onclick="setModalReportType('lost')" class="flex-1 flex items-center justify-center gap-space-xs py-2.5 rounded-full font-label-lg text-label-lg transition-all bg-secondary-container text-on-secondary shadow-md font-bold"><span class="material-symbols-outlined text-[18px]">search</span><span>Lost Pet</span></button><button type="button" id="modalTypeFoundBtn" onclick="setModalReportType('found')" class="flex-1 flex items-center justify-center gap-space-xs py-2.5 rounded-full font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface font-medium"><span class="material-symbols-outlined text-[18px]">pets</span><span>Found Animal</span></button></div><div id="modalTypeNotice" class="p-space-sm rounded-DEFAULT bg-secondary-container/10 border border-secondary-container/30 flex items-center gap-space-sm text-secondary font-label-md"><span class="material-symbols-outlined text-[20px] shrink-0">priority_high</span><span>Reporting a missing pet creates an urgent neighborhood alert across Pine Valley networks.</span></div><div class="space-y-space-sm"><p class="font-label-lg text-on-surface font-bold text-primary flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px]">pets</span> 1. Pet Profile</p><div class="grid grid-cols-1 md:grid-cols-2 gap-space-md"><div><label class="block font-label-md text-on-surface font-semibold mb-1" id="modalPetNameLabel">Pet Name <span class="text-error">*</span></label><input id="modalInputPetName" type="text" placeholder="e.g., Milo" class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md border border-outline-variant/30 focus:border-primary focus:outline-none transition-all"><p id="modalPetNameHint" class="text-[11px] text-on-surface-variant mt-1">Name the pet responds to.</p><p id="errPetName" class="hidden text-[11px] text-error font-semibold mt-0.5">Please enter the pet's name.</p></div><div><label class="block font-label-md text-on-surface font-semibold mb-1">Species <span class="text-error">*</span></label><div class="grid grid-cols-3 gap-space-xs"><button type="button" onclick="selectModalSpecies('cat', this)" class="modal-species-btn active-species py-2 rounded-DEFAULT font-label-md bg-primary text-on-primary font-bold shadow-sm transition-all text-center">🐱 Cat</button><button type="button" onclick="selectModalSpecies('dog', this)" class="modal-species-btn py-2 rounded-DEFAULT font-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all text-center">🐶 Dog</button><button type="button" onclick="selectModalSpecies('other', this)" class="modal-species-btn py-2 rounded-DEFAULT font-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all text-center">🐰 Other</button></div></div><div><label class="block font-label-md text-on-surface font-semibold mb-1">Breed Likeness <span class="text-error">*</span></label><input id="modalInputBreed" type="text" placeholder="e.g., Tabby mix, Golden Retriever" class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md border border-outline-variant/30 focus:border-primary focus:outline-none transition-all"><p id="errBreed" class="hidden text-[11px] text-error font-semibold mt-0.5">Please specify breed or likeness.</p></div><div><label class="block font-label-md text-on-surface font-semibold mb-1">Fur / Coat Color <span class="text-error">*</span></label><input id="modalInputColor" type="text" placeholder="e.g., Orange, White &amp; Black" class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md border border-outline-variant/30 focus:border-primary focus:outline-none transition-all"><p id="errColor" class="hidden text-[11px] text-error font-semibold mt-0.5">Please provide primary coat colors.</p></div><div class="md:col-span-2"><label class="block font-label-md text-on-surface font-semibold mb-1">Distinguishing Features (Collar, Tags, Microchip)</label><input id="modalInputFeatures" type="text" placeholder="e.g., Blue reflective collar with bell, chipped, left clipped ear" class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md border border-outline-variant/30 focus:border-primary focus:outline-none transition-all"></div></div></div><div class="space-y-space-sm pt-space-xs"><p class="font-label-lg text-on-surface font-bold text-primary flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px]">pin_drop</span> 2. Incident &amp; Location</p><div class="grid grid-cols-1 md:grid-cols-2 gap-space-md"><div><label class="block font-label-md text-on-surface font-semibold mb-1" id="modalDateLabel">Incident Date &amp; Time <span class="text-error">*</span></label><input id="modalInputDateTime" type="datetime-local" value="2026-11-20T14:00" class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md border border-outline-variant/30 focus:border-primary focus:outline-none transition-all"><p id="errDateTime" class="hidden text-[11px] text-error font-semibold mt-0.5">Please specify date and time.</p></div><div><label class="block font-label-md text-on-surface font-semibold mb-1">Pine Valley Neighborhood <span class="text-error">*</span></label><select id="modalSelectArea" class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md border border-outline-variant/30 focus:border-primary focus:outline-none transition-all"><option value="Pine Valley Park &amp; North Ridge">Pine Valley Park &amp; North Ridge</option><option value="Elmwood Corridor">Elmwood Corridor</option><option value="Oakridge Shopping District">Oakridge Shopping District</option><option value="Highland Valley Estates">Highland Valley Estates</option><option value="Riverbed Greenbelt Reserve">Riverbed Greenbelt Reserve</option></select></div><div class="md:col-span-2"><label class="block font-label-md text-on-surface font-semibold mb-1" id="modalLocationDescLabel">Specific Location / Landmark <span class="text-error">*</span></label><input id="modalInputLocation" type="text" placeholder="e.g., Near trail junction by North parking lot" class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md border border-outline-variant/30 focus:border-primary focus:outline-none transition-all"><p id="errLocation" class="hidden text-[11px] text-error font-semibold mt-0.5">Please specify cross-streets or landmarks.</p></div></div></div><div class="space-y-space-sm pt-space-xs"><p class="font-label-lg text-on-surface font-bold text-primary flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px]">image</span> 3. Photo Evidence</p><div onclick="triggerModalPhotoPick()" class="cursor-pointer rounded-DEFAULT p-space-md bg-surface-container-low border-2 border-dashed border-outline-variant/60 hover:border-primary text-center transition-all flex flex-col items-center justify-center gap-1"><div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">add_a_photo</span></div><p class="font-label-md text-on-surface font-semibold">Click to simulate uploading photo</p><p class="text-[11px] text-on-surface-variant">PNG, JPG up to 10MB</p><div id="modalPhotoPreviewPill" class="mt-1 inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-highest text-primary font-label-sm"><span class="material-symbols-outlined text-[16px]">check_circle</span><span id="modalPhotoFileName">attached-sighting-preview.jpg (Default)</span></div></div></div><div class="space-y-space-sm pt-space-xs"><p class="font-label-lg text-on-surface font-bold text-primary flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px]">contact_phone</span> 4. Reporter Information</p><div class="grid grid-cols-1 md:grid-cols-2 gap-space-md"><div><label class="block font-label-md text-on-surface font-semibold mb-1">Your Full Name <span class="text-error">*</span></label><input id="modalInputReporterName" type="text" value="Dr. Eleanor Vance" class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md border border-outline-variant/30 focus:border-primary focus:outline-none transition-all"><p id="errReporterName" class="hidden text-[11px] text-error font-semibold mt-0.5">Please provide your name.</p></div><div><label class="block font-label-md text-on-surface font-semibold mb-1">Contact Phone or Email <span class="text-error">*</span></label><input id="modalInputContact" type="text" value="(555) 729-2819" class="w-full px-space-md py-2.5 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md border border-outline-variant/30 focus:border-primary focus:outline-none transition-all"><p id="errContact" class="hidden text-[11px] text-error font-semibold mt-0.5">Please provide contact phone or email.</p></div></div><div class="p-space-sm rounded-DEFAULT bg-primary-fixed/20 text-on-surface text-body-sm flex items-start gap-space-xs"><span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">lock</span><p class="text-[12px] text-on-surface-variant"><span class="font-bold text-primary">Privacy Protection:</span> Your contact details are encrypted and will not be displayed publicly on the listing. Inquiries route through PawCare anonymized relay.</p></div></div></div><div id="modalStepReview" class="hidden space-y-space-md"><div class="bg-surface-container-low p-space-md rounded-DEFAULT space-y-space-sm"><div class="flex items-center justify-between pb-2 border-b border-outline-variant/20"><span id="reviewTypeBadge" class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary font-label-sm font-bold">LOST PET REPORT</span><span class="font-label-sm text-primary font-semibold flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">verified</span> Pre-submission Check</span></div><div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm text-body-sm"><p><span class="font-bold text-on-surface">Pet Name:</span> <span id="reviewPetName" class="text-on-surface-variant font-semibold">Milo</span></p><p><span class="font-bold text-on-surface">Species:</span> <span id="reviewSpecies" class="text-on-surface-variant">Cat</span></p><p><span class="font-bold text-on-surface">Breed &amp; Coat:</span> <span id="reviewBreedColor" class="text-on-surface-variant">Calico Mix (Orange, White)</span></p><p><span class="font-bold text-on-surface">Features:</span> <span id="reviewFeatures" class="text-on-surface-variant">None specified</span></p><p><span class="font-bold text-on-surface">Time / Area:</span> <span id="reviewTimeArea" class="text-on-surface-variant">Nov 20, 2026 • Pine Valley</span></p><p><span class="font-bold text-on-surface">Location:</span> <span id="reviewLocation" class="text-on-surface-variant">Near park trail</span></p><p class="md:col-span-2"><span class="font-bold text-on-surface">Reporter Contact:</span> <span id="reviewReporter" class="text-on-surface-variant">Dr. Eleanor Vance (Relay Encrypted)</span></p></div></div><div class="p-space-sm rounded-DEFAULT bg-primary-fixed/20 flex items-center gap-space-sm text-on-surface"><span class="material-symbols-outlined text-primary text-[22px] shrink-0">shield_check</span><p class="text-[12px] text-on-surface-variant"><span class="font-bold text-primary">Verified Broadcast:</span> Once submitted, this report will instantly propagate to 6 local clinics and generate a dedicated tag identifier.</p></div></div><div id="modalStepConfirmation" class="hidden space-y-space-md text-center py-space-sm"><div class="w-16 h-16 rounded-full bg-primary text-on-primary flex items-center justify-center mx-auto shadow-md"><span class="material-symbols-outlined text-[36px]">check_circle</span></div><div class="space-y-1"><span class="px-3 py-1 rounded-full bg-primary-fixed/30 text-on-primary-fixed-variant font-label-sm font-bold">PROTOTYPE SUBMISSION COMPLETE</span><h3 class="font-headline-md text-headline-md text-on-surface pt-1">Report Published Successfully!</h3><p class="font-body-md text-body-md text-on-surface-variant">Your submission is now registered in the Pine Valley Community Hub.</p></div><div class="p-space-md bg-surface-container-low rounded-DEFAULT text-left space-y-1 font-body-sm"><p><span class="font-bold text-on-surface">Docket Reference ID:</span> <span id="confirmReferenceId" class="font-mono text-primary font-bold">LF-DEMO-2026-9042</span></p><p><span class="font-bold text-on-surface">Status:</span> <span id="confirmStatus" class="font-semibold text-secondary">Active Community Lost Alert</span></p><p><span class="font-bold text-on-surface">Encrypted Relay:</span> <span class="text-primary font-semibold">Ready (Direct Masked Channel)</span></p><p class="text-[11px] text-outline pt-1">Safety notice: Prototype submission: No live emergency dispatch or external SMS broadcast initiated.</p></div></div></div><div class="p-space-md bg-surface-container-low border-t border-outline-variant/20 flex items-center justify-between shrink-0"><button type="button" id="modalBackBtn" onclick="handleModalBack()" class="px-space-md py-2.5 rounded-full font-label-md text-on-surface-variant hover:text-on-surface bg-surface-container hover:bg-surface-container-high transition-colors">Cancel</button><button type="button" id="modalPrimaryBtn" onclick="handleModalNext()" class="px-space-lg py-2.5 rounded-full bg-primary text-on-primary font-label-md font-bold shadow-md hover:bg-primary-container transition-all flex items-center gap-1.5"><span>Review Report</span><span class="material-symbols-outlined text-[18px]">arrow_forward</span></button></div></div></div><div class="fixed inset-0 z-50 bg-inverse-surface/60 backdrop-blur-sm hidden items-center justify-center p-space-md" id="petDrawerModal">
+<div class="relative bg-surface-container-lowest max-w-2xl w-full rounded-lg shadow-2xl overflow-hidden max-h-[90vh] flex flex-col animate-in fade-in zoom-in-95 duration-200">
+<!-- Drawer Header Bar -->
+<div class="p-space-md bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary font-label-sm text-label-sm font-bold" id="drawerBadge">
+            LOST • ACTIVE
+          </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono" id="drawerTag">Tag #LF-8821</span>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors" onclick="closePetDrawer()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Drawer Scrollable Content -->
+<div class="overflow-y-auto p-space-lg space-y-space-md">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="h-60 rounded-DEFAULT overflow-hidden bg-surface-container relative">
+<img class="w-full h-full object-cover" data-alt="A sweet pet portrait showcasing detailed coat markings and friendly eyes in sharp veterinary resolution." id="drawerImage" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLXxNXJWEchdv8nptR-J6Za7xNf-v0YbACmVI0wkwzVprLe9onTMD4_DvSHAQ1MVzVuQzq1nkY-TJY5vqnIGGNvB6c6Ea9mRsBNKgIDZHc8EBENDqueOSTbm4Hu4jZBBuZNGtZb1iaTNlnrEJQO9poqC0eWNiBrp7R5AhiK99SPfTa0x_48Qt6Tuv5Uu8yFiRo3ukISUO3G3mElFyLmvBVqfUfKeMk8wYSJrHvPqE">
+</div>
+<div class="space-y-space-xs flex flex-col justify-center">
+<h3 class="font-headline-lg text-headline-lg text-on-surface" id="drawerName">Mochi</h3>
+<p class="font-body-md text-body-md text-primary font-semibold" id="drawerBreed">Calico Cat • Female • 3 yrs</p>
+<p class="font-label-md text-label-md text-tertiary-container font-bold" id="drawerReward">$250 Verified Safe-Return Reward</p>
+<div class="pt-2 space-y-1 font-body-sm text-body-sm text-on-surface-variant">
+<p><span class="font-bold text-on-surface">Incident:</span> <span id="drawerTime">Lost 2 days ago (Nov 18, 2026)</span></p>
+<p><span class="font-bold text-on-surface">Last Seen:</span> <span id="drawerLocation">Pine Valley Park, North Ridge trail</span></p>
+<p><span class="font-bold text-on-surface">Microchip:</span> <span id="drawerMicrochip">#985-2201-9981 (Registered)</span></p>
+</div>
+</div>
+</div>
+<!-- Full Identifying Features -->
+<div class="bg-surface-container-low p-space-md rounded-DEFAULT space-y-space-xs">
+<p class="font-label-md text-label-md text-on-surface font-bold">Physical Traits &amp; Markings</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="drawerDetails">
+            Tri-color calico coat with large orange and black patches. Distinct white bib and belly with four white paws. Wearing a teal break-away collar with a small silver bell. Microchipped and spayed. Timid around large dogs, responds to soft whistling.
+          </p>
+</div>
+<!-- Map Location Preview -->
+<div class="space-y-1">
+<p class="font-label-md text-label-md text-on-surface font-bold">Search Radius Center</p>
+<div class="w-full h-36 rounded-DEFAULT bg-cover bg-center shadow-inner relative flex items-center justify-center" data-location="Pine Valley Park, California" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCsVmYgndlTZlG2uWgsmV1Z-j3oswy_rlHnWNtLfKtas99QePqL4EqnbvkEcxfOO8QsY9A6VuD92nJ5QnLXGASKpy936hLrl9iIhOUbZF6GX7jzngxLqr-Id_z67dbduaNfj5E9S71-aK58ds5F0D2rBnvdrkstGUNZtpA9pWoygVZiLOaYQJFsRcgysg-2z6B6LM4ZLbQ07H4Ec5GYabVp67pdIOpLIFskKXykXck')">
+<div class="px-space-md py-1.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm shadow flex items-center gap-1 font-bold">
+<span class="material-symbols-outlined text-[16px]">pin_drop</span> Search Zone 0.5mi
+            </div>
+</div>
+</div>
+<!-- Safe Relay Action Contact Box -->
+<div class="p-space-md rounded-DEFAULT bg-primary-fixed/20 space-y-space-sm">
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-[20px]">security</span>
+<span>Anonymous PawCare Intermediary Relay</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Connect directly with the registered parent or caring clinic without exposing private telephone numbers.
+          </p>
+<div class="flex flex-wrap gap-space-sm pt-1">
+<button class="px-space-md py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all flex items-center gap-1 shadow-sm" onclick="triggerSimulatedContact('call')">
+<span class="material-symbols-outlined text-[16px]">call</span>
+<span>Connect Relay Call</span>
+</button>
+<button class="px-space-md py-2 rounded-full bg-surface-container-lowest text-primary font-label-md text-label-md hover:bg-surface-container transition-all flex items-center gap-1 shadow-sm" onclick="triggerSimulatedContact('message')">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span>Send Sighting Tip</span>
+</button>
+</div>
+<p class="hidden text-[12px] text-primary font-semibold font-body-sm pt-1 animate-pulse" id="contactToast"></p>
+</div>
+</div>
+</div>
+</div>
+<!-- SUBMISSION SUCCESS CONFIRMATION MODAL -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/60 backdrop-blur-sm hidden items-center justify-center p-space-md" id="successModal">
+<div class="bg-surface-container-lowest max-w-lg w-full rounded-lg shadow-2xl p-space-xl text-center space-y-space-md animate-in fade-in zoom-in-95 duration-200">
+<div class="w-16 h-16 rounded-full bg-primary text-on-primary flex items-center justify-center mx-auto shadow-md">
+<span class="material-symbols-outlined text-[36px]">verified</span>
+</div>
+<div class="space-y-1">
+<span class="px-3 py-1 rounded-full bg-primary-fixed/30 text-on-primary-fixed-variant font-label-sm text-label-sm font-bold">
+          DISPATCH TRANSMITTED
+        </span>
+<h3 class="font-headline-md text-headline-md text-on-surface pt-1">Community Alert Published!</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Your lost/found submission has been indexed into the Pine Valley Veterinary Directory.</p>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-DEFAULT text-left space-y-1 font-body-sm text-body-sm">
+<p><span class="font-bold text-on-surface">Incident Reference:</span> <span class="font-mono text-primary font-bold">#LF-2026-9042</span></p>
+<p><span class="font-bold text-on-surface">Broadcast Scope:</span> 6 Partner Clinics • 140 Community Responders</p>
+<p><span class="font-bold text-on-surface">Relay Protection:</span> Active via PawCare Intermediary</p>
+</div>
+<div class="pt-space-sm flex flex-col sm:flex-row gap-space-sm justify-center">
+<button class="px-space-lg py-2.5 rounded-full bg-primary text-on-primary font-label-lg text-label-lg font-bold hover:bg-primary-container transition-all" onclick="closeSuccessAndGoListings()">
+          View in Community Directory
+        </button>
+</div>
+</div>
+</div>
+<!-- Interactive Logic Script -->
+<script>
+    const petDatabase = {
+      mochi: {
+        name: "Mochi",
+        badge: "LOST • ACTIVE",
+        badgeClass: "bg-secondary-container text-on-secondary",
+        tag: "Tag #LF-8821",
+        breed: "Calico Cat • Female • 3 yrs",
+        reward: "$250 Verified Safe-Return Reward",
+        time: "Lost 2 days ago (Nov 18, 2026)",
+        location: "Pine Valley Park, North Ridge trail",
+        microchip: "#985-2201-9981 (Registered)",
+        details: "Tri-color calico coat with large orange and black patches. Distinct white bib and belly with four white paws. Wearing a teal break-away collar with a small silver bell. Microchipped and spayed. Timid around large dogs, responds to soft whistling.",
+        alt: "A sweet female Calico cat with vibrant patches of orange, black, and crisp white fur sitting gently near a lush suburban garden pathway."
+      },
+      golden: {
+        name: "Gentle Golden",
+        badge: "FOUND • IN SHELTER",
+        badgeClass: "bg-primary-container text-on-primary",
+        tag: "Tag #LF-8822",
+        breed: "Golden Retriever • Male • Adult",
+        reward: "Safe in Pine Valley Shelter Care",
+        time: "Found today at 08:30 AM",
+        location: "Elmwood Ave & 4th Street corner",
+        microchip: "#985-8839-4412 (Matched to registry)",
+        details: "Very sweet, well-fed golden retriever found roaming near the park corner. Wearing a worn blue nylon collar without name tags. Very friendly with children and other canines. Under temporary shelter monitoring awaiting guardian match.",
+        alt: "A friendly, mature Golden Retriever dog with a gentle expression and honey-golden coat resting indoors on a clean soft mat in a modern veterinary clinic lobby."
+      },
+      jasper: {
+        name: "Jasper",
+        badge: "LOST • RECENT",
+        badgeClass: "bg-secondary-container text-on-secondary",
+        tag: "Tag #LF-8823",
+        breed: "Tuxedo Cat • Male • 4 yrs",
+        reward: "$100 Reunion Gratitude",
+        time: "14 hours ago (Night Sighting)",
+        location: "Oakridge Heights cul-de-sac",
+        microchip: "#985-1410-0097 (Direct Tagged)",
+        details: "Striking black and white tuxedo pattern. Green eyes, distinctive symmetrical white mustache patch. Escaped back patio door during thunderstorms. Very timid; please do not chase, report location pin immediately.",
+        alt: "A sleek tuxedo cat with striking black and white coat markings, green eyes, and white paws sitting cautiously on a wooden deck railing."
+      },
+      tabby: {
+        name: "Tabby Kitten",
+        badge: "FOUND • CLINIC CARE",
+        badgeClass: "bg-primary-container text-on-primary",
+        tag: "Tag #LF-8824",
+        breed: "Domestic Shorthair • ~3-4 mos",
+        reward: "Health Exam Passed",
+        time: "Yesterday afternoon",
+        location: "Oakridge Shopping Center lot",
+        microchip: "No microchip detected during exam",
+        details: "Small striped brown mackerel tabby kitten rescued from under parked vehicle. Healthy weight, receiving preventive hydration and vaccinations at partner clinic. Seeking original owner or safe foster verification.",
+        alt: "An adorable small brown striped tabby kitten with bright curious hazel eyes being gently held in a soft pastel teal blanket inside a veterinary examination clinic room."
+      }
+    };
+
+    function switchMainView(view) {
+      const listContainer = document.getElementById('viewListingsContainer');
+      const reportContainer = document.getElementById('viewReportContainer');
+      const listBtn = document.getElementById('viewListingsBtn');
+      const reportBtn = document.getElementById('viewReportBtn');
+
+      if (view === 'report') {
+        listContainer.classList.add('hidden');
+        reportContainer.classList.remove('hidden');
+        reportBtn.className = "flex items-center gap-space-xs px-space-md py-2 rounded-full font-label-lg text-label-lg transition-all bg-primary text-on-primary shadow-sm";
+        listBtn.className = "flex items-center gap-space-xs px-space-md py-2 rounded-full font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface";
+      } else {
+        reportContainer.classList.add('hidden');
+        listContainer.classList.remove('hidden');
+        listBtn.className = "flex items-center gap-space-xs px-space-md py-2 rounded-full font-label-lg text-label-lg transition-all bg-primary text-on-primary shadow-sm";
+        reportBtn.className = "flex items-center gap-space-xs px-space-md py-2 rounded-full font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface";
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function selectReportType(type) {
+      const lostBtn = document.getElementById('typeLostBtn');
+      const foundBtn = document.getElementById('typeFoundBtn');
+      const petNameLabel = document.getElementById('petNameLabel');
+      const petNameHint = document.getElementById('petNameHint');
+      const dateIncidentLabel = document.getElementById('dateIncidentLabel');
+
+      if (type === 'found') {
+        foundBtn.className = "flex-1 md:flex-initial flex items-center justify-center gap-space-xs px-space-lg py-2.5 rounded-full font-label-lg text-label-lg transition-all bg-primary-container text-on-primary shadow-md font-bold";
+        lostBtn.className = "flex-1 md:flex-initial flex items-center justify-center gap-space-xs px-space-lg py-2.5 rounded-full font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface font-medium";
+        petNameLabel.innerText = "Pet Name (Optional / Temporary Nickname)";
+        petNameHint.innerText = "Leave blank or describe temporary name used by clinic.";
+        dateIncidentLabel.innerText = "Date & Time Animal Was Found *";
+      } else {
+        lostBtn.className = "flex-1 md:flex-initial flex items-center justify-center gap-space-xs px-space-lg py-2.5 rounded-full font-label-lg text-label-lg transition-all bg-secondary-container text-on-secondary shadow-md font-bold";
+        foundBtn.className = "flex-1 md:flex-initial flex items-center justify-center gap-space-xs px-space-lg py-2.5 rounded-full font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface font-medium";
+        petNameLabel.innerText = "Pet Name *";
+        petNameHint.innerText = "The name your pet responds to when called.";
+        dateIncidentLabel.innerText = "Date & Estimated Time Missing *";
+      }
+    }
+
+    function setSpecies(species, btn) {
+      document.querySelectorAll('.species-btn').forEach(b => {
+        b.className = "species-btn py-2.5 rounded-DEFAULT font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all flex items-center justify-center gap-1";
+      });
+      btn.className = "species-btn active-species py-2.5 rounded-DEFAULT font-label-md text-label-md bg-primary text-on-primary font-bold shadow-sm transition-all flex items-center justify-center gap-1";
+    }
+
+    function setFilter(filter, btn) {
+      document.querySelectorAll('.filter-chip').forEach(c => {
+        c.className = "filter-chip px-space-md py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all whitespace-nowrap";
+      });
+      btn.className = "filter-chip active-filter px-space-md py-2 rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm transition-all whitespace-nowrap";
+
+      const cards = document.querySelectorAll('.pet-card');
+      cards.forEach(card => {
+        const cat = card.getAttribute('data-category') || '';
+        if (filter === 'all' || cat.includes(filter)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    function handleSearch(query) {
+      const q = query.toLowerCase();
+      const cards = document.querySelectorAll('.pet-card');
+      cards.forEach(card => {
+        const text = card.innerText.toLowerCase();
+        if (text.includes(q)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    function openPetDrawer(key) {
+      const data = petDatabase[key];
+      if (!data) return;
+
+      document.getElementById('drawerName').innerText = data.name;
+      document.getElementById('drawerBadge').innerText = data.badge;
+      document.getElementById('drawerBadge').className = `px-3 py-1 rounded-full font-label-sm text-label-sm font-bold ${data.badgeClass}`;
+      document.getElementById('drawerTag').innerText = data.tag;
+      document.getElementById('drawerBreed').innerText = data.breed;
+      document.getElementById('drawerReward').innerText = data.reward;
+      document.getElementById('drawerTime').innerText = data.time;
+      document.getElementById('drawerLocation').innerText = data.location;
+      document.getElementById('drawerMicrochip').innerText = data.microchip;
+      document.getElementById('drawerDetails').innerText = data.details;
+      
+      const img = document.getElementById('drawerImage');
+      img.src = "placeholder";
+      img.setAttribute('data-alt', data.alt);
+
+      const contactToast = document.getElementById('contactToast');
+      contactToast.classList.add('hidden');
+      contactToast.innerText = "";
+
+      const modal = document.getElementById('petDrawerModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closePetDrawer() {
+      const modal = document.getElementById('petDrawerModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function triggerSimulatedContact(type) {
+      const toast = document.getElementById('contactToast');
+      toast.classList.remove('hidden');
+      if (type === 'call') {
+        toast.innerText = "✓ Routing secure relay call through (555) 019-9482. Your personal phone ID remains masked.";
+      } else {
+        toast.innerText = "✓ Tip channel opened! An intermediary SMS dispatch has notified the registered case coordinator.";
+      }
+    }
+
+    function simulateUpload() {
+      const ind = document.getElementById('uploadPreviewIndicator');
+      ind.classList.toggle('hidden');
+      ind.classList.toggle('inline-flex');
+    }
+
+    function submitSimulationForm() {
+      const modal = document.getElementById('successModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeSuccessAndGoListings() {
+      document.getElementById('successModal').classList.add('hidden');
+      document.getElementById('successModal').classList.remove('flex');
+      switchMainView('listings');
+    }
+
+    // Modal background close listener
+    window.addEventListener('click', function(e) {
+      const drawer = document.getElementById('petDrawerModal');
+      if (e.target === drawer) {
+        closePetDrawer();
+      }
+    });
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest shadow-[0_-1px_8px_rgba(32,47,70,0.04)] mt-space-xl"><div class="max-w-[1280px] mx-auto px-margin py-space-xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-lg pb-space-lg"><div class="space-y-space-sm"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary">PawCare</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Compassionate, digital-first veterinary and pet reunion support system designed for modern pet parents.</p></div><div><div class="font-label-lg text-label-lg text-on-surface mb-space-sm">Community Care</div><ul class="space-y-space-xs"><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a data-path="lost-and-found-portal" href="#">Lost Pet Registry</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a data-path="report-pet" href="#">File Found Report</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a data-path="find-pets" href="#">Adoptable &amp; Rescued</a></li></ul></div><div><div class="font-label-lg text-label-lg text-on-surface mb-space-sm">Veterinary Network</div><ul class="space-y-space-xs"><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a data-path="clinics-directory" href="#">Partner Clinics</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a data-path="clinics-directory" href="#">24/7 Emergency Care</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a data-path="about-us" href="#">Clinical Standards</a></li></ul></div><div><div class="font-label-lg text-label-lg text-on-surface mb-space-sm">Platform</div><ul class="space-y-space-xs"><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a data-path="about-us" href="#">About PawCare</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a data-path="lost-and-found-portal" href="#">Reunion Guidelines</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a data-path="about-us" href="#">Privacy &amp; Terms</a></li></ul></div></div><div class="pt-space-md flex flex-col sm:flex-row items-center justify-between text-on-surface-variant font-body-sm text-body-sm"><p>© 2025 PawCare Health &amp; Rescue Inc. All rights reserved.</p><p class="text-primary font-label-md text-label-md">Compassionate Animal Welfare</p></div></div></footer>
+
+<script id="report-modal-script">
+  window.modalReportState = {
+    type: 'lost',
+    species: 'cat',
+    step: 1,
+    photoAttached: false,
+    data: {}
+  };
+
+  window.openReportModal = function(defaultType) {
+    if (typeof switchMainView === 'function') {
+      switchMainView('report');
+    }
+    if (defaultType) {
+      window.setModalReportType(defaultType);
+    }
+    const modal = document.getElementById('reportModal');
+    if (modal) {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+    window.modalReportState.step = 1;
+    window.updateModalStepUI && window.updateModalStepUI();
+  };
+
+  window.closeReportModal = function() {
+    const modal = document.getElementById('reportModal');
+    if (modal) {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+    window.resetReportModal && window.resetReportModal();
+  };
+
+  window.setModalReportType = function(type) {
+    window.modalReportState.type = type;
+    if (typeof selectReportType === 'function') {
+      selectReportType(type);
+    }
+    const modalTypeBadge = document.getElementById('modalTypeBadge');
+    if (modalTypeBadge) {
+      modalTypeBadge.innerText = type === 'found' ? 'FOUND PET REPORT' : 'LOST PET REPORT';
+      modalTypeBadge.className = type === 'found' 
+        ? 'px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-bold'
+        : 'px-3 py-1 rounded-full bg-secondary-container text-on-secondary font-label-sm text-label-sm font-bold';
+    }
+    const petNameInput = document.getElementById('inputPetName');
+    const petNameLabel = document.getElementById('petNameLabel');
+    if (petNameInput && petNameLabel) {
+      if (type === 'found') {
+        petNameLabel.innerText = 'Pet Name (Optional / Temporary Nickname)';
+        if (!petNameInput.value.trim()) {
+          petNameInput.placeholder = 'Unknown / Found Stray';
+        }
+      } else {
+        petNameLabel.innerText = 'Pet Name *';
+        petNameInput.placeholder = 'e.g., Milo or Barnaby';
+      }
+    }
+  };
+
+  window.selectModalSpecies = function(species, btnEl) {
+    window.modalReportState.species = species;
+    if (typeof setSpecies === 'function' && btnEl) {
+      setSpecies(species, btnEl);
+    }
+    document.querySelectorAll('.modal-species-btn').forEach(b => {
+      b.className = 'modal-species-btn py-2.5 rounded-DEFAULT font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all flex items-center justify-center gap-1';
+    });
+    if (btnEl) {
+      btnEl.className = 'modal-species-btn active-species py-2.5 rounded-DEFAULT font-label-md text-label-md bg-primary text-on-primary font-bold shadow-sm transition-all flex items-center justify-center gap-1';
+    }
+  };
+
+  window.triggerModalPhotoPick = function() {
+    window.modalReportState.photoAttached = true;
+    if (typeof simulateUpload === 'function') {
+      simulateUpload();
+    }
+    const preview = document.getElementById('modalUploadPreview') || document.getElementById('uploadPreviewIndicator');
+    if (preview) {
+      preview.classList.remove('hidden');
+      preview.classList.add('inline-flex');
+    }
+  };
+
+  window.handleModalNext = function() {
+    const state = window.modalReportState;
+    if (state.step === 1) {
+      const petNameEl = document.getElementById('inputPetName');
+      const breedEl = document.getElementById('inputBreed');
+      const colorEl = document.getElementById('inputCoatColor');
+      const markingsEl = document.getElementById('inputMarkings');
+      const dateEl = document.querySelector('input[type="datetime-local"]');
+      const neighborhoodEl = document.querySelector('select');
+      const streetEl = document.querySelector('input[placeholder*="corner of Elmwood"]');
+      const reporterNameEl = document.querySelector('input[value*="Eleanor"]');
+      const phoneEl = document.querySelector('input[type="tel"]');
+      const emailEl = document.querySelector('input[type="email"]');
+
+      let petName = petNameEl ? petNameEl.value.trim() : '';
+      if (state.type === 'found' && !petName) {
+        petName = 'Unknown / Found Stray';
+      }
+      const breed = breedEl ? breedEl.value.trim() : '';
+      const color = colorEl ? colorEl.value.trim() : '';
+      const dateTime = dateEl ? dateEl.value : '';
+      const location = streetEl ? streetEl.value.trim() : (neighborhoodEl ? neighborhoodEl.value : '');
+      const reporterName = reporterNameEl ? reporterNameEl.value.trim() : '';
+      const reporterContact = phoneEl ? phoneEl.value.trim() : (emailEl ? emailEl.value.trim() : '');
+
+      let errors = [];
+      if (state.type === 'lost' && !petName) errors.push('Pet name is required for lost reports.');
+      if (!breed) errors.push('Breed or likeness description is required.');
+      if (!color) errors.push('Coat colors are required.');
+      if (!dateTime) errors.push('Date & time is required.');
+      if (!location) errors.push('Incident location is required.');
+      if (!reporterName) errors.push('Reporter name is required.');
+      if (!reporterContact) errors.push('Contact info is required.');
+
+      const errorContainer = document.getElementById('modalValidationError');
+      if (errors.length > 0) {
+        if (errorContainer) {
+          errorContainer.innerText = errors[0];
+          errorContainer.classList.remove('hidden');
+        } else {
+          alert(errors.join('\n'));
+        }
+        return;
+      }
+      if (errorContainer) {
+        errorContainer.classList.add('hidden');
+      }
+
+      state.data = {
+        petName: petName,
+        breed: breed,
+        color: color,
+        dateTime: dateTime,
+        location: location,
+        markings: markingsEl ? markingsEl.value.trim() : '',
+        reporterName: reporterName,
+        reporterContact: reporterContact
+      };
+
+      state.step = 2;
+      if (typeof window.updateModalStepUI === 'function') {
+        window.updateModalStepUI();
+      }
+    } else if (state.step === 2) {
+      state.step = 3;
+      if (typeof submitSimulationForm === 'function') {
+        submitSimulationForm();
+      }
+      if (typeof window.updateModalStepUI === 'function') {
+        window.updateModalStepUI();
+      }
+    } else if (state.step === 3) {
+      window.closeReportModal();
+      if (typeof closeSuccessAndGoListings === 'function') {
+        closeSuccessAndGoListings();
+      }
+    }
+  };
+
+  window.handleModalBack = function() {
+    const state = window.modalReportState;
+    if (state.step === 2) {
+      state.step = 1;
+      if (typeof window.updateModalStepUI === 'function') {
+        window.updateModalStepUI();
+      }
+    } else if (state.step === 1) {
+      window.closeReportModal();
+    }
+  };
+
+  window.resetReportModal = function() {
+    window.modalReportState = {
+      type: 'lost',
+      species: 'cat',
+      step: 1,
+      photoAttached: false,
+      data: {}
+    };
+  };
+</script><script defer src="../../assets/lost-found-public.js"></script></body></html>

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+
+<html lang="en" data-pawcare-palette="deep"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#f9f9ff;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link rel="stylesheet" href="../../assets/pawcare-tailwind.css"/><link rel="stylesheet" href="../../assets/pawcare-tailwind-plugins.css"/><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Go back" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/60 transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back_ios_new</span></button><h1 class="font-title-lg text-title-lg text-on-surface tracking-tight line-clamp-1">Edit Profile Modal</h1></div><div class="flex items-center gap-space-sm"><button aria-label="Close" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/60 transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">close</span></button></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface flex-grow"><div class="flex flex-col w-full relative pb-8">
+<!-- DEMO GOVERNANCE BANNER -->
+<section class="w-full bg-surface-container-high rounded-DEFAULT p-space-sm mb-space-md shadow-sm">
+<div class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">verified_user</span>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="bg-primary/10 text-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full uppercase tracking-wider">Demo Simulation</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">DEMO-CLINIC-005</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-snug">
+          Fictional guardian profile. Updates are stored in local demo memory only and will not transmit to cloud servers.
+        </p>
+<div class="flex items-center gap-2 mt-1 text-on-surface-variant font-label-sm text-label-sm">
+<span>Pine Valley Feline Sanctuary</span>
+<span>•</span>
+<span>Simulated: Nov 20, 2026</span>
+</div>
+</div>
+</div>
+</section>
+<!-- MODAL CARD CONTAINER -->
+<div class="w-full bg-surface-container-lowest rounded-lg shadow-xl p-space-md sm:p-space-lg flex flex-col relative">
+<!-- SHEET HANDLE & HEADER -->
+<div class="flex items-center justify-between pb-space-sm mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">manage_accounts</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Edit Profile</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Update primary contact and guardian details</p>
+</div>
+</div>
+<button aria-label="Close modal" class="w-9 h-9 rounded-full bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface-variant transition-colors" id="modal-close-trigger" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- AVATAR CHANGE SECTION -->
+<section class="flex flex-col items-center text-center my-space-md py-space-sm bg-surface-container-low/50 rounded-DEFAULT">
+<div class="relative mb-space-sm">
+<div class="w-24 h-24 rounded-full overflow-hidden shadow-md bg-surface-container-high relative">
+<img class="w-full h-full object-cover" data-alt="A warm and friendly professional headshot of Sarah Jenkins, a smiling blonde woman in her early thirties, bathed in soft warm morning natural sunlight, wearing a teal linen shirt with soft cream studio background." id="user-avatar-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6Cekg575H7qFtAv8uCd_g4B9Y74UeDAIk8kbTPzRg70kQmPdsbHPIWmIirH7TQUAwqAMJy2semLrl0lJL-KZFdVw7XAAT9thI02ILloPtQjRbHkD8EDzsxprmpLogezBCn0jwk5bKDdoa72bmvdPDqKKaa3qxI9HTsdo_OE8fj6MxaKmtJspUQAlzxumO0DniKVehUPz1J6NgO585lBilAxD8ATTcWG1kEPlij3o"/>
+</div>
+<!-- Status checkmark -->
+<span class="absolute bottom-0 right-0 w-7 h-7 bg-primary-container text-on-primary rounded-full flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</span>
+</div>
+<!-- Avatar Button Action -->
+<button class="flex items-center gap-1.5 px-space-md py-1.5 bg-primary/10 hover:bg-primary/20 text-primary font-label-lg text-label-lg rounded-full transition-colors active:scale-95" id="change-photo-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">photo_camera</span>
+<span>Change Photo</span>
+</button>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1.5">JPG, PNG or WEBP up to 5MB (Simulation only)</span>
+<!-- Photo Picker Options Flyout (Toggleable) -->
+<div class="hidden w-full max-w-xs mt-3 bg-surface-container-lowest shadow-lg rounded-DEFAULT p-2 flex flex-col gap-1 z-10" id="photo-options-menu">
+<button class="flex items-center gap-2 px-3 py-2 text-left font-body-sm text-body-sm text-on-surface hover:bg-surface-container rounded-DEFAULT transition-colors" onclick="selectDemoPhoto('Selfie from device')" type="button">
+<span class="material-symbols-outlined text-primary text-[18px]">add_a_photo</span>
+<span>Take Photo (Demo)</span>
+</button>
+<button class="flex items-center gap-2 px-3 py-2 text-left font-body-sm text-body-sm text-on-surface hover:bg-surface-container rounded-DEFAULT transition-colors" onclick="selectDemoPhoto('Photo library chosen')" type="button">
+<span class="material-symbols-outlined text-primary text-[18px]">photo_library</span>
+<span>Choose from Library (Demo)</span>
+</button>
+<button class="flex items-center gap-2 px-3 py-2 text-left font-body-sm text-body-sm text-secondary hover:bg-secondary-container/20 rounded-DEFAULT transition-colors" onclick="removeDemoPhoto()" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+<span>Remove Photo</span>
+</button>
+</div>
+</section>
+<!-- FORM INPUT FIELDS -->
+<form class="flex flex-col gap-space-md mt-space-xs" id="edit-profile-form" onsubmit="event.preventDefault();">
+<!-- Full Name -->
+<div class="flex flex-col">
+<label class="font-label-lg text-label-lg text-on-surface mb-1 flex items-center justify-between" for="input-fullname">
+<span>Full Name</span>
+<span class="flex items-center gap-0.5 text-primary-container font-label-sm text-label-sm" id="name-status">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Valid</span>
+</span>
+</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined text-on-surface-variant absolute left-3.5 text-[20px] pointer-events-none">person</span>
+<input class="w-full bg-surface-container-low text-on-surface rounded-DEFAULT pl-11 pr-10 py-3 font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none transition-all" id="input-fullname" placeholder="Guardian full name" required="" type="text" value="Sarah Jenkins"/>
+<button aria-label="Clear full name" class="absolute right-3 text-on-surface-variant hover:text-on-surface transition-colors p-1" onclick="clearField('input-fullname')" type="button">
+<span class="material-symbols-outlined text-[18px]">cancel</span>
+</button>
+</div>
+<p class="hidden text-secondary font-label-sm text-label-sm mt-1" id="name-error">Full name is required to ensure clinic safety records.</p>
+</div>
+<!-- Email Address -->
+<div class="flex flex-col">
+<label class="font-label-lg text-label-lg text-on-surface mb-1 flex items-center justify-between" for="input-email">
+<span>Email Address</span>
+<span class="flex items-center gap-1 bg-primary/10 text-primary px-2 py-0.5 rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>Verified Guardian</span>
+</span>
+</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined text-on-surface-variant absolute left-3.5 text-[20px] pointer-events-none">mail</span>
+<input class="w-full bg-surface-container-low text-on-surface rounded-DEFAULT pl-11 pr-10 py-3 font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none transition-all" id="input-email" placeholder="name@example.com" required="" type="email" value="sarah.jenkins.demo@pinevalleycare.org"/>
+<span class="absolute right-3.5 text-primary flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-[20px]">mark_email_read</span>
+</span>
+</div>
+<p class="hidden text-secondary font-label-sm text-label-sm mt-1" id="email-error">Please enter a valid guardian contact email address.</p>
+</div>
+<!-- Phone Number -->
+<div class="flex flex-col">
+<label class="font-label-lg text-label-lg text-on-surface mb-1 flex items-center justify-between" for="input-phone">
+<span>Phone Number</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">SMS Notifications Active</span>
+</label>
+<div class="relative flex items-center">
+<div class="absolute left-3.5 flex items-center gap-1.5 pointer-events-none pr-2">
+<span class="font-label-md text-label-md text-on-surface">🇺🇸</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">+1</span>
+</div>
+<input class="w-full bg-surface-container-low text-on-surface rounded-DEFAULT pl-16 pr-10 py-3 font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none transition-all" id="input-phone" placeholder="(555) 000-0000" required="" type="tel" value="(555) 234-8901"/>
+<span class="material-symbols-outlined text-primary-container absolute right-3.5 text-[20px] pointer-events-none">call</span>
+</div>
+</div>
+<!-- Secondary Guardian / Emergency Contact (Optional) -->
+<div class="flex flex-col">
+<div class="flex items-center justify-between mb-1">
+<label class="font-label-lg text-label-lg text-on-surface" for="input-secondary-guardian">
+            Co-Guardian / Emergency Contact
+          </label>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container px-2 py-0.5 rounded-full">Optional</span>
+</div>
+<div class="relative flex items-center mb-2">
+<span class="material-symbols-outlined text-on-surface-variant absolute left-3.5 text-[20px] pointer-events-none">diversity_1</span>
+<input class="w-full bg-surface-container-low text-on-surface rounded-DEFAULT pl-11 pr-4 py-3 font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none transition-all" id="input-secondary-guardian" placeholder="Co-Guardian Full Name &amp; Relationship" type="text" value="Mark Jenkins (Co-Guardian)"/>
+</div>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined text-on-surface-variant absolute left-3.5 text-[20px] pointer-events-none">phone_forwarded</span>
+<input class="w-full bg-surface-container-low text-on-surface rounded-DEFAULT pl-11 pr-4 py-3 font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none transition-all" id="input-secondary-phone" placeholder="Emergency contact direct phone" type="tel" value="+1 (555) 987-6543"/>
+</div>
+</div>
+<!-- Street Address / Clinic Area -->
+<div class="flex flex-col">
+<label class="font-label-lg text-label-lg text-on-surface mb-1 flex items-center justify-between" for="input-address">
+<span>Home / Clinic Area</span>
+<span class="font-label-sm text-label-sm text-primary">Assigned: Pine Valley</span>
+</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined text-on-surface-variant absolute left-3.5 text-[20px] pointer-events-none">location_on</span>
+<input class="w-full bg-surface-container-low text-on-surface rounded-DEFAULT pl-11 pr-4 py-3 font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none transition-all" id="input-address" placeholder="Residential address or district" type="text" value="Pine Valley District, Suite 402"/>
+</div>
+</div>
+</form>
+<!-- SUCCESS NOTIFICATION BANNER (Hidden by default) -->
+<div class="hidden mt-space-md p-space-md bg-primary-container text-on-primary-container rounded-DEFAULT shadow-md flex items-start gap-space-sm animate-fade-in" id="save-success-banner">
+<span class="material-symbols-outlined text-on-primary text-[24px] bg-primary p-1 rounded-full shrink-0">task_alt</span>
+<div class="flex flex-col">
+<p class="font-label-lg text-label-lg font-bold text-on-primary">Profile updated successfully!</p>
+<p class="font-body-sm text-body-sm text-on-primary/90 mt-0.5">Changes saved in local demo memory for Sarah Jenkins. Clinic records are synced.</p>
+<button class="mt-2 self-start font-label-sm text-label-sm bg-white/20 hover:bg-white/30 text-on-primary px-3 py-1 rounded-full transition-colors" onclick="dismissSuccessBanner()" type="button">
+          Continue &amp; Return
+        </button>
+</div>
+</div>
+<!-- UNSAVED CHANGES CONFIRMATION POPUP (Overlay inside card) -->
+<div class="hidden absolute inset-0 bg-surface/90 backdrop-blur-sm rounded-lg z-20 flex items-center justify-center p-space-md" id="unsaved-changes-dialog">
+<div class="bg-surface-container-lowest rounded-DEFAULT p-space-md max-w-sm w-full shadow-2xl flex flex-col items-center text-center">
+<div class="w-12 h-12 rounded-full bg-secondary-container/20 text-secondary flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-[28px]">warning</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Discard unsaved changes?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+          You made updates to Sarah's guardian profile. If you leave now, these modifications will be lost.
+        </p>
+<div class="flex flex-col sm:flex-row w-full gap-2">
+<button class="w-full py-2.5 rounded-full bg-surface-container text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-colors" id="dialog-keep-editing" type="button">
+            Keep Editing
+          </button>
+<button class="w-full py-2.5 rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg hover:bg-secondary/90 transition-colors" id="dialog-discard" type="button">
+            Discard
+          </button>
+</div>
+</div>
+</div>
+<!-- STICKY BOTTOM ACTION BAR -->
+<div class="sticky bottom-0 pt-space-md mt-space-md bg-surface-container-lowest/90 backdrop-blur flex items-center gap-space-sm">
+<button class="w-1/3 min-h-[48px] px-space-md py-3 rounded-full bg-surface-container-high text-on-surface font-label-lg text-label-lg hover:bg-surface-container transition-colors flex items-center justify-center active:scale-95" id="cancel-btn" type="button">
+        Cancel
+      </button>
+<button class="w-2/3 min-h-[48px] px-space-md py-3 rounded-full bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 active:scale-95" id="save-changes-btn" type="button">
+<span class="hidden material-symbols-outlined text-[20px] animate-spin" id="save-spinner">progress_activity</span>
+<span id="save-btn-text">Save Changes</span>
+</button>
+</div>
+</div>
+<!-- CLINIC SUPPORT REFERENCE FOOTER -->
+<footer class="mt-space-md text-center flex flex-col items-center">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">local_hospital</span>
+<span>Pine Valley Pet Care System • Guardian ID #PV-88219</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant/80 mt-1 max-w-xs">
+      Need to transfer primary ownership or update chip registry? Contact clinic desk directly.
+    </p>
+</footer>
+</div>
+<script>
+  (function initEditProfileModal() {
+    // Initial Form State Cache
+    const initialFormState = {
+      fullName: 'Sarah Jenkins',
+      email: 'sarah.jenkins.demo@pinevalleycare.org',
+      phone: '(555) 234-8901',
+      secondary: 'Mark Jenkins (Co-Guardian)',
+      secondaryPhone: '+1 (555) 987-6543',
+      address: 'Pine Valley District, Suite 402'
+    };
+
+    let isModified = false;
+
+    // Elements
+    const fullNameInput = document.getElementById('input-fullname');
+    const emailInput = document.getElementById('input-email');
+    const phoneInput = document.getElementById('input-phone');
+    const secondaryInput = document.getElementById('input-secondary-guardian');
+    const secondaryPhoneInput = document.getElementById('input-secondary-phone');
+    const addressInput = document.getElementById('input-address');
+
+    const nameStatus = document.getElementById('name-status');
+    const nameError = document.getElementById('name-error');
+    const emailError = document.getElementById('email-error');
+
+    const cancelBtn = document.getElementById('cancel-btn');
+    const closeTrigger = document.getElementById('modal-close-trigger');
+    const saveBtn = document.getElementById('save-changes-btn');
+    const saveSpinner = document.getElementById('save-spinner');
+    const saveBtnText = document.getElementById('save-btn-text');
+    const successBanner = document.getElementById('save-success-banner');
+    
+    const unsavedDialog = document.getElementById('unsaved-changes-dialog');
+    const dialogKeepEditing = document.getElementById('dialog-keep-editing');
+    const dialogDiscard = document.getElementById('dialog-discard');
+
+    const photoBtn = document.getElementById('change-photo-btn');
+    const photoMenu = document.getElementById('photo-options-menu');
+
+    // Change detection logic
+    function checkDirtyState() {
+      const isChanged = 
+        fullNameInput.value !== initialFormState.fullName ||
+        emailInput.value !== initialFormState.email ||
+        phoneInput.value !== initialFormState.phone ||
+        secondaryInput.value !== initialFormState.secondary ||
+        secondaryPhoneInput.value !== initialFormState.secondaryPhone ||
+        addressInput.value !== initialFormState.address;
+
+      isModified = isChanged;
+
+      // Inline validation for name
+      if (fullNameInput.value.trim().length === 0) {
+        nameError.classList.remove('hidden');
+        nameStatus.classList.add('hidden');
+      } else {
+        nameError.classList.add('hidden');
+        nameStatus.classList.remove('hidden');
+      }
+
+      // Inline validation for email
+      if (!emailInput.value.includes('@') || !emailInput.value.includes('.')) {
+        emailError.classList.remove('hidden');
+      } else {
+        emailError.classList.add('hidden');
+      }
+    }
+
+    [fullNameInput, emailInput, phoneInput, secondaryInput, secondaryPhoneInput, addressInput].forEach(input => {
+      input.addEventListener('input', checkDirtyState);
+    });
+
+    // Close / Cancel Handling
+    function handleDismissalRequest() {
+      if (isModified) {
+        unsavedDialog.classList.remove('hidden');
+      } else {
+        if (window.history.length > 1) {
+          window.history.back();
+        } else {
+          alert('Modal closed (Demo mode).');
+        }
+      }
+    }
+
+    cancelBtn.addEventListener('click', handleDismissalRequest);
+    closeTrigger.addEventListener('click', handleDismissalRequest);
+
+    // Unsaved Changes Dialog actions
+    dialogKeepEditing.addEventListener('click', () => {
+      unsavedDialog.classList.add('hidden');
+    });
+
+    dialogDiscard.addEventListener('click', () => {
+      unsavedDialog.classList.add('hidden');
+      // Reset inputs to clean state
+      fullNameInput.value = initialFormState.fullName;
+      emailInput.value = initialFormState.email;
+      phoneInput.value = initialFormState.phone;
+      secondaryInput.value = initialFormState.secondary;
+      secondaryPhoneInput.value = initialFormState.secondaryPhone;
+      addressInput.value = initialFormState.address;
+      isModified = false;
+      checkDirtyState();
+      if (window.history.length > 1) {
+        window.history.back();
+      }
+    });
+
+    // Photo picker popover toggle
+    photoBtn.addEventListener('click', () => {
+      photoMenu.classList.toggle('hidden');
+    });
+
+    window.selectDemoPhoto = function(sourceName) {
+      photoMenu.classList.add('hidden');
+      alert(`[Demo Simulation] Selected photo: "${sourceName}". Avatar updated in memory.`);
+      isModified = true;
+    };
+
+    window.removeDemoPhoto = function() {
+      photoMenu.classList.add('hidden');
+      alert('[Demo Simulation] Avatar reverted to default placeholder.');
+      isModified = true;
+    };
+
+    window.clearField = function(id) {
+      const el = document.getElementById(id);
+      if (el) {
+        el.value = '';
+        el.focus();
+        checkDirtyState();
+      }
+    };
+
+    window.dismissSuccessBanner = function() {
+      successBanner.classList.add('hidden');
+      if (window.history.length > 1) {
+        window.history.back();
+      }
+    };
+
+    // Save Changes Flow
+    saveBtn.addEventListener('click', () => {
+      // Validate
+      if (fullNameInput.value.trim().length === 0) {
+        fullNameInput.focus();
+        nameError.classList.remove('hidden');
+        return;
+      }
+
+      // Simulated Loading (0.4s)
+      saveSpinner.classList.remove('hidden');
+      saveBtnText.textContent = 'Saving...';
+      saveBtn.disabled = true;
+
+      setTimeout(() => {
+        saveSpinner.classList.add('hidden');
+        saveBtnText.textContent = 'Saved!';
+        saveBtn.disabled = false;
+        
+        // Update baseline so isModified is false
+        initialFormState.fullName = fullNameInput.value;
+        initialFormState.email = emailInput.value;
+        initialFormState.phone = phoneInput.value;
+        initialFormState.secondary = secondaryInput.value;
+        initialFormState.secondaryPhone = secondaryPhoneInput.value;
+        initialFormState.address = addressInput.value;
+        isModified = false;
+
+        // Display lush success banner
+        successBanner.classList.remove('hidden');
+        successBanner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+        setTimeout(() => {
+          saveBtnText.textContent = 'Save Changes';
+        }, 1500);
+      }, 400);
+    });
+
+  })();
+</script></main></body></html>

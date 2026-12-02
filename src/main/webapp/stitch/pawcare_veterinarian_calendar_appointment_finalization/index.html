@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+
+<html lang="en" data-pawcare-palette="deep"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><link rel="stylesheet" href="../../assets/pawcare-tailwind.css"/></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center gap-space-sm"><img alt="PawCare" class="h-8 w-auto object-contain" src="../../assets/pawcare-logo.png"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight leading-none">PawCare</span><span class="font-label-sm text-label-sm text-outline tracking-wider uppercase leading-none mt-1">Clinical Suite</span></div></div><div class="px-space-md py-space-sm"><div class="bg-surface-container-low rounded-DEFAULT px-space-md py-space-sm flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="w-2.5 h-2.5 rounded-full bg-primary-container animate-pulse"></span><span class="font-label-md text-label-md text-on-surface font-semibold">Pine Valley • DEMO-005</span></div><span class="font-label-sm text-label-sm text-primary font-semibold px-2 py-0.5 rounded-full bg-on-primary-container">Active Room</span></div></div><nav class="flex flex-col gap-1 px-space-md mt-space-sm" data-active-classes="bg-primary text-on-primary font-semibold shadow-[0_4px_12px_rgba(8,127,140,0.18)]"><a class="flex items-center px-space-md py-3 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-label-lg text-label-lg" data-path="overview" href="#">Overview</a><a class="flex items-center px-space-md py-3 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-label-lg text-label-lg" data-path="appointments" href="#">Appointments</a><a aria-current="page" class="flex items-center px-space-md py-3 rounded-full transition-all bg-primary text-on-primary font-semibold shadow-[0_4px_12px_rgba(8,127,140,0.18)]" data-path="calendar" href="#">Calendar</a><a class="flex items-center px-space-md py-3 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-label-lg text-label-lg" data-path="clinical-notes" href="#">Clinical Notes</a><a class="flex items-center px-space-md py-3 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-label-lg text-label-lg" data-path="medical-records" href="#">Medical Records</a></nav></div><div class="p-space-md flex flex-col gap-space-sm"><div class="rounded-DEFAULT bg-error-container p-space-md text-on-error-container flex flex-col gap-1"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[20px] text-error">emergency</span><span class="font-label-lg text-label-lg text-on-error-container font-bold">Triage Hotline</span></div><span class="font-body-sm text-body-sm text-on-surface-variant">Direct ER line for urgent trauma &amp; stat admissions</span><a class="mt-1 inline-flex items-center justify-center py-2 px-space-md rounded-full bg-secondary text-on-secondary font-label-md text-label-md font-semibold hover:bg-on-secondary-container transition-colors" data-path="emergency-triage" href="#">Dial Hotline (Ext. 9)</a></div><div class="flex items-center justify-between px-space-sm py-2 text-outline"><span class="font-label-sm text-label-sm">v4.2.0 • DEMO-CLINIC-005</span><span class="material-symbols-outlined text-[16px]">lock</span></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-low text-on-surface"><span class="material-symbols-outlined text-primary text-[20px]">local_hospital</span><div class="flex flex-col"><span class="font-label-sm text-label-sm text-outline leading-tight">Active Facility</span><span class="font-label-md text-label-md font-bold leading-tight">Pine Valley Feline Sanctuary (DEMO-CLINIC-005)</span></div><span class="material-symbols-outlined text-outline text-[18px] ml-1">expand_more</span></div><div class="hidden xl:flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-low"><span class="w-2 h-2 rounded-full bg-primary"></span><span class="font-label-md text-label-md text-on-surface font-semibold">On Duty • Feline Ward 3</span></div></div><div class="flex items-center gap-space-md"><button class="relative p-2 rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant hover:text-on-surface" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 rounded-full bg-secondary ring-2 ring-surface-container-lowest"></span></button><button class="p-2 rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant hover:text-on-surface" type="button"><span class="material-symbols-outlined text-[22px]">help_outline</span></button><div class="h-8 w-px bg-surface-container-high"></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="flex flex-col text-right hidden sm:flex"><span class="font-label-lg text-label-lg font-bold text-on-surface leading-tight">Dr. Melissa Aris, DVM</span><span class="font-label-sm text-label-sm text-outline leading-tight">Lead Feline Specialist</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface flex-1"><div class="flex flex-col w-full">
+<!-- Interactive Toast Notification Placeholder -->
+<div class="fixed bottom-6 right-8 z-50 flex items-center gap-space-md p-space-md bg-inverse-surface text-inverse-on-surface rounded-DEFAULT shadow-2xl transition-all duration-300 transform translate-y-32 opacity-0 pointer-events-none max-w-lg" id="toastNotification">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center flex-shrink-0 text-on-primary">
+<span class="material-symbols-outlined text-[22px]">verified</span>
+</div>
+<div class="flex flex-col flex-1">
+<span class="font-label-lg text-label-lg font-bold text-inverse-on-surface">Appointment Slot Confirmed</span>
+<span class="font-body-sm text-body-sm text-inverse-on-surface/80" id="toastMessage">DEMO-APT-2026-0042 successfully finalized and locked into Suite B for Dr. Melissa Aris. Simulated SMS queued for Sarah Jenkins.</span>
+</div>
+<button class="p-1 rounded-full hover:bg-surface-container-highest/20 text-inverse-on-surface" onclick="dismissToast()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Persistent Demo Safety Notice -->
+<div class="w-full bg-surface-container-highest px-space-lg py-2.5 flex items-center justify-between text-on-surface">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[20px]">science</span>
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md font-bold tracking-wide text-on-surface">DEMO SIMULATION:</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Fictional veterinary scheduling data. Calendar changes and appointment finalization are simulated. No real booking or SMS notifications occur.</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+        SEC-V3 Governed Sandbox
+      </span>
+<span class="font-label-sm text-label-sm text-outline">Clinic ID: DEMO-CLINIC-005</span>
+</div>
+</div>
+<!-- Main Calendar Workspace -->
+<div class="p-space-lg flex flex-col gap-space-md">
+<!-- Top Context & Action Bar -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md bg-surface-container-lowest p-space-lg rounded-DEFAULT shadow-[0_4px_20px_rgba(32,47,70,0.04)]">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Clinical Operations</span>
+<span class="text-outline text-label-sm">•</span>
+<span class="font-label-sm text-label-sm text-outline">Pine Valley Feline Sanctuary (DEMO-CLINIC-005)</span>
+</div>
+<h1 class="font-headline-md text-headline-md font-bold text-on-surface flex items-center gap-3 mt-1">
+          Veterinary Surgical &amp; Outpatient Grid
+          <span class="font-label-sm text-label-sm bg-primary/10 text-primary px-2.5 py-1 rounded-full font-semibold">Feline Specialty Suite</span>
+</h1>
+</div>
+<!-- Quick Date & Navigation Toolbar -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<div class="flex items-center bg-surface-container-low rounded-full p-1 shadow-inner">
+<button class="px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md font-bold shadow-sm transition-all hover:bg-surface-container" id="btnToday">Today</button>
+<div class="flex items-center px-1">
+<button class="w-7 h-7 flex items-center justify-center rounded-full hover:bg-surface-container text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-7 h-7 flex items-center justify-center rounded-full hover:bg-surface-container text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+<span class="px-3 font-title-lg text-title-lg font-bold text-on-surface flex items-center gap-1.5 cursor-pointer">
+            Wednesday, November 4, 2026
+            <span class="material-symbols-outlined text-[18px] text-primary">calendar_month</span>
+</span>
+</div>
+<!-- View Switcher -->
+<div class="flex items-center bg-surface-container-low rounded-full p-1" id="viewModeGroup">
+<button class="view-btn px-3 py-1 rounded-full text-on-surface-variant font-label-md text-label-md font-semibold transition-all hover:text-on-surface" onclick="setView('day')">Day</button>
+<button class="view-btn px-4 py-1 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold shadow-sm transition-all" onclick="setView('week')">Week</button>
+<button class="view-btn px-3 py-1 rounded-full text-on-surface-variant font-label-md text-label-md font-semibold transition-all hover:text-on-surface" onclick="setView('month')">Month</button>
+</div>
+<button class="flex items-center gap-1.5 px-space-md py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md font-semibold shadow-md hover:opacity-95 transition-all" onclick="triggerQuickBookNotice()">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Hold Suite Slot</span>
+</button>
+</div>
+</div>
+<!-- Filter Strip & Summary Banner -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-md">
+<!-- Filter Inputs (Left 7 Cols) -->
+<div class="xl:col-span-7 bg-surface-container-lowest p-space-md rounded-DEFAULT shadow-sm flex flex-col sm:flex-row items-center gap-space-md">
+<!-- Search Field -->
+<div class="relative w-full sm:w-72">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-[18px] text-outline">search</span>
+<input class="w-full pl-9 pr-3 py-2 bg-surface-container-low rounded-full text-body-sm font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary placeholder:text-outline transition-all" id="patientSearchInput" placeholder="Search pet, parent, or ref..." type="text"/>
+</div>
+<div class="flex items-center gap-space-sm w-full sm:w-auto">
+<!-- Clinician Select -->
+<div class="relative flex-1 sm:flex-none">
+<select class="w-full appearance-none pl-3 pr-8 py-2 bg-surface-container-low rounded-full font-label-md text-label-md font-semibold text-on-surface focus:outline-none focus:ring-2 focus:ring-primary cursor-pointer" id="clinicianFilter">
+<option value="all">All Clinicians (2)</option>
+<option selected="" value="aris">Dr. Melissa Aris, DVM, DACVS</option>
+<option value="chen">Dr. Julian Chen, DVM</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-2.5 text-[16px] text-outline pointer-events-none">expand_more</span>
+</div>
+<!-- Suite Select -->
+<div class="relative flex-1 sm:flex-none">
+<select class="w-full appearance-none pl-3 pr-8 py-2 bg-surface-container-low rounded-full font-label-md text-label-md font-semibold text-on-surface focus:outline-none focus:ring-2 focus:ring-primary cursor-pointer" id="suiteFilter">
+<option selected="" value="all">All Suites</option>
+<option value="suite-a">Suite A — Routine/Vaccine</option>
+<option value="suite-b">Suite B — Stress-Free Pheromone</option>
+<option value="suite-c">Suite C — Surgery/Dental</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-2.5 text-[16px] text-outline pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Schedule Summary KPI Ribbon (Right 5 Cols) -->
+<div class="xl:col-span-5 grid grid-cols-2 sm:grid-cols-4 gap-2">
+<div class="bg-surface-container-lowest p-3 rounded-DEFAULT shadow-sm flex flex-col justify-center">
+<span class="font-label-sm text-label-sm text-outline">Total Today</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface mt-0.5">8</span>
+<span class="font-label-sm text-label-sm text-primary font-medium">100% capacity</span>
+</div>
+<div class="bg-tertiary-fixed/30 border-2 border-dashed border-tertiary-container/50 p-3 rounded-DEFAULT shadow-sm flex flex-col justify-center relative overflow-hidden transition-all" id="urgentKpiCard">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-tertiary-container font-semibold">Pending Review</span>
+<span class="w-2 h-2 rounded-full bg-tertiary-container animate-ping"></span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-on-tertiary-fixed mt-0.5" id="pendingCountText">1 Urgent</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-container truncate">Luna • Jenkins</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-DEFAULT shadow-sm flex flex-col justify-center">
+<span class="font-label-sm text-label-sm text-outline">Suite B Load</span>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface mt-0.5">78%</span>
+<span class="font-label-sm text-label-sm text-outline truncate">Feliway Active</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-DEFAULT shadow-sm flex flex-col justify-center">
+<span class="font-label-sm text-label-sm text-outline">Ready Patients</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary mt-0.5" id="confirmedKpiText">7 Ready</span>
+<span class="font-label-sm text-label-sm text-outline">1 Awaiting lock</span>
+</div>
+</div>
+</div>
+<!-- Status Legend Strip -->
+<div class="flex flex-wrap items-center gap-space-md py-1 px-space-sm text-on-surface-variant font-label-md text-label-md">
+<span class="font-bold text-on-surface uppercase text-label-sm tracking-wider">Status Index:</span>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-primary-fixed-dim"></span>
+<span>Confirmed</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-tertiary-fixed border border-tertiary animate-pulse"></span>
+<span class="font-semibold text-tertiary">Accepted — Pending Clinic Finalization</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-primary-container"></span>
+<span>In Consultation / Pre-Op</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-surface-container-highest"></span>
+<span>Completed</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-secondary-fixed"></span>
+<span>Blocked / Surgery Hold</span>
+</div>
+</div>
+<!-- Split Screen: Schedule Grid (Left) + Detail Drawer (Right) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Multi-Suite Timetable Grid (7 Columns on LG, expands if drawer collapsed) -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-DEFAULT shadow-sm overflow-hidden flex flex-col" id="calendarMainColumn">
+<!-- Grid Header: Suites Columns -->
+<div class="grid grid-cols-12 bg-surface-container-low border-b border-surface-container">
+<div class="col-span-2 py-3 px-3 text-center font-label-md text-label-md font-bold text-outline uppercase tracking-wider">
+            Time
+          </div>
+<div class="col-span-3 py-3 px-3 border-l border-surface-container">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">Suite A</span>
+<span class="font-label-sm text-label-sm text-outline truncate">Routine &amp; Vaccine</span>
+</div>
+</div>
+<div class="col-span-4 py-3 px-3 border-l border-surface-container bg-surface-container/40">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-primary flex items-center gap-1">
+                  Suite B
+                  <span class="material-symbols-outlined text-[14px]">spa</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Stress-Free Feline Exam</span>
+</div>
+<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-primary/10 text-primary uppercase">Diffuser ON</span>
+</div>
+</div>
+<div class="col-span-3 py-3 px-3 border-l border-surface-container">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">Suite C</span>
+<span class="font-label-sm text-label-sm text-outline truncate">Surgery &amp; Dental</span>
+</div>
+</div>
+</div>
+<!-- Timetable Rows Container -->
+<div class="relative divide-y divide-surface-container-high/60 text-body-sm">
+<!-- 08:00 AM Row -->
+<div class="grid grid-cols-12 min-h-[72px] hover:bg-surface/50 transition-colors">
+<div class="col-span-2 p-2.5 text-right font-label-sm text-label-sm text-outline font-semibold select-none">
+              08:00 AM
+            </div>
+<!-- Suite A: 08:30 Barnaby -->
+<div class="col-span-3 p-1.5 relative border-l border-surface-container">
+<div class="mt-4 p-2 rounded-DEFAULT bg-primary-fixed-dim/25 text-on-surface shadow-sm cursor-pointer hover:shadow-md transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold text-primary">08:30 - 09:15</span>
+<span class="material-symbols-outlined text-[14px] text-primary">check_circle</span>
+</div>
+<div class="font-label-md text-label-md font-bold truncate">Barnaby (2y DSH)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">David Miller • Vaccines</div>
+</div>
+</div>
+<!-- Suite B: Open -->
+<div class="col-span-4 p-1.5 border-l border-surface-container bg-surface-container/20">
+<div class="h-full flex items-center justify-center text-outline/50 font-label-sm text-label-sm italic">
+                Pheromone Pre-Cycle
+              </div>
+</div>
+<!-- Suite C: Prep -->
+<div class="col-span-3 p-1.5 border-l border-surface-container">
+<div class="p-1.5 rounded-DEFAULT bg-surface-container text-on-surface-variant text-[11px] font-medium">
+                Surgical Tray Prep (Dental)
+              </div>
+</div>
+</div>
+<!-- 09:00 AM Row -->
+<div class="grid grid-cols-12 min-h-[76px] hover:bg-surface/50 transition-colors">
+<div class="col-span-2 p-2.5 text-right font-label-sm text-label-sm text-outline font-semibold select-none">
+              09:00 AM
+            </div>
+<!-- Suite A: Buffer -->
+<div class="col-span-3 p-1.5 border-l border-surface-container">
+<div class="h-6 rounded bg-surface-container-low/40"></div>
+</div>
+<!-- Suite B: Clean -->
+<div class="col-span-4 p-1.5 border-l border-surface-container bg-surface-container/20"></div>
+<!-- Suite C: 09:30 Oliver -->
+<div class="col-span-3 p-1.5 border-l border-surface-container">
+<div class="p-2 rounded-DEFAULT bg-primary-fixed-dim/30 text-on-surface shadow-sm cursor-pointer hover:shadow-md transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold text-primary">09:30 - 10:30</span>
+<span class="material-symbols-outlined text-[14px] text-primary">check_circle</span>
+</div>
+<div class="font-label-md text-label-md font-bold truncate">Oliver (8y Maine Coon)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">Amanda Vance • Dental</div>
+</div>
+</div>
+</div>
+<!-- 10:00 AM Row -->
+<div class="grid grid-cols-12 min-h-[76px] hover:bg-surface/50 transition-colors">
+<div class="col-span-2 p-2.5 text-right font-label-sm text-label-sm text-outline font-semibold select-none">
+              10:00 AM
+            </div>
+<!-- Suite A: 10:00 Cleo -->
+<div class="col-span-3 p-1.5 border-l border-surface-container">
+<div class="p-2 rounded-DEFAULT bg-primary-fixed-dim/25 text-on-surface shadow-sm cursor-pointer hover:shadow-md transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold text-primary">10:00 - 10:45</span>
+<span class="material-symbols-outlined text-[14px] text-primary">check_circle</span>
+</div>
+<div class="font-label-md text-label-md font-bold truncate">Cleo (6y Persian)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">Elena Rostova • Derm</div>
+</div>
+</div>
+<!-- Suite B: Buffer Room -->
+<div class="col-span-4 p-1.5 border-l border-surface-container bg-surface-container/20">
+<div class="h-full flex items-center justify-center text-outline/60 font-label-sm text-label-sm">
+                Feliway Warm-Up Session
+              </div>
+</div>
+<!-- Suite C: Ongoing Oliver -->
+<div class="col-span-3 p-1.5 border-l border-surface-container">
+<div class="text-[11px] text-outline italic pl-2 pt-1">Oliver consult active...</div>
+</div>
+</div>
+<!-- 11:00 AM Row (CRITICAL EVENT: LUNA PENDING FINALIZATION) -->
+<div class="grid grid-cols-12 min-h-[105px] bg-tertiary-fixed/10 hover:bg-tertiary-fixed/15 transition-colors">
+<div class="col-span-2 p-2.5 text-right font-label-sm text-label-sm text-outline font-bold select-none">
+              11:00 AM
+            </div>
+<!-- Suite A: Open slot -->
+<div class="col-span-3 p-1.5 border-l border-surface-container flex items-center justify-center">
+<span class="text-outline font-label-sm text-label-sm italic">Available Room Slot</span>
+</div>
+<!-- Suite B: LUNA (Interactive Spotlight Event) -->
+<div class="col-span-4 p-1.5 border-l border-surface-container bg-surface-container/10">
+<div class="relative p-2.5 rounded-DEFAULT bg-tertiary-fixed/35 border-2 border-dashed border-tertiary-container shadow-sm hover:shadow-lg transition-all cursor-pointer group" id="lunaEventCard" onclick="selectLunaEvent()">
+<div class="flex items-center justify-between gap-1 mb-1">
+<span class="font-label-sm text-label-sm font-bold text-on-tertiary-fixed flex items-center gap-1" id="lunaTimeBadge">
+<span class="material-symbols-outlined text-[15px] text-tertiary-container animate-spin">hourglass_top</span>
+                    11:00 - 11:30 AM
+                  </span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold shadow-xs" id="lunaStatusPill">
+                    PENDING FINALIZATION
+                  </span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex-shrink-0 overflow-hidden shadow-xs">
+<img class="w-full h-full object-cover" data-alt="A sleek, gentle tortoiseshell and domestic shorthair cat with intelligent amber eyes looking calmly into the camera inside a clinical pet care setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB40FdmBZyC2K93rjAaDqWb8pQqZTIaYLXOQxoSqcuDFhu5WMlDKebQYh7jfmDqb42NVGD60mdJZjHQezakdq6m92Vd1CwPzP34lBTJslY3oFaN1fuijxRTVmNcSaoR7ZCbppBNBteDXE3QgJjQada-lMh7kjgNdb0JbwXKPjkd0EZOLbHnwydK9SSkvLstTVhdDl3UFaQaBoyyZfKeFngsShWTDYCS_qFQPzFS-tA"/>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="font-label-md text-label-md font-bold text-on-surface truncate flex items-center gap-1">
+                      Luna (4y DSH)
+                      <span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">Sarah Jenkins • Digestive (30m)</div>
+</div>
+</div>
+<div class="mt-2 pt-1.5 border-t border-tertiary/20 flex items-center justify-between text-on-tertiary-container font-label-sm text-label-sm font-semibold">
+<span>Clinician: Dr. Aris</span>
+<span class="text-primary font-bold group-hover:underline flex items-center">
+                    Inspect Dossier
+                    <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Suite C: 11:00 Room Sterilization -->
+<div class="col-span-3 p-1.5 border-l border-surface-container">
+<div class="p-2 rounded bg-surface-container-high/60 text-on-surface-variant text-[11px]">
+                Dental Suite UV Sanitation Cycle
+              </div>
+</div>
+</div>
+<!-- 11:30 AM - 12:30 PM Row (Suite B Hold) -->
+<div class="grid grid-cols-12 min-h-[72px] hover:bg-surface/50 transition-colors">
+<div class="col-span-2 p-2.5 text-right font-label-sm text-label-sm text-outline font-semibold select-none">
+              11:30 AM
+            </div>
+<!-- Suite A -->
+<div class="col-span-3 p-1.5 border-l border-surface-container"></div>
+<!-- Suite B: Sanitization Hold -->
+<div class="col-span-4 p-1.5 border-l border-surface-container bg-surface-container/30">
+<div class="p-2 rounded bg-secondary-fixed/40 text-on-secondary-fixed-variant flex items-center gap-1.5 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">cleaning_services</span>
+<span class="truncate">Suite Sanitization &amp; Pheromone Recharge</span>
+</div>
+</div>
+<!-- Suite C -->
+<div class="col-span-3 p-1.5 border-l border-surface-container"></div>
+</div>
+<!-- 12:30 PM Row (Lunch / Admin Hour) -->
+<div class="grid grid-cols-12 min-h-[48px] bg-surface-container-low/30">
+<div class="col-span-2 p-2 text-right font-label-sm text-label-sm text-outline font-bold select-none">
+              12:30 PM
+            </div>
+<div class="col-span-10 p-2 border-l border-surface-container flex items-center justify-center text-outline font-label-sm text-label-sm tracking-wider uppercase">
+              Staff Clinical Conference &amp; Charting Break
+            </div>
+</div>
+<!-- 01:30 PM Row -->
+<div class="grid grid-cols-12 min-h-[76px] hover:bg-surface/50 transition-colors">
+<div class="col-span-2 p-2.5 text-right font-label-sm text-label-sm text-outline font-semibold select-none">
+              01:30 PM
+            </div>
+<!-- Suite A -->
+<div class="col-span-3 p-1.5 border-l border-surface-container"></div>
+<!-- Suite B: 01:30 Milo -->
+<div class="col-span-4 p-1.5 border-l border-surface-container bg-surface-container/20">
+<div class="p-2 rounded-DEFAULT bg-primary-fixed-dim/25 text-on-surface shadow-sm cursor-pointer hover:shadow-md transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold text-primary">01:30 - 02:30 PM</span>
+<span class="material-symbols-outlined text-[14px] text-primary">check_circle</span>
+</div>
+<div class="font-label-md text-label-md font-bold truncate">Milo (2y DSH)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">Marcus Vance • Post-Op Suture Removal</div>
+</div>
+</div>
+<!-- Suite C -->
+<div class="col-span-3 p-1.5 border-l border-surface-container"></div>
+</div>
+<!-- 03:00 PM Row -->
+<div class="grid grid-cols-12 min-h-[76px] hover:bg-surface/50 transition-colors">
+<div class="col-span-2 p-2.5 text-right font-label-sm text-label-sm text-outline font-semibold select-none">
+              03:00 PM
+            </div>
+<!-- Suite A: 03:00 Jasper -->
+<div class="col-span-3 p-1.5 border-l border-surface-container">
+<div class="p-2 rounded-DEFAULT bg-primary-fixed-dim/25 text-on-surface shadow-sm cursor-pointer hover:shadow-md transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold text-primary">03:00 - 03:45 PM</span>
+<span class="material-symbols-outlined text-[14px] text-primary">check_circle</span>
+</div>
+<div class="font-label-md text-label-md font-bold truncate">Jasper (1y British Shorthair)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">Chloe Bennett • Kitten Booster</div>
+</div>
+</div>
+<!-- Suite B -->
+<div class="col-span-4 p-1.5 border-l border-surface-container bg-surface-container/20"></div>
+<!-- Suite C -->
+<div class="col-span-3 p-1.5 border-l border-surface-container"></div>
+</div>
+<!-- 04:00 PM Row -->
+<div class="grid grid-cols-12 min-h-[76px] hover:bg-surface/50 transition-colors">
+<div class="col-span-2 p-2.5 text-right font-label-sm text-label-sm text-outline font-semibold select-none">
+              04:00 PM
+            </div>
+<!-- Suite A -->
+<div class="col-span-3 p-1.5 border-l border-surface-container"></div>
+<!-- Suite B: 04:00 Willow -->
+<div class="col-span-4 p-1.5 border-l border-surface-container bg-surface-container/20">
+<div class="p-2 rounded-DEFAULT bg-primary-fixed-dim/25 text-on-surface shadow-sm cursor-pointer hover:shadow-md transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold text-primary">04:00 - 04:30 PM</span>
+<span class="material-symbols-outlined text-[14px] text-primary">check_circle</span>
+</div>
+<div class="font-label-md text-label-md font-bold truncate">Willow (5y Siamese)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">Robert Ross • Weight Consult</div>
+</div>
+</div>
+<!-- Suite C -->
+<div class="col-span-3 p-1.5 border-l border-surface-container"></div>
+</div>
+</div>
+</div>
+<!-- Detail Inspection Drawer (Right 5 Columns) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md" id="calendarDrawerColumn">
+<!-- Main Drawer Card -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-[0_8px_30px_rgba(32,47,70,0.06)] flex flex-col gap-space-md">
+<!-- Drawer Header & Status Badge -->
+<div class="flex items-start justify-between pb-space-sm border-b border-surface-container">
+<div class="flex items-center gap-space-md">
+<div class="w-14 h-14 rounded-full bg-surface-container-highest overflow-hidden ring-4 ring-tertiary/20 flex-shrink-0" id="drawerAvatarRing">
+<img class="w-full h-full object-cover" data-alt="Close-up portrait of Luna, a Domestic Shorthair cat resting comfortably on a warm clinic fleece blanket, alert and expressive" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJ66dBDvnKbLbC76E801L8An4C4wRzKfQkCWD9wNrIilKG0K5fe2q0gdRuj1uhXvSqcV_7Vvqi5CGZA7C-Tp-RNYvae41VPs2uUNd4O8FCmVH86O1KmH0cmsu9gpDjYZbqYiE3QNCTFSWpaFGSjbyepZTZag5njNpLSym-ZXrs6yKvbPtqfr5bc-v8VkD_210eSE1qL6c1LaRtWv47IYikjYZupopxSbCmuI0vTEY"/>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface">Luna</h2>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface-variant">4y 2m • 4.10 kg</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Domestic Shorthair • Microchip #985141002931</span>
+<span class="font-body-sm text-body-sm text-outline">Parent: <strong class="text-on-surface font-semibold">Sarah Jenkins</strong> (SMS Verified: 541-555-0184)</span>
+</div>
+</div>
+<button class="p-1 rounded-full hover:bg-surface-container text-outline" title="Close drawer view">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Current Workflow Status Callout Banner -->
+<div class="p-3.5 rounded-DEFAULT bg-tertiary-fixed/30 text-on-tertiary-container flex items-center justify-between transition-all" id="drawerStatusBanner">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-tertiary text-[24px]" id="bannerIcon">pending_actions</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-tertiary-fixed" id="bannerStatusTitle">ACCEPTED — PENDING CLINIC FINALIZATION</span>
+<span class="font-body-sm text-body-sm text-on-tertiary-container" id="bannerStatusSub">Pet parent accepted proposed alternative slot via mobile portal</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm font-bold px-2 py-1 bg-surface-container-lowest/80 rounded shadow-xs text-on-surface">Ref: DEMO-APT-2026-0042</span>
+</div>
+<!-- Proposal & Acceptance Audit Dossier -->
+<div class="flex flex-col gap-2 bg-surface-container-low p-space-md rounded-DEFAULT">
+<span class="font-label-md text-label-md font-bold text-on-surface uppercase tracking-wider flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">history_edu</span>
+              Triage &amp; Alternative Proposal Trail
+            </span>
+<div class="grid grid-cols-1 gap-2 pt-1 font-body-sm text-body-sm">
+<div class="flex items-start justify-between bg-surface-container-lowest p-2 rounded">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Original Request (Declined)</span>
+<span class="font-medium text-on-surface line-through">Mon, Nov 2, 2026 @ 10:30 AM</span>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-secondary-fixed/40 text-on-secondary-fixed-variant">Room Conflict (ER Laparoscopy)</span>
+</div>
+<div class="flex items-start justify-between bg-surface-container-lowest p-2 rounded">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Alternative Offered by Clinic</span>
+<span class="font-semibold text-primary">Wed, Nov 4, 2026 @ 11:00 AM – 11:30 AM</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Sent Nov 1, 09:35 AM</span>
+</div>
+<div class="flex items-start justify-between bg-surface-container-lowest p-2 rounded">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Parent Decision Timestamp</span>
+<span class="font-semibold text-tertiary flex items-center gap-1" id="parentDecisionText">
+<span class="material-symbols-outlined text-[15px]">done_all</span>
+                    Accepted by Sarah Jenkins (09:48 AM PST)
+                  </span>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container text-on-surface">Web Proposal #0018</span>
+</div>
+</div>
+</div>
+<!-- Clinical Assignment & Room Specifications -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="bg-surface-container-low p-3 rounded-DEFAULT flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Attending Clinician</span>
+<span class="font-label-md text-label-md font-bold text-on-surface mt-0.5">Dr. Melissa Aris, DVM</span>
+<span class="font-label-sm text-label-sm text-primary">DACVS • Feline Surgery</span>
+</div>
+<div class="bg-surface-container-low p-3 rounded-DEFAULT flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Assigned Vet Tech</span>
+<span class="font-label-md text-label-md font-bold text-on-surface mt-0.5">Sora Tanaka, CVT</span>
+<span class="font-label-sm text-label-sm text-outline">Certified Fear-Free</span>
+</div>
+<div class="bg-surface-container-low p-3 rounded-DEFAULT col-span-2 flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Target Room Suite</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">Suite B (Pheromone Chamber)</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Feliway active diffuser, ambient 22°C warm towel incubator, direct curbside intake path to eliminate dog lobby corridor transit.
+              </span>
+</div>
+</div>
+<!-- Reason for Visit & Reception Intake Notes -->
+<div class="flex flex-col gap-1.5 bg-surface-container-low/60 p-3 rounded-DEFAULT">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold text-on-surface uppercase tracking-wide">Presenting Complaint</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary-container/20 text-on-secondary-container font-semibold">Priority 2 Gastro</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+              Digestive Concerns: Pet parent reported 2 acute vomiting episodes over last 36 hours, ~50% reduced appetite, mild lethargy, and closet-hiding behavior.
+            </p>
+<div class="mt-1 pt-1 border-t border-surface-container text-[12px] text-on-surface-variant flex items-start gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary flex-shrink-0">info</span>
+<span><strong>Intake Instructions:</strong> Sarah confirmed fasting Luna from 07:00 AM on morning of exam. Soft carrier with familiar home fleece requested.</span>
+</div>
+</div>
+<!-- Lifecycle Milestone Steps -->
+<div class="flex flex-col gap-2 pt-1">
+<span class="font-label-sm text-label-sm font-bold text-outline uppercase tracking-wider">Workflow Progression</span>
+<div class="flex items-center justify-between relative px-2">
+<div class="absolute left-6 right-6 top-3.5 h-0.5 bg-surface-container-high -z-0"></div>
+<!-- Step 1 -->
+<div class="flex flex-col items-center z-10">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-label-sm font-bold">
+                  ✓
+                </div>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold mt-1">Requested</span>
+<span class="text-[10px] text-outline">Nov 1, 09:14</span>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center z-10">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-label-sm font-bold">
+                  ✓
+                </div>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold mt-1">Offered</span>
+<span class="text-[10px] text-outline">Nov 1, 09:35</span>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center z-10">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-label-sm font-bold">
+                  ✓
+                </div>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold mt-1">Accepted</span>
+<span class="text-[10px] text-outline">Nov 1, 09:48</span>
+</div>
+<!-- Step 4 -->
+<div class="flex flex-col items-center z-10">
+<div class="w-7 h-7 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center font-label-sm text-label-sm font-bold animate-pulse" id="step4Node">
+                  4
+                </div>
+<span class="font-label-sm text-label-sm text-tertiary font-bold mt-1" id="step4Label">Lock EMR</span>
+<span class="text-[10px] text-tertiary font-semibold" id="step4Sub">Action Due</span>
+</div>
+</div>
+</div>
+<!-- Drawer Action Controls -->
+<div class="pt-space-sm border-t border-surface-container flex flex-col gap-2.5">
+<button class="w-full py-3 px-space-md rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg font-bold shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2" id="btnFinalizeSlot" onclick="finalizeLunaAppointment()">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+<span>Finalize &amp; Confirm Appointment</span>
+</button>
+<div class="grid grid-cols-2 gap-2">
+<button class="py-2.5 px-3 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1.5" onclick="openMedicalVaultSim()">
+<span class="material-symbols-outlined text-[18px]">folder_shared</span>
+<span>Patient Medical Vault</span>
+</button>
+<button class="py-2.5 px-3 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1.5" onclick="returnToTriageSim()">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Reception Triage Queue</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Ambient Room Telemetry & Comfort Feed -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-space-md shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">thermostat</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">Suite B Room Telemetry</span>
+<span class="font-body-sm text-body-sm text-outline">Temp: 21.8°C • Humidity: 46% • Feliway Diffusion: Nominal</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-primary/10 text-primary font-bold">Optimal Range</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  let isLunaFinalized = false;
+
+  function finalizeLunaAppointment() {
+    if (isLunaFinalized) {
+      showToast("Appointment DEMO-APT-2026-0042 is already locked into Suite B.");
+      return;
+    }
+
+    isLunaFinalized = true;
+
+    // 1. Update Calendar Card for Luna
+    const eventCard = document.getElementById('lunaEventCard');
+    eventCard.className = "relative p-2.5 rounded-DEFAULT bg-primary-fixed-dim/30 border border-primary text-on-surface shadow-sm hover:shadow-md transition-all cursor-pointer group";
+    
+    const timeBadge = document.getElementById('lunaTimeBadge');
+    timeBadge.className = "font-label-sm text-label-sm font-bold text-primary flex items-center gap-1";
+    timeBadge.innerHTML = '<span class="material-symbols-outlined text-[15px] text-primary">check_circle</span> 11:00 - 11:30 AM';
+
+    const statusPill = document.getElementById('lunaStatusPill');
+    statusPill.className = "px-2 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold shadow-xs";
+    statusPill.textContent = "CONFIRMED & EMR LOCKED";
+
+    // 2. Update Drawer Elements
+    const drawerRing = document.getElementById('drawerAvatarRing');
+    drawerRing.className = "w-14 h-14 rounded-full bg-surface-container-highest overflow-hidden ring-4 ring-primary/30 flex-shrink-0";
+
+    const drawerBanner = document.getElementById('drawerStatusBanner');
+    drawerBanner.className = "p-3.5 rounded-DEFAULT bg-primary-fixed-dim/40 text-on-primary-fixed-variant flex items-center justify-between transition-all";
+
+    const bannerIcon = document.getElementById('bannerIcon');
+    bannerIcon.textContent = "verified";
+    bannerIcon.className = "material-symbols-outlined text-primary text-[24px]";
+
+    document.getElementById('bannerStatusTitle').textContent = "CONFIRMED & EMR LOCKED";
+    document.getElementById('bannerStatusSub').textContent = "Clinical slot reserved in Suite B. Attending: Dr. Melissa Aris, DVM.";
+
+    // 3. Update Lifecycle Step 4
+    const step4Node = document.getElementById('step4Node');
+    step4Node.className = "w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-label-sm font-bold";
+    step4Node.innerHTML = "✓";
+
+    const step4Label = document.getElementById('step4Label');
+    step4Label.className = "font-label-sm text-label-sm text-on-surface font-semibold mt-1";
+    step4Label.textContent = "Locked";
+
+    const step4Sub = document.getElementById('step4Sub');
+    step4Sub.className = "text-[10px] text-outline font-normal";
+    step4Sub.textContent = "EMR Synced";
+
+    // 4. Update Button Action in Drawer
+    const btnFinalize = document.getElementById('btnFinalizeSlot');
+    btnFinalize.className = "w-full py-3 px-space-md rounded-full bg-surface-container-highest text-on-surface font-label-lg text-label-lg font-bold transition-all flex items-center justify-center gap-2 cursor-default";
+    btnFinalize.innerHTML = '<span class="material-symbols-outlined text-[20px] text-primary">task_alt</span> <span>Appointment Finalized &amp; Locked</span>';
+
+    // 5. Update KPI Cards
+    const urgentKpi = document.getElementById('urgentKpiCard');
+    urgentKpi.className = "bg-surface-container-lowest p-3 rounded-DEFAULT shadow-sm flex flex-col justify-center transition-all";
+    urgentKpi.innerHTML = `
+      <span class="font-label-sm text-label-sm text-outline">Pending Review</span>
+      <span class="font-headline-sm text-headline-sm font-bold text-on-surface mt-0.5">0 Urgent</span>
+      <span class="font-label-sm text-label-sm text-primary">All triaged</span>
+    `;
+
+    document.getElementById('confirmedKpiText').textContent = "8 Ready";
+
+    // 6. Trigger Toast Notification
+    showToast("Appointment DEMO-APT-2026-0042 successfully finalized and locked into Suite B for Dr. Melissa Aris. Simulated SMS queued for Sarah Jenkins.");
+  }
+
+  function selectLunaEvent() {
+    const drawer = document.getElementById('calendarDrawerColumn');
+    drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  function showToast(msg) {
+    const toast = document.getElementById('toastNotification');
+    const toastMsg = document.getElementById('toastMessage');
+    if (toast && toastMsg) {
+      toastMsg.textContent = msg;
+      toast.classList.remove('translate-y-32', 'opacity-0', 'pointer-events-none');
+      setTimeout(() => {
+        dismissToast();
+      }, 5500);
+    }
+  }
+
+  function dismissToast() {
+    const toast = document.getElementById('toastNotification');
+    if (toast) {
+      toast.classList.add('translate-y-32', 'opacity-0', 'pointer-events-none');
+    }
+  }
+
+  function setView(mode) {
+    const buttons = document.querySelectorAll('#viewModeGroup .view-btn');
+    buttons.forEach(btn => {
+      btn.className = "view-btn px-3 py-1 rounded-full text-on-surface-variant font-label-md text-label-md font-semibold transition-all hover:text-on-surface";
+    });
+    event.currentTarget.className = "view-btn px-4 py-1 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold shadow-sm transition-all";
+    showToast(`Switched calendar timetable to ${mode.toUpperCase()} view simulation.`);
+  }
+
+  function triggerQuickBookNotice() {
+    showToast("Suite Hold Tool opened for DEMO-CLINIC-005. Direct doctor holds restricted to active licensed staff.");
+  }
+
+  function openMedicalVaultSim() {
+    showToast("Opening Secure Medical Records Vault for Luna (Parent: Sarah Jenkins)...");
+  }
+
+  function returnToTriageSim() {
+    showToast("Navigating back to Triage Reception Desk Queue (DEMO-CLINIC-005)...");
+  }
+
+  // Quick Client-Side Filter Interactions
+  document.getElementById('suiteFilter').addEventListener('change', function(e) {
+    showToast(`Filtered grid view to: ${e.target.options[e.target.selectedIndex].text}`);
+  });
+
+  document.getElementById('clinicianFilter').addEventListener('change', function(e) {
+    showToast(`Calendar clinician filter: ${e.target.options[e.target.selectedIndex].text}`);
+  });
+
+  document.getElementById('patientSearchInput').addEventListener('input', function(e) {
+    const query = e.target.value.toLowerCase();
+    const lunaCard = document.getElementById('lunaEventCard');
+    if (lunaCard) {
+      if (query === '' || 'luna'.includes(query) || 'sarah'.includes(query) || '0042'.includes(query)) {
+        lunaCard.style.opacity = '1';
+      } else {
+        lunaCard.style.opacity = '0.35';
+      }
+    }
+  });
+</script></main></div></body></html>

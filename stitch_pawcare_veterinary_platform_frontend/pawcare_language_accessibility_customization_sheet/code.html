@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#f9f9ff;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary": "#ffffff", "on-surface": "#0c1c32", "primary-container": "#087f8c", "inverse-on-surface": "#ebf1ff", "on-primary-fixed-variant": "#004f57", "surface-container-low": "#f0f3ff", "secondary-fixed": "#ffdad8", "surface-dim": "#cbdbf9", "on-primary": "#ffffff", "primary-fixed": "#95f1ff", "surface-container-high": "#dee8ff", "outline": "#6e797b", "on-primary-fixed": "#001f24", "secondary-container": "#ff6b6b", "background": "#f9f9ff", "on-primary-container": "#effdff", "on-secondary-fixed-variant": "#8c1520", "surface-bright": "#f9f9ff", "on-background": "#0c1c32", "on-secondary-fixed": "#410006", "surface-container": "#e7eeff", "inverse-surface": "#223148", "on-tertiary-fixed-variant": "#5d4200", "on-error": "#ffffff", "on-tertiary-fixed": "#261900", "surface-container-highest": "#d5e3ff", "error": "#ba1a1a", "primary-fixed-dim": "#79d4e2", "inverse-primary": "#79d4e2", "on-surface-variant": "#3e494a", "surface-variant": "#d5e3ff", "on-secondary": "#ffffff", "tertiary-fixed-dim": "#f4be4e", "secondary-fixed-dim": "#ffb3b0", "tertiary-fixed": "#ffdea4", "tertiary-container": "#956c00", "on-secondary-container": "#6d0010", "surface-tint": "#006874", "secondary": "#ae2f34", "surface-container-lowest": "#ffffff", "tertiary": "#765500", "surface": "#f9f9ff", "on-error-container": "#93000a", "outline-variant": "#bdc9ca", "error-container": "#ffdad6", "primary": "#00646f", "on-tertiary-container": "#fff9f5" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "space-xl": "2.5rem", "margin": "1.5rem", "space-md": "1rem", "gutter": "1.5rem" }, "fontFamily": { "display-lg-mobile": ["Plus Jakarta Sans"], "title-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-sm": ["Manrope"], "headline-md": ["Plus Jakarta Sans"], "body-md": ["Manrope"], "display-lg": ["Plus Jakarta Sans"], "body-lg": ["Manrope"], "body-sm": ["Manrope"], "label-md": ["Manrope"], "headline-sm": ["Plus Jakarta Sans"], "label-lg": ["Manrope"] }, "fontSize": { "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "title-lg": ["18px", {"lineHeight": "24px", "fontWeight": "600"}], "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}], "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600"}], "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}], "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}], "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}], "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}], "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}], "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}], "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Go back" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/60 transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back_ios_new</span></button><h1 class="font-title-lg text-title-lg text-on-surface tracking-tight line-clamp-1">Language &amp; Accessibility Customization Sheet</h1></div><div class="flex items-center gap-space-sm"><button aria-label="Close" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/60 transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">close</span></button></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface flex-grow"><div class="flex flex-col w-full pb-32">
+<!-- Governance Simulation Banner -->
+<aside aria-label="Demo notice" class="w-full bg-surface-container-high text-on-surface-variant px-space-md py-space-xs mb-space-md rounded-DEFAULT shadow-sm">
+<div class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary mt-0.5" style="font-variation-settings: 'FILL' 1;">info</span>
+<div class="flex flex-col min-w-0">
+<p class="font-label-sm text-label-sm tracking-wider uppercase text-primary font-bold">
+          DEMO SIMULATION • DEMO-CLINIC-005
+        </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+          Fictional preference panel. Settings previewed in local session memory; does not alter OS accessibility or clinic APIs.
+        </p>
+<div class="flex items-center gap-space-sm mt-0.5">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Pine Valley Feline Sanctuary</span>
+<span class="font-label-sm text-label-sm text-outline">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Simulated: Nov 20, 2026</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Sheet Header Meta -->
+<section class="flex items-center justify-between gap-space-sm mb-space-lg">
+<div class="flex flex-col min-w-0">
+<h2 class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">Language &amp; Accessibility</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Personalize reading comfort, visual clarity, and language preferences.</p>
+</div>
+<button class="shrink-0 px-space-sm py-1.5 rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md transition-colors active:scale-95" id="reset-defaults-top" type="button">
+      Reset All
+    </button>
+</section>
+<!-- Status Notification Chip -->
+<div class="hidden mb-space-md px-space-md py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-label-md flex items-center justify-between shadow-sm animate-pulse" id="status-pill-banner">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+      Interactive Preview Applied
+    </span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider bg-primary text-on-primary px-2 py-0.5 rounded-full">Session Only</span>
+</div>
+<!-- SECTION A: LANGUAGE SELECTION & LIVE PREVIEW -->
+<section aria-labelledby="lang-section-heading" class="flex flex-col gap-space-sm mb-space-xl">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">translate</span>
+<h3 class="font-title-lg text-title-lg text-on-surface" id="lang-section-heading">App Display Language</h3>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant">3 Supported</span>
+</div>
+<!-- Language Selector Cards -->
+<div aria-label="Language selection" class="grid grid-cols-1 gap-space-sm" role="radiogroup">
+<!-- English Card -->
+<button aria-checked="true" class="lang-option w-full text-left p-space-md rounded-DEFAULT bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex items-center justify-between" data-lang="en" id="lang-en" role="radio" type="button">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-title-lg text-title-lg text-primary font-bold">
+            EN
+          </div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold truncate">English (US)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">English (United States)</span>
+</div>
+</div>
+<div class="lang-check w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+</button>
+<!-- French Card -->
+<button aria-checked="false" class="lang-option w-full text-left p-space-md rounded-DEFAULT bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex items-center justify-between" data-lang="fr" id="lang-fr" role="radio" type="button">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-title-lg text-title-lg text-primary font-bold">
+            FR
+          </div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Français</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Français (France / Canada)</span>
+</div>
+</div>
+<div class="lang-check hidden w-6 h-6 rounded-full bg-primary text-on-primary items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+</button>
+<!-- Arabic Card (RTL) -->
+<button aria-checked="false" class="lang-option w-full text-left p-space-md rounded-DEFAULT bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex items-center justify-between" data-lang="ar" id="lang-ar" role="radio" type="button">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-title-lg text-title-lg text-primary font-bold">
+            عر
+          </div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold truncate">العربية</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.2 bg-tertiary-fixed text-on-tertiary-fixed rounded">RTL</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">العربية (Arabic) • RTL Preview</span>
+</div>
+</div>
+<div class="lang-check hidden w-6 h-6 rounded-full bg-primary text-on-primary items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+</button>
+</div>
+<!-- Live Preview Card with Dynamic RTL/LTR -->
+<div class="mt-space-xs rounded-DEFAULT bg-surface-container p-space-md transition-all duration-300" id="preview-container">
+<div class="flex items-center justify-between mb-space-xs">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">visibility</span>
+<span class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">Live Locale Card Preview</span>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface font-medium" id="preview-mode-tag">LTR • Default</span>
+</div>
+<!-- Card Display Body -->
+<div class="rounded-DEFAULT bg-surface-container-lowest p-space-md shadow-sm transition-all duration-200" id="preview-bubble">
+<div class="flex items-center gap-space-sm mb-space-sm" id="preview-pet-row">
+<div class="w-11 h-11 rounded-full overflow-hidden shrink-0 bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Close up photograph of Luna, a gentle brown tabby cat with bright amber eyes and a teal collar sitting peacefully on warm linen." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyuBOoslmUpnr1gDehFVqH2DuS_34jseCBodRNGMpRYmFmiH7QHlmc3Fz5wG0zJdg2zOCrNO0nSYY23kcLhwvXnpx4TR_JRIkpaWsyXz_PZl3gzinIQlkCsYUBsGS17IpR2cF0abR8d7mc_Eo0TI8SIJDTMlaZERNeFmlUT8a1Oo0K1t_1fm_aXPVXujbaj9wbn65aDU59lav8-PMa9eYykvyTTeBM5ZvSiHAQ6qI"/>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-title-lg text-title-lg text-on-surface font-bold">Luna</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.2 bg-primary-fixed text-on-primary-fixed font-semibold rounded-full">Domestic Short Hair</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="preview-dosage-meta">Next Treatment: In 4 Days</span>
+</div>
+</div>
+<!-- Dynamic translated text container -->
+<div class="rounded-DEFAULT bg-surface-container-low p-space-sm transition-all" id="preview-text-box">
+<p class="font-title-lg text-title-lg text-on-surface font-semibold" id="preview-main-text">
+            Preventive Care Reminder: Revolution Plus for Luna
+          </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1" id="preview-sub-text">
+            Scheduled monthly topical parasite preventative application.
+          </p>
+</div>
+<p class="hidden mt-space-sm font-label-sm text-label-sm text-tertiary bg-tertiary-fixed/30 p-space-xs rounded-DEFAULT" id="rtl-disclaimer">
+          Prototype RTL Preview: Visual demonstration of text alignment and numerals. Full translation requires clinic locale bundle.
+        </p>
+</div>
+</div>
+</section>
+<!-- SECTION B: ACCESSIBILITY PREFERENCES -->
+<section aria-labelledby="a11y-section-heading" class="flex flex-col gap-space-lg mb-space-xl">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">accessibility_new</span>
+<h3 class="font-title-lg text-title-lg text-on-surface" id="a11y-section-heading">Accessibility Preferences</h3>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-bold">WCAG AAA</span>
+</div>
+<!-- Text Scale Segmented Control -->
+<div class="flex flex-col gap-space-xs rounded-DEFAULT bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Interface Text Size</span>
+<span class="font-label-md text-label-md text-primary font-bold" id="text-size-readout">100% (Default)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-xs">Scales cards, medical notes, dosage amounts, and clinical chat.</p>
+<!-- 4-step segmented pill selector -->
+<div aria-label="Text Size Selector" class="grid grid-cols-4 gap-1 p-1 bg-surface-container rounded-DEFAULT" role="group">
+<button class="text-scale-btn py-2 px-1 rounded-DEFAULT text-center transition-all bg-transparent text-on-surface-variant hover:text-on-surface" data-scale="85" type="button">
+<span class="font-label-sm text-label-sm font-bold block">85%</span>
+<span class="font-label-sm text-label-sm block opacity-75">Small</span>
+</button>
+<button class="text-scale-btn py-2 px-1 rounded-DEFAULT text-center transition-all bg-surface-container-lowest text-primary shadow-sm" data-scale="100" type="button">
+<span class="font-label-sm text-label-sm font-bold block">100%</span>
+<span class="font-label-sm text-label-sm block opacity-75">Default</span>
+</button>
+<button class="text-scale-btn py-2 px-1 rounded-DEFAULT text-center transition-all bg-transparent text-on-surface-variant hover:text-on-surface" data-scale="115" type="button">
+<span class="font-label-sm text-label-sm font-bold block">115%</span>
+<span class="font-label-sm text-label-sm block opacity-75">Large</span>
+</button>
+<button class="text-scale-btn py-2 px-1 rounded-DEFAULT text-center transition-all bg-transparent text-on-surface-variant hover:text-on-surface" data-scale="130" type="button">
+<span class="font-label-sm text-label-sm font-bold block">130%</span>
+<span class="font-label-sm text-label-sm block opacity-75">Extra</span>
+</button>
+</div>
+<!-- Live Scaling Sample Bubble -->
+<div class="mt-space-sm p-space-sm rounded-DEFAULT bg-surface-container-low transition-all duration-200" id="scale-sample-box">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block mb-1">Scale Preview</span>
+<p class="font-body-md text-body-md text-on-surface leading-snug" id="sample-scalable-text">
+          Dr. Bennett: "Luna's post-spay incision is healing cleanly. Continue oral anti-inflammatory for 48 hours."
+        </p>
+</div>
+</div>
+<!-- Visual Clarity & Motor Toggles -->
+<div class="flex flex-col gap-space-sm rounded-DEFAULT bg-surface-container-lowest p-space-md shadow-sm">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold mb-space-xs">Clarity &amp; Motor Accommodations</span>
+<!-- 1. High Contrast -->
+<div class="flex items-start justify-between gap-space-sm py-space-xs">
+<div class="flex flex-col min-w-0 pr-2">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">High Contrast Mode</span>
+<span class="preview-active-pill hidden font-label-sm text-label-sm px-1.5 py-0.2 rounded-full bg-primary-container text-on-primary-container">PREVIEW ACTIVE</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Increases color contrast on cards, borders, and buttons to meet AAA guidelines.</span>
+</div>
+<button aria-checked="false" class="toggle-switch shrink-0 w-12 h-7 rounded-full bg-surface-container-high transition-colors p-0.5 relative" data-toggle="high-contrast" role="switch" type="button">
+<span class="toggle-knob block w-6 h-6 rounded-full bg-surface-container-lowest shadow-sm transition-transform"></span>
+</button>
+</div>
+<div class="h-px bg-surface-container my-1"></div>
+<!-- 2. Reduce Motion -->
+<div class="flex items-start justify-between gap-space-sm py-space-xs">
+<div class="flex flex-col min-w-0 pr-2">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Reduce Motion</span>
+<span class="preview-active-pill hidden font-label-sm text-label-sm px-1.5 py-0.2 rounded-full bg-primary-container text-on-primary-container">PREVIEW ACTIVE</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Minimizes parallax, auto-playing animations, and page transitions.</span>
+</div>
+<button aria-checked="false" class="toggle-switch shrink-0 w-12 h-7 rounded-full bg-surface-container-high transition-colors p-0.5 relative" data-toggle="reduce-motion" role="switch" type="button">
+<span class="toggle-knob block w-6 h-6 rounded-full bg-surface-container-lowest shadow-sm transition-transform"></span>
+</button>
+</div>
+<div class="h-px bg-surface-container my-1"></div>
+<!-- 3. Clear Component Labels -->
+<div class="flex items-start justify-between gap-space-sm py-space-xs">
+<div class="flex flex-col min-w-0 pr-2">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Clear Component Labels</span>
+<span class="preview-active-pill hidden font-label-sm text-label-sm px-1.5 py-0.2 rounded-full bg-primary-container text-on-primary-container">PREVIEW ACTIVE</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Adds persistent text labels alongside all navigation and toolbar icons.</span>
+</div>
+<button aria-checked="false" class="toggle-switch shrink-0 w-12 h-7 rounded-full bg-surface-container-high transition-colors p-0.5 relative" data-toggle="clear-labels" role="switch" type="button">
+<span class="toggle-knob block w-6 h-6 rounded-full bg-surface-container-lowest shadow-sm transition-transform"></span>
+</button>
+</div>
+<div class="h-px bg-surface-container my-1"></div>
+<!-- 4. Larger Touch Targets -->
+<div class="flex items-start justify-between gap-space-sm py-space-xs">
+<div class="flex flex-col min-w-0 pr-2">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Larger Touch Targets</span>
+<span class="preview-active-pill hidden font-label-sm text-label-sm px-1.5 py-0.2 rounded-full bg-primary-container text-on-primary-container">PREVIEW ACTIVE</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Expands interactive touch hit-areas to a minimum of 52px for motor ease.</span>
+</div>
+<button aria-checked="false" class="toggle-switch shrink-0 w-12 h-7 rounded-full bg-surface-container-high transition-colors p-0.5 relative" data-toggle="touch-targets" role="switch" type="button">
+<span class="toggle-knob block w-6 h-6 rounded-full bg-surface-container-lowest shadow-sm transition-transform"></span>
+</button>
+</div>
+<div class="h-px bg-surface-container my-1"></div>
+<!-- 5. Screen Reader & Audio Assistance -->
+<div class="flex items-start justify-between gap-space-sm py-space-xs">
+<div class="flex flex-col min-w-0 pr-2">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Screen Reader &amp; Audio Guidance</span>
+<span class="preview-active-pill hidden font-label-sm text-label-sm px-1.5 py-0.2 rounded-full bg-primary-container text-on-primary-container">PREVIEW ACTIVE</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Enables semantic ARIA descriptions and verbose audio assistance prompts.</span>
+</div>
+<button aria-checked="false" class="toggle-switch shrink-0 w-12 h-7 rounded-full bg-surface-container-high transition-colors p-0.5 relative" data-toggle="screen-reader" role="switch" type="button">
+<span class="toggle-knob block w-6 h-6 rounded-full bg-surface-container-lowest shadow-sm transition-transform"></span>
+</button>
+</div>
+</div>
+</section>
+<!-- Sticky Confirmation Action Bar -->
+<aside aria-label="Save settings" class="fixed bottom-0 left-0 right-0 z-40 bg-surface/90 backdrop-blur-xl px-margin py-space-md shadow-[0_-4px_20px_rgba(0,0,0,0.06)] pb-safe">
+<div class="max-w-md mx-auto flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm">
+<button class="flex-1 h-12 rounded-full bg-surface-container text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high active:scale-98 transition-all flex items-center justify-center" id="btn-cancel" type="button">
+          Cancel
+        </button>
+<button class="flex-[2] h-12 rounded-full bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:opacity-95 shadow-md active:scale-98 transition-all flex items-center justify-center gap-1.5" id="btn-save" type="button">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+          Save Preferences
+        </button>
+</div>
+<div class="text-center">
+<button class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors py-1" id="reset-defaults-bottom" type="button">
+          Reset all to default settings
+        </button>
+</div>
+</div>
+</aside>
+<!-- Toast Notification Modal/Toast -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-300 w-11/12 max-w-sm" id="save-toast">
+<div class="bg-inverse-surface text-inverse-on-surface px-space-md py-space-sm rounded-DEFAULT shadow-xl flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary-fixed text-[24px]">verified</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg font-bold">Preferences Saved!</span>
+<span class="font-body-sm text-body-sm text-inverse-on-surface/80">Stored in local session memory for demo testing.</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    // Language dictionary
+    const langData = {
+      en: {
+        dir: 'ltr',
+        tag: 'LTR • English',
+        main: 'Preventive Care Reminder: Revolution Plus for Luna',
+        sub: 'Scheduled monthly topical parasite preventative application.',
+        meta: 'Next Treatment: In 4 Days'
+      },
+      fr: {
+        dir: 'ltr',
+        tag: 'LTR • Français',
+        main: 'Rappel de soins préventifs : Revolution Plus pour Luna',
+        sub: 'Application mensuelle programmée du traitement antiparasitaire topique.',
+        meta: 'Prochain traitement : dans 4 jours'
+      },
+      ar: {
+        dir: 'rtl',
+        tag: 'RTL • العربية (Preview)',
+        main: 'تذكير الرعاية الوقائية: ريفوليوشن بلس لـ لونا',
+        sub: 'الموعد الشهري المحدد لوضع العلاج الموضعي للوقاية من الطفيليات.',
+        meta: 'العلاج القادم: خلال 4 أيام'
+      }
+    };
+
+    const langButtons = document.querySelectorAll('.lang-option');
+    const previewContainer = document.getElementById('preview-container');
+    const previewBubble = document.getElementById('preview-bubble');
+    const previewModeTag = document.getElementById('preview-mode-tag');
+    const previewMainText = document.getElementById('preview-main-text');
+    const previewSubText = document.getElementById('preview-sub-text');
+    const previewDosageMeta = document.getElementById('preview-dosage-meta');
+    const rtlDisclaimer = document.getElementById('rtl-disclaimer');
+    const statusPill = document.getElementById('status-pill-banner');
+
+    function selectLanguage(langKey) {
+      langButtons.forEach(btn => {
+        const isSelected = btn.dataset.lang === langKey;
+        btn.setAttribute('aria-checked', isSelected ? 'true' : 'false');
+        const check = btn.querySelector('.lang-check');
+        if (isSelected) {
+          btn.classList.add('bg-surface-container-low');
+          check.classList.remove('hidden');
+          check.classList.add('flex');
+        } else {
+          btn.classList.remove('bg-surface-container-low');
+          check.classList.add('hidden');
+          check.classList.remove('flex');
+        }
+      });
+
+      const data = langData[langKey];
+      if (data) {
+        previewModeTag.textContent = data.tag;
+        previewMainText.textContent = data.main;
+        previewSubText.textContent = data.sub;
+        previewDosageMeta.textContent = data.meta;
+
+        if (data.dir === 'rtl') {
+          previewBubble.setAttribute('dir', 'rtl');
+          previewBubble.classList.add('text-right');
+          rtlDisclaimer.classList.remove('hidden');
+        } else {
+          previewBubble.setAttribute('dir', 'ltr');
+          previewBubble.classList.remove('text-right');
+          rtlDisclaimer.classList.add('hidden');
+        }
+        triggerStatusPill();
+      }
+    }
+
+    langButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        selectLanguage(btn.dataset.lang);
+      });
+    });
+
+    // Text Scale Logic
+    const scaleButtons = document.querySelectorAll('.text-scale-btn');
+    const sampleText = document.getElementById('sample-scalable-text');
+    const sizeReadout = document.getElementById('text-size-readout');
+
+    const scaleStyles = {
+      '85': { size: '12px', label: '85% (Small)' },
+      '100': { size: '14px', label: '100% (Default)' },
+      '115': { size: '16.5px', label: '115% (Large)' },
+      '130': { size: '18.5px', label: '130% (Extra Large)' }
+    };
+
+    scaleButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        scaleButtons.forEach(b => {
+          b.classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+          b.classList.add('bg-transparent', 'text-on-surface-variant');
+        });
+        btn.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+        btn.classList.remove('bg-transparent', 'text-on-surface-variant');
+
+        const scale = btn.dataset.scale;
+        const config = scaleStyles[scale];
+        if (config) {
+          sampleText.style.fontSize = config.size;
+          sampleText.style.lineHeight = (parseFloat(config.size) * 1.45) + 'px';
+          sizeReadout.textContent = config.label;
+          triggerStatusPill();
+        }
+      });
+    });
+
+    // Toggles Logic
+    const toggles = document.querySelectorAll('.toggle-switch');
+
+    toggles.forEach(toggle => {
+      toggle.addEventListener('click', () => {
+        const isChecked = toggle.getAttribute('aria-checked') === 'true';
+        const nextState = !isChecked;
+        toggle.setAttribute('aria-checked', String(nextState));
+
+        const knob = toggle.querySelector('.toggle-knob');
+        const parentRow = toggle.closest('.flex');
+        const pill = parentRow ? parentRow.querySelector('.preview-active-pill') : null;
+
+        if (nextState) {
+          toggle.classList.remove('bg-surface-container-high');
+          toggle.classList.add('bg-primary-container');
+          knob.classList.add('translate-x-5');
+          if (pill) pill.classList.remove('hidden');
+        } else {
+          toggle.classList.add('bg-surface-container-high');
+          toggle.classList.remove('bg-primary-container');
+          knob.classList.remove('translate-x-5');
+          if (pill) pill.classList.add('hidden');
+        }
+        triggerStatusPill();
+      });
+    });
+
+    function triggerStatusPill() {
+      if (statusPill) {
+        statusPill.classList.remove('hidden');
+      }
+    }
+
+    // Reset Defaults
+    function resetAllDefaults() {
+      selectLanguage('en');
+
+      // reset scale to 100
+      const defaultScaleBtn = document.querySelector('.text-scale-btn[data-scale="100"]');
+      if (defaultScaleBtn) defaultScaleBtn.click();
+
+      // reset switches
+      toggles.forEach(toggle => {
+        if (toggle.getAttribute('aria-checked') === 'true') {
+          toggle.click();
+        }
+      });
+
+      if (statusPill) {
+        statusPill.classList.add('hidden');
+      }
+    }
+
+    document.getElementById('reset-defaults-top')?.addEventListener('click', resetAllDefaults);
+    document.getElementById('reset-defaults-bottom')?.addEventListener('click', resetAllDefaults);
+    document.getElementById('btn-cancel')?.addEventListener('click', () => {
+      resetAllDefaults();
+      window.history.back();
+    });
+
+    // Save Toast
+    const saveBtn = document.getElementById('btn-save');
+    const toast = document.getElementById('save-toast');
+
+    saveBtn?.addEventListener('click', () => {
+      if (toast) {
+        toast.classList.remove('opacity-0');
+        toast.classList.add('opacity-100');
+        setTimeout(() => {
+          toast.classList.remove('opacity-100');
+          toast.classList.add('opacity-0');
+        }, 2800);
+      }
+    });
+  })();
+</script></main></body></html>

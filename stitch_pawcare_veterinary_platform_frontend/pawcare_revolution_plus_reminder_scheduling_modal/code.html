@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary-fixed": "#261900", "on-primary-fixed": "#001f24", "secondary-container": "#ff6b6b", "on-primary": "#ffffff", "on-tertiary": "#ffffff", "on-background": "#0c1c32", "surface-tint": "#006874", "surface-container": "#e7eeff", "tertiary": "#765500", "surface-container-low": "#f0f3ff", "surface-container-high": "#dee8ff", "tertiary-fixed": "#ffdea4", "tertiary-container": "#956c00", "inverse-surface": "#223148", "outline": "#6e797b", "secondary-fixed": "#ffdad8", "on-tertiary-container": "#fff9f5", "primary": "#00646f", "on-error": "#ffffff", "outline-variant": "#bdc9ca", "on-surface-variant": "#3e494a", "surface-container-highest": "#d5e3ff", "background": "#f9f9ff", "tertiary-fixed-dim": "#f4be4e", "error-container": "#ffdad6", "on-primary-container": "#effdff", "secondary": "#ae2f34", "on-tertiary-fixed-variant": "#5d4200", "error": "#ba1a1a", "primary-fixed-dim": "#79d4e2", "inverse-on-surface": "#ebf1ff", "primary-fixed": "#95f1ff", "surface": "#f9f9ff", "on-secondary-fixed": "#410006", "on-secondary-fixed-variant": "#8c1520", "inverse-primary": "#79d4e2", "on-secondary": "#ffffff", "surface-bright": "#f9f9ff", "secondary-fixed-dim": "#ffb3b0", "on-primary-fixed-variant": "#004f57", "primary-container": "#087f8c", "surface-variant": "#d5e3ff", "surface-dim": "#cbdbf9", "on-surface": "#0c1c32", "on-error-container": "#93000a", "surface-container-lowest": "#ffffff", "on-secondary-container": "#6d0010" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "gutter": "1.5rem", "margin": "1.5rem", "space-sm": "0.5rem", "space-md": "1rem", "space-xl": "2.5rem", "space-lg": "1.5rem" }, "fontFamily": { "label-sm": ["Manrope"], "label-md": ["Manrope"], "headline-md": ["Plus Jakarta Sans"], "title-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "body-lg": ["Manrope"], "headline-sm": ["Plus Jakarta Sans"], "body-sm": ["Manrope"], "headline-lg": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"], "label-lg": ["Manrope"], "body-md": ["Manrope"] }, "fontSize": { "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "title-lg": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface min-h-screen relative overflow-x-hidden antialiased"><div class="fixed inset-0 z-0 bg-background pointer-events-none select-none flex flex-col"><header class="h-16 px-gutter flex items-center justify-between bg-surface pt-safe"><div class="flex items-center gap-space-sm"><img alt="Modern, friendly, and trustworthy vector-style logo for 'PawCare', a digital veterinary and pet-care platform. Combine a stylized paw print with a heart or subtle veterinary medical cross inside the main pad. Use Vibrant Teal (#087F8C) as the primary mark color, Coral (#FF6B6B) for the heart accent, and Midnight Navy (#202F46) for clean, rounded geometric typography. Clean white background, flat vector aesthetic, high contrast, no clutter.. Design context: - Primary color: #087f8c
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-full
+. The logo should be visually consistent with these brand tokens." class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrA-DqKZEBjt0hNyVGogixgG0bec8GJslC6Tc7C3k2A5t7nFkABfHc2KqWE36VT-78qewAlHeDlPgZF3iKnh_xpm0bUzBx0SYbdTyepV89Gxj4dozjht4TgN2DRAilAXm4G4X4mj1uBzemQAA9wXbdkcXirX7KVVsMo4Ay_x7DcWlBIi07ts7p4xx6fc-m2XYrLwceKHWHczkd0Ynhtq9NTMcb-nFB0N0vlsRKPQEfOF"/><span class="font-headline-sm text-headline-sm text-on-surface">PawCare</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></header><div class="p-gutter space-y-space-md opacity-40"><div class="h-28 rounded-lg bg-surface-container-highest"></div><div class="h-44 rounded-lg bg-surface-container-high"></div><div class="h-36 rounded-lg bg-surface-container-low"></div></div></div><div class="fixed inset-0 z-10 bg-on-surface/40 backdrop-blur-sm transition-opacity"></div><div class="relative z-20 min-h-screen flex flex-col justify-end pt-12"><div class="w-full bg-surface-container-lowest rounded-t-[28px] shadow-[0_-8px_32px_rgba(12,28,50,0.14)] flex flex-col max-h-[813px]"><div class="pt-space-sm pb-space-xs flex justify-center items-center"><div class="w-10 h-1.5 rounded-full bg-outline-variant"></div></div><div class="h-14 px-gutter flex items-center justify-between shrink-0"><h1 class="font-title-lg text-title-lg text-on-surface">Book Telehealth Consult</h1><button aria-label="Close" class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-high text-on-surface-variant transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[20px]">close</span></button></div><main class="flex-1 overflow-y-auto px-gutter py-space-md bg-surface-container-lowest"><div class="flex flex-col w-full pb-6 space-y-space-md">
+<!-- Fictional Governance Banner -->
+<div class="p-space-sm rounded-lg bg-surface-container-high text-on-surface-variant flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary shrink-0 mt-0.5">verified_user</span>
+<p class="font-label-sm text-label-sm leading-tight text-on-surface-variant">
+<span class="font-bold text-on-surface">DEMO SIMULATION</span> — Fictional reminder configuration. No real medication reminder, alarm, or treatment is scheduled. • Pine Valley Feline Sanctuary • DEMO-CLINIC-005
+    </p>
+</div>
+<!-- Header Persona Pill -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="relative shrink-0">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm" data-alt="A warm, adorable portrait of a healthy domestic shorthair tuxedo cat with bright green eyes, sitting in gentle morning sunlight with soft warm cream and teal background elements." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGLXSWPtbWOC1WvBCZT6j7H1109vQulODOpYs1iKc9CzTu3uZyxa2QUL8fmslFR0UVZgeE8IeC9yKEIYjRrUO_3qPdE_-_YCjFP1wYVNsqsUI54ouEsydxMEr4XoNWiLzqCVlssbq10PIU3ocDx7V-jPL6KDc6EHAKAhWjHdiTtaI8pIlRPAwITCChdsECYR_s7Ein-xTWWRsblUGJOBitBYOaavfsw_WOHk1pPJs"/>
+<div class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[12px]">pets</span>
+</div>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-space-xs">
+<h2 class="font-title-lg text-title-lg text-on-surface truncate">Luna</h2>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-primary shrink-0">Cat</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Domestic Shorthair • 4y 2m • Sarah Jenkins</p>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-highest text-primary font-label-sm text-label-sm font-semibold shrink-0">
+      APT-2026-0042
+    </span>
+</div>
+<!-- Preventive Card Focus -->
+<div class="p-space-md rounded-lg bg-surface-container-lowest shadow-sm space-y-space-sm">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">vaccines</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-semibold">Active Prescription</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Revolution Plus</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Topical preventive (Selamectin &amp; Sarolaner)</p>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">Demo Protocol</span>
+</div>
+<div class="p-space-sm rounded-DEFAULT bg-surface-container-low text-on-surface-variant flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-tertiary shrink-0">info</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Administer monthly as directed by your licensed veterinarian.</p>
+</div>
+</div>
+<!-- Input 1: Title -->
+<div class="space-y-space-xs">
+<label class="font-label-lg text-label-lg text-on-surface block" for="reminder-title">Reminder Label</label>
+<div class="relative">
+<input class="w-full h-12 px-space-md rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest shadow-inner transition-colors" id="reminder-title" type="text" value="Revolution Plus — Monthly Preventive"/>
+<div class="absolute right-3 top-3 text-primary">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</div>
+</div>
+</div>
+<!-- Input 2: Target Date Selector -->
+<div class="p-space-md rounded-lg bg-surface-container-lowest shadow-sm space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">calendar_today</span>
+<span class="font-label-lg text-label-lg text-on-surface">Target Dose Date</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold" id="date-badge">
+        Due in 10 Days
+      </span>
+</div>
+<!-- Active Selected Date Display -->
+<div class="p-space-sm rounded-DEFAULT bg-surface-container-low flex items-center justify-between">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Scheduled Application</p>
+<p class="font-headline-sm text-headline-sm text-on-surface" id="selected-date-text">Fri, Nov 20, 2026</p>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shadow-sm" id="calendar-toggle-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">edit_calendar</span>
+</button>
+</div>
+<!-- Quick Date Chips -->
+<div class="flex items-center gap-space-xs overflow-x-auto py-1">
+<button class="date-chip shrink-0 px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" data-badge="In 7 Days" data-date="Tue, Nov 17, 2026" type="button">
+        +1 Week (Nov 17)
+      </button>
+<button class="date-chip shrink-0 px-3 py-1.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md transition-colors" data-badge="Due in 10 Days" data-date="Fri, Nov 20, 2026" type="button">
+        Target (Nov 20)
+      </button>
+<button class="date-chip shrink-0 px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" data-badge="In 14 Days" data-date="Tue, Nov 24, 2026" type="button">
+        +2 Weeks (Nov 24)
+      </button>
+<button class="date-chip shrink-0 px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" data-badge="In 21 Days" data-date="Tue, Dec 01, 2026" type="button">
+        Dec 01
+      </button>
+</div>
+</div>
+<!-- Input 3: Preferred Time -->
+<div class="p-space-md rounded-lg bg-surface-container-lowest shadow-sm space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">schedule</span>
+<span class="font-label-lg text-label-lg text-on-surface">Application Time</span>
+</div>
+<span class="font-label-md text-label-md text-primary font-semibold" id="selected-time-display">09:00 AM</span>
+</div>
+<!-- Time Chips -->
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="time-chip p-space-sm rounded-DEFAULT bg-surface-container-low text-on-surface text-left transition-colors flex items-center justify-between" data-time="08:00 AM" type="button">
+<div>
+<p class="font-label-md text-label-md font-semibold">08:00 AM</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Breakfast treat</p>
+</div>
+<span class="material-symbols-outlined text-[16px] text-outline-variant checkmark hidden">check_circle</span>
+</button>
+<button class="time-chip p-space-sm rounded-DEFAULT bg-primary-container text-on-primary text-left transition-colors flex items-center justify-between active-time" data-time="09:00 AM" type="button">
+<div>
+<p class="font-label-md text-label-md font-semibold">09:00 AM</p>
+<p class="font-body-sm text-body-sm opacity-90">Morning routine</p>
+</div>
+<span class="material-symbols-outlined text-[16px] text-on-primary checkmark block">check_circle</span>
+</button>
+<button class="time-chip p-space-sm rounded-DEFAULT bg-surface-container-low text-on-surface text-left transition-colors flex items-center justify-between" data-time="01:00 PM" type="button">
+<div>
+<p class="font-label-md text-label-md font-semibold">01:00 PM</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Midday nap</p>
+</div>
+<span class="material-symbols-outlined text-[16px] text-outline-variant checkmark hidden">check_circle</span>
+</button>
+<button class="time-chip p-space-sm rounded-DEFAULT bg-surface-container-low text-on-surface text-left transition-colors flex items-center justify-between" data-time="07:00 PM" type="button">
+<div>
+<p class="font-label-md text-label-md font-semibold">07:00 PM</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Evening cuddle</p>
+</div>
+<span class="material-symbols-outlined text-[16px] text-outline-variant checkmark hidden">check_circle</span>
+</button>
+</div>
+</div>
+<!-- Input 4: Frequency Cadence -->
+<div class="p-space-md rounded-lg bg-surface-container-lowest shadow-sm space-y-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">repeat</span>
+<span class="font-label-lg text-label-lg text-on-surface">Repeat Cadence</span>
+</div>
+<div class="space-y-space-xs">
+<label class="cadence-option flex items-center justify-between p-space-sm rounded-DEFAULT bg-surface-container-low cursor-pointer transition-colors">
+<div class="flex items-center gap-space-sm">
+<input checked="" class="w-4 h-4 accent-primary" name="cadence" type="radio" value="monthly"/>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Every Month (Standard Dose)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Prevents flea, tick, heartworm, &amp; ear mites</p>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm">Vet Ideal</span>
+</label>
+<label class="cadence-option flex items-center justify-between p-space-sm rounded-DEFAULT bg-surface-container-lowest cursor-pointer transition-colors">
+<div class="flex items-center gap-space-sm">
+<input class="w-4 h-4 accent-primary" name="cadence" type="radio" value="quarterly"/>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Every 3 Months</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Quarterly check-in sequence</p>
+</div>
+</div>
+</label>
+<label class="cadence-option flex items-center justify-between p-space-sm rounded-DEFAULT bg-surface-container-lowest cursor-pointer transition-colors">
+<div class="flex items-center gap-space-sm">
+<input class="w-4 h-4 accent-primary" name="cadence" type="radio" value="single"/>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">One-time Application</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Single simulated event</p>
+</div>
+</div>
+</label>
+</div>
+</div>
+<!-- Notification Channel Switches -->
+<div class="p-space-md rounded-lg bg-surface-container-lowest shadow-sm space-y-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">notifications_active</span>
+<span class="font-label-lg text-label-lg text-on-surface">Notification Channels</span>
+</div>
+<!-- Toggle 1: Push -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">phone_iphone</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">PawCare Mobile Push</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Instant sound &amp; badge prompt</p>
+</div>
+</div>
+<button class="toggle-btn w-12 h-6 rounded-full bg-primary-container p-0.5 transition-colors relative" data-checked="true" type="button">
+<div class="toggle-circle w-5 h-5 rounded-full bg-surface-container-lowest shadow-md transform translate-x-6 transition-transform"></div>
+</button>
+</div>
+<!-- Toggle 2: SMS -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">sms</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">SMS to (555) 019-2834</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sarah's verified mobile</p>
+</div>
+</div>
+<button class="toggle-btn w-12 h-6 rounded-full bg-surface-container-highest p-0.5 transition-colors relative" data-checked="false" type="button">
+<div class="toggle-circle w-5 h-5 rounded-full bg-surface-container-lowest shadow-md transform translate-x-0 transition-transform"></div>
+</button>
+</div>
+<!-- Toggle 3: Early Warning -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">alarm_on</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Advance Warning</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Notify 24 hours prior to dose</p>
+</div>
+</div>
+<button class="toggle-btn w-12 h-6 rounded-full bg-primary-container p-0.5 transition-colors relative" data-checked="true" type="button">
+<div class="toggle-circle w-5 h-5 rounded-full bg-surface-container-lowest shadow-md transform translate-x-6 transition-transform"></div>
+</button>
+</div>
+</div>
+<!-- Veterinary Instructions Pill -->
+<div class="p-space-md rounded-lg bg-surface-container-low space-y-space-xs">
+<div class="flex items-center gap-space-sm">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="A friendly and professional female veterinarian portrait in clinic scrubs, smiling warmly with a stethoscope, framed softly in bright natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDttP-2Q5mkolr0hvdv_rLikWmW_R-59769ZC1a0OK2ad6lZQbrlYvNeueZU_7X_Ngzup6FVKXTULt3gvPU4XmoimfHAWkK_Rj9K3xF3S3xz-sv3AUC27iEOsqWk0fWoemUOoGAXnqrDoIvdIqyEGGtB0N2YYOZFAECdOiLRwIRhpF3aEcBN5EIA2rgza2kDDFC3EMDh5UiLVDEnR5KdavUcba1vUFaHh69pud65bg"/>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Dr. Melissa Aris, DVM</p>
+<p class="font-body-sm text-body-sm text-primary">Pine Valley Veterinary Care</p>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">
+      “Part Luna’s fur at the base of the neck between the shoulder blades until bare skin is visible. Apply entire contents directly onto skin in one spot.”
+    </p>
+</div>
+<!-- Interactive Toast Notification Alert (Hidden initially) -->
+<div class="hidden fixed top-4 left-4 right-4 z-50 p-space-md rounded-lg bg-inverse-surface text-inverse-on-surface shadow-2xl flex items-start gap-space-sm transition-all duration-300" id="sim-toast">
+<span class="material-symbols-outlined text-primary-fixed-dim text-[24px] shrink-0">check_circle</span>
+<div class="flex-1 min-w-0">
+<p class="font-label-lg text-label-lg font-bold text-inverse-on-surface">Reminder Saved!</p>
+<p class="font-body-sm text-body-sm text-inverse-on-surface opacity-90 mt-0.5" id="toast-message">
+        Fictional schedule set for Fri, Nov 20, 2026 at 09:00 AM.
+      </p>
+<p class="font-label-sm text-label-sm text-primary-fixed-dim mt-1">Prototype state updated • No real push notification sent</p>
+</div>
+<button class="text-inverse-on-surface opacity-70 hover:opacity-100 p-1" id="dismiss-toast" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Custom Action Trigger for Parent Shell Button -->
+<div class="pt-2">
+<button class="w-full h-12 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-md flex items-center justify-center gap-space-xs active:scale-[0.98] transition-transform" id="preview-save-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">task_alt</span>
+      Save Reminder (Simulation)
+    </button>
+</div>
+</div>
+<script>
+  (function initReminderModal() {
+    let currentDate = "Fri, Nov 20, 2026";
+    let currentTime = "09:00 AM";
+
+    // Date Chips
+    const dateChips = document.querySelectorAll('.date-chip');
+    const dateText = document.getElementById('selected-date-text');
+    const dateBadge = document.getElementById('date-badge');
+
+    dateChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        dateChips.forEach(c => {
+          c.classList.remove('bg-primary-container', 'text-on-primary');
+          c.classList.add('bg-surface-container-high', 'text-on-surface');
+        });
+        chip.classList.add('bg-primary-container', 'text-on-primary');
+        chip.classList.remove('bg-surface-container-high', 'text-on-surface');
+
+        currentDate = chip.getAttribute('data-date');
+        const badge = chip.getAttribute('data-badge');
+        if (dateText) dateText.textContent = currentDate;
+        if (dateBadge) dateBadge.textContent = badge;
+      });
+    });
+
+    // Time Chips
+    const timeChips = document.querySelectorAll('.time-chip');
+    const timeDisplay = document.getElementById('selected-time-display');
+
+    timeChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        timeChips.forEach(c => {
+          c.classList.remove('bg-primary-container', 'text-on-primary', 'active-time');
+          c.classList.add('bg-surface-container-low', 'text-on-surface');
+          const check = c.querySelector('.checkmark');
+          if (check) {
+            check.classList.add('hidden');
+            check.classList.remove('text-on-primary');
+            check.classList.add('text-outline-variant');
+          }
+        });
+
+        chip.classList.remove('bg-surface-container-low', 'text-on-surface');
+        chip.classList.add('bg-primary-container', 'text-on-primary', 'active-time');
+        const activeCheck = chip.querySelector('.checkmark');
+        if (activeCheck) {
+          activeCheck.classList.remove('hidden', 'text-outline-variant');
+          activeCheck.classList.add('text-on-primary');
+        }
+
+        currentTime = chip.getAttribute('data-time');
+        if (timeDisplay) timeDisplay.textContent = currentTime;
+      });
+    });
+
+    // Toggle Switches
+    const toggles = document.querySelectorAll('.toggle-btn');
+    toggles.forEach(toggle => {
+      toggle.addEventListener('click', () => {
+        const isChecked = toggle.getAttribute('data-checked') === 'true';
+        const circle = toggle.querySelector('.toggle-circle');
+
+        if (isChecked) {
+          toggle.setAttribute('data-checked', 'false');
+          toggle.classList.remove('bg-primary-container');
+          toggle.classList.add('bg-surface-container-highest');
+          circle.classList.remove('translate-x-6');
+          circle.classList.add('translate-x-0');
+        } else {
+          toggle.setAttribute('data-checked', 'true');
+          toggle.classList.remove('bg-surface-container-highest');
+          toggle.classList.add('bg-primary-container');
+          circle.classList.remove('translate-x-0');
+          circle.classList.add('translate-x-6');
+        }
+      });
+    });
+
+    // Toast Interaction Trigger
+    const saveBtn = document.getElementById('preview-save-btn');
+    const toast = document.getElementById('sim-toast');
+    const toastMessage = document.getElementById('toast-message');
+    const dismissBtn = document.getElementById('dismiss-toast');
+
+    function triggerConfirmation() {
+      if (!toast) return;
+      if (toastMessage) {
+        toastMessage.textContent = `Fictional schedule set for ${currentDate} at ${currentTime}.`;
+      }
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 4500);
+    }
+
+    if (saveBtn) {
+      saveBtn.addEventListener('click', triggerConfirmation);
+    }
+
+    // Connect Shell Submit Button if present
+    const shellSubmit = document.querySelector('button[type="submit"]');
+    if (shellSubmit) {
+      shellSubmit.addEventListener('click', (e) => {
+        e.preventDefault();
+        triggerConfirmation();
+      });
+    }
+
+    if (dismissBtn) {
+      dismissBtn.addEventListener('click', () => {
+        toast.classList.add('hidden');
+      });
+    }
+  })();
+</script></main><div class="sticky bottom-0 z-10 w-full px-gutter py-space-md pb-safe bg-surface-container-lowest/90 backdrop-blur-md flex items-center gap-space-sm"><button class="h-12 px-space-lg rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container min-w-[44px] transition-colors" onclick="history.back()" type="button">Cancel</button><button class="flex-1 h-12 px-space-lg rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-[0_4px_16px_rgba(8,127,140,0.25)] hover:opacity-95 transition-opacity min-w-[44px]" type="submit">Confirm &amp; Continue</button></div></div></div></body></html>

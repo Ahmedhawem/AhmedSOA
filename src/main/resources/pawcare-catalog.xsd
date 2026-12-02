@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+    <xs:simpleType name="CodeType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[A-Z0-9_]{2,30}"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:simpleType name="NonEmptyNameType">
+        <xs:restriction base="xs:string">
+            <xs:minLength value="1"/>
+            <xs:maxLength value="120"/>
+            <xs:pattern value="\S(.*\S)?"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:simpleType name="SizeCategoryType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="SMALL"/>
+            <xs:enumeration value="MEDIUM"/>
+            <xs:enumeration value="LARGE"/>
+            <xs:enumeration value="N_A"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:complexType name="BreedType">
+        <xs:attribute name="code" type="CodeType" use="required"/>
+        <xs:attribute name="name" type="NonEmptyNameType" use="required"/>
+        <xs:attribute name="sizeCategory" type="SizeCategoryType" use="required"/>
+    </xs:complexType>
+    <xs:complexType name="BreedsType">
+        <xs:sequence>
+            <xs:element name="breed" type="BreedType" minOccurs="1" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+    <xs:complexType name="VaccineProtocolType">
+        <xs:attribute name="vaccineCode" type="CodeType" use="required"/>
+        <xs:attribute name="name" type="NonEmptyNameType" use="required"/>
+        <xs:attribute name="recommendedAgeWeeks" type="xs:positiveInteger" use="required"/>
+        <xs:attribute name="boosterIntervalMonths" type="xs:positiveInteger" use="required"/>
+        <xs:attribute name="mandatory" type="xs:boolean" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="VaccineProtocolsType">
+        <xs:sequence>
+            <xs:element name="protocol" type="VaccineProtocolType" minOccurs="0" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="SpeciesType">
+        <xs:sequence>
+            <xs:element name="breeds" type="BreedsType">
+                <xs:unique name="uniqueBreedCodePerSpecies">
+                    <xs:selector xpath="breed"/>
+                    <xs:field xpath="@code"/>
+                </xs:unique>
+            </xs:element>
+            <xs:element name="vaccineProtocols" type="VaccineProtocolsType">
+                <xs:unique name="uniqueVaccineCodePerSpecies">
+                    <xs:selector xpath="protocol"/>
+                    <xs:field xpath="@vaccineCode"/>
+                </xs:unique>
+            </xs:element>
+        </xs:sequence>
+        <xs:attribute name="code" type="CodeType" use="required"/>
+        <xs:attribute name="name" type="NonEmptyNameType" use="required"/>
+    </xs:complexType>
+
+    <xs:element name="catalog">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="species" type="SpeciesType" minOccurs="1" maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+        <xs:unique name="uniqueSpeciesCode">
+            <xs:selector xpath="species"/>
+            <xs:field xpath="@code"/>
+        </xs:unique>
+    </xs:element>
+
+</xs:schema>

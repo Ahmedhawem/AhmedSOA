@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+    <species code="DOG" name="Chien">
+        <breeds>
+            <breed code="LABRADOR" name="Labrador Retriever" sizeCategory="LARGE"/>
+            <breed code="FRENCH_BULLDOG" name="Bouledogue français" sizeCategory="SMALL"/>
+            <breed code="GERMAN_SHEPHERD" name="Berger allemand" sizeCategory="LARGE"/>
+            <breed code="POODLE" name="Caniche" sizeCategory="MEDIUM"/>
+            <breed code="GOLDEN_RETRIEVER" name="Golden Retriever" sizeCategory="LARGE"/>
+            <breed code="MIXED_DOG" name="Chien croisé" sizeCategory="MEDIUM"/>
+        </breeds>
+        <vaccineProtocols>
+            <protocol vaccineCode="RABIES" name="Rage" recommendedAgeWeeks="12" boosterIntervalMonths="12" mandatory="true"/>
+            <protocol vaccineCode="DHPP" name="Carré / Hépatite / Parvovirose / Parainfluenza" recommendedAgeWeeks="8" boosterIntervalMonths="12" mandatory="true"/>
+            <protocol vaccineCode="LEPTO" name="Leptospirose" recommendedAgeWeeks="8" boosterIntervalMonths="12" mandatory="false"/>
+            <protocol vaccineCode="BORDETELLA" name="Toux du chenil (Bordetella)" recommendedAgeWeeks="8" boosterIntervalMonths="12" mandatory="false"/>
+        </vaccineProtocols>
+    </species>
+    <species code="CAT" name="Chat">
+        <breeds>
+            <breed code="EUROPEAN_SHORTHAIR" name="Européen" sizeCategory="MEDIUM"/>
+            <breed code="SIAMESE" name="Siamois" sizeCategory="SMALL"/>
+            <breed code="MAINE_COON" name="Maine Coon" sizeCategory="LARGE"/>
+            <breed code="PERSIAN" name="Persan" sizeCategory="MEDIUM"/>
+            <breed code="MIXED_CAT" name="Chat croisé" sizeCategory="SMALL"/>
+        </breeds>
+        <vaccineProtocols>
+            <protocol vaccineCode="TYPHUS_CORYZA" name="Typhus et Coryza (TCL)" recommendedAgeWeeks="8" boosterIntervalMonths="12" mandatory="true"/>
+            <protocol vaccineCode="RABIES" name="Rage" recommendedAgeWeeks="12" boosterIntervalMonths="12" mandatory="false"/>
+            <protocol vaccineCode="FELV" name="Leucose féline (FeLV)" recommendedAgeWeeks="8" boosterIntervalMonths="12" mandatory="false"/>
+        </vaccineProtocols>
+    </species>
+
+    <species code="RABBIT" name="Lapin">
+        <breeds>
+            <breed code="DWARF_LOP" name="Lapin bélier nain" sizeCategory="SMALL"/>
+            <breed code="REX_RABBIT" name="Lapin Rex" sizeCategory="MEDIUM"/>
+            <breed code="ANGORA" name="Lapin Angora" sizeCategory="SMALL"/>
+        </breeds>
+        <vaccineProtocols>
+            <protocol vaccineCode="MYXOMATOSIS" name="Myxomatose" recommendedAgeWeeks="6" boosterIntervalMonths="6" mandatory="true"/>
+            <protocol vaccineCode="RHDV" name="Maladie hémorragique virale (RHDV1/2)" recommendedAgeWeeks="10" boosterIntervalMonths="12" mandatory="true"/>
+        </vaccineProtocols>
+    </species>
+
+    <species code="BIRD" name="Oiseau">
+        <breeds>
+            <breed code="BUDGERIGAR" name="Perruche ondulée" sizeCategory="N_A"/>
+            <breed code="COCKATIEL" name="Calopsitte élégante" sizeCategory="N_A"/>
+            <breed code="CANARY" name="Canari" sizeCategory="N_A"/>
+        </breeds>
+        <vaccineProtocols>
+            <protocol vaccineCode="POLYOMAVIRUS" name="Polyomavirus aviaire" recommendedAgeWeeks="6" boosterIntervalMonths="12" mandatory="false"/>
+        </vaccineProtocols>
+    </species>
+</catalog>

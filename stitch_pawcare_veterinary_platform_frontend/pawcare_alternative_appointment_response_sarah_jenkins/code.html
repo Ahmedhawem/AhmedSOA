@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary-fixed-dim": "#79d4e2", "primary-fixed": "#95f1ff", "on-secondary-container": "#6d0010", "on-secondary-fixed": "#410006", "on-surface-variant": "#3e494a", "on-primary-fixed": "#001f24", "outline-variant": "#bdc9ca", "on-surface": "#0c1c32", "error-container": "#ffdad6", "primary-container": "#087f8c", "tertiary-fixed": "#ffdea4", "surface": "#f9f9ff", "tertiary-fixed-dim": "#f4be4e", "secondary-fixed": "#ffdad8", "surface-container-high": "#dee8ff", "surface-tint": "#006874", "on-error": "#ffffff", "on-tertiary-container": "#fff9f5", "on-error-container": "#93000a", "surface-bright": "#f9f9ff", "background": "#f9f9ff", "surface-container-lowest": "#ffffff", "outline": "#6e797b", "on-secondary-fixed-variant": "#8c1520", "on-primary-container": "#effdff", "secondary-container": "#ff6b6b", "inverse-on-surface": "#ebf1ff", "secondary-fixed-dim": "#ffb3b0", "inverse-surface": "#223148", "surface-container": "#e7eeff", "tertiary": "#765500", "on-tertiary": "#ffffff", "on-primary": "#ffffff", "surface-container-highest": "#d5e3ff", "surface-dim": "#cbdbf9", "on-primary-fixed-variant": "#004f57", "on-background": "#0c1c32", "primary": "#00646f", "inverse-primary": "#79d4e2", "error": "#ba1a1a", "secondary": "#ae2f34", "surface-variant": "#d5e3ff", "on-tertiary-fixed-variant": "#5d4200", "surface-container-low": "#f0f3ff", "on-tertiary-fixed": "#261900", "tertiary-container": "#956c00", "on-secondary": "#ffffff" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "margin": "1.5rem", "gutter": "1.5rem", "space-xl": "2.5rem", "space-lg": "1.5rem", "space-md": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem" }, "fontFamily": { "display-lg-mobile": [ "Plus Jakarta Sans" ], "headline-lg": [ "Plus Jakarta Sans" ], "body-lg": [ "Manrope" ], "title-lg": [ "Plus Jakarta Sans" ], "label-lg": [ "Manrope" ], "headline-sm": [ "Plus Jakarta Sans" ], "label-sm": [ "Manrope" ], "label-md": [ "Manrope" ], "body-md": [ "Manrope" ], "headline-md": [ "Plus Jakarta Sans" ], "body-sm": [ "Manrope" ], "display-lg": [ "Plus Jakarta Sans" ] }, "fontSize": { "display-lg-mobile": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "headline-lg": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "body-lg": [ "16px", { "lineHeight": "24px", "fontWeight": "400" } ], "title-lg": [ "18px", { "lineHeight": "24px", "fontWeight": "600" } ], "label-lg": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "headline-sm": [ "20px", { "lineHeight": "28px", "fontWeight": "600" } ], "label-sm": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" } ], "label-md": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" } ], "body-md": [ "14px", { "lineHeight": "20px", "fontWeight": "400" } ], "headline-md": [ "24px", { "lineHeight": "32px", "fontWeight": "600" } ], "body-sm": [ "12px", { "lineHeight": "18px", "fontWeight": "400" } ], "display-lg": [ "48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" } ] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased min-h-screen flex flex-col selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(32,47,70,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><button aria-label="Go Back" class="w-11 h-11 -ml-2 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-low transition-colors" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><h1 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Book Visit Flow</h1></div><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 w-full pt-16 pb-safe px-gutter bg-surface flex flex-col"><div class="flex flex-col w-full pb-10">
+<!-- 1. PERSISTENT DEMO SAFETY NOTICE BANNER -->
+<aside aria-label="Simulation Notice" class="w-full bg-surface-container px-space-md py-space-sm rounded-DEFAULT mb-space-md shadow-sm">
+<div class="flex items-center gap-space-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-tertiary flex-shrink-0" style="font-variation-settings: 'FILL' 1;">info</span>
+<p class="font-label-sm text-label-sm leading-tight tracking-normal">
+<strong class="font-semibold text-on-surface">DEMO SIMULATION:</strong> No real SMS, email, notification or appointment booking. Fictional demonstration data.
+      </p>
+</div>
+</aside>
+<!-- 2. INTERACTIVE WORKFLOW PREVIEW SWITCHER (TABS) -->
+<nav aria-label="Workflow State Switcher" class="w-full mb-space-lg">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Workflow Stage Preview</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+        Interactive Live Demo
+      </span>
+</div>
+<div class="flex gap-2 overflow-x-auto no-scrollbar py-1">
+<button class="tab-btn flex-shrink-0 px-space-md py-space-xs rounded-full font-label-md text-label-md transition-all duration-200 bg-surface-container-low text-on-surface hover:bg-surface-container" id="tab-btn-sms" onclick="switchView('sms')" type="button">
+        📱 SMS Preview
+      </button>
+<button class="tab-btn active flex-shrink-0 px-space-md py-space-xs rounded-full font-label-md text-label-md transition-all duration-200 bg-primary text-on-primary shadow-sm font-semibold" id="tab-btn-proposal" onclick="switchView('proposal')" type="button">
+        📋 Appointment Proposal
+      </button>
+<button class="tab-btn flex-shrink-0 px-space-md py-space-xs rounded-full font-label-md text-label-md transition-all duration-200 bg-surface-container-low text-on-surface hover:bg-surface-container" id="tab-btn-confirmed" onclick="switchView('confirmed')" type="button">
+        ✅ Accepted State
+      </button>
+<button class="tab-btn flex-shrink-0 px-space-md py-space-xs rounded-full font-label-md text-label-md transition-all duration-200 bg-surface-container-low text-on-surface hover:bg-surface-container" id="tab-btn-reschedule" onclick="switchView('reschedule')" type="button">
+        💬 Request Another Time
+      </button>
+</div>
+</nav>
+<!-- ======================================================== -->
+<!-- VIEW 1: SMS NOTIFICATION PREVIEW (Push/Lockscreen State) -->
+<!-- ======================================================== -->
+<section class="view-panel hidden flex flex-col gap-space-md animate-fade-in" id="view-sms">
+<!-- Smartphone Screen Container Mockup -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary-container/15 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[22px]">sms</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Simulated Lockscreen</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Incoming clinical SMS dispatch</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container px-space-sm py-0.5 rounded-full text-on-surface-variant">Just now</span>
+</div>
+<!-- Lockscreen Notification Card -->
+<div class="bg-surface-container-low rounded-DEFAULT p-space-md flex flex-col gap-space-sm shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5 min-w-0">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span class="font-label-md text-label-md font-bold text-on-surface truncate">Pine Valley Feline Sanctuary</span>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-primary/10 text-primary font-semibold flex-shrink-0">Clinic Partner</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+          Hello Sarah! We reviewed your appointment request for <strong>Luna</strong>. Your originally requested time is unavailable due to an urgent procedure. We prepared an alternative proposal for <strong>Wednesday, November 4, 2026 at 11:00 AM</strong>.
+        </p>
+<div class="pt-space-xs">
+<button class="w-full bg-primary text-on-primary py-space-sm px-space-md rounded-full font-label-lg text-label-lg flex items-center justify-center gap-space-xs shadow-sm hover:opacity-95 transition-all" onclick="switchView('proposal')" type="button">
+<span>View Appointment Proposal</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- SMS Delivery Details -->
+<div class="bg-surface-container-high/40 rounded-DEFAULT p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Recipient: <strong>Sarah Jenkins (+1-541-555-0182)</strong></span>
+<span class="text-primary font-semibold">Delivered</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Tap above to step into the Pet Parent portal experience as Sarah.
+        </p>
+</div>
+</div>
+</section>
+<!-- ======================================================== -->
+<!-- VIEW 2: PET PARENT PORTAL — APPOINTMENT PROPOSAL (DEFAULT) -->
+<!-- ======================================================== -->
+<section class="view-panel flex flex-col gap-space-md animate-fade-in" id="view-proposal">
+<!-- User Welcome Snippet -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-space-md flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="relative w-12 h-12 rounded-full overflow-hidden flex-shrink-0 bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Close up warm portrait of a calm domestic shorthair tabby cat with soft green eyes resting comfortably on a warm textured cream blanket in natural diffused sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2S3mMEczYccnl_wYbR2Urxbv-a4xBb2LeuIhEOZrIqlR0olyw0-GyvQMV41WM0PxAC4RpxbGFv5faKZxcs7Ny74Bs1R2nsGlySTXWew95Pq5_aOJBAJx0tMS6OlroeTKPsZhnBZ_QlJ3CJ0euHPnwyxjF0Xt81dopgMcP0bkUhFQFXq42Hh4wwsVvj-4I3KbortUILubDc7LBZdG3fAhulCnqzVhjBTOV8ZoOgUU"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 rounded-full bg-primary-container ring-2 ring-surface-container-lowest"></span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-2">
+<h2 class="font-title-lg text-title-lg text-on-surface truncate">Welcome back, Sarah</h2>
+</div>
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="font-body-sm text-body-sm truncate">Luna’s Care Dashboard</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.2 rounded-full bg-surface-container text-on-surface-variant">Family #9021</span>
+</div>
+</div>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">pets</span>
+</div>
+</div>
+<!-- Status Banner: Action Required -->
+<div class="bg-tertiary-fixed rounded-DEFAULT p-space-md shadow-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-tertiary/15 text-tertiary flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">schedule</span>
+</div>
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-sm text-label-sm bg-tertiary text-on-tertiary font-bold px-2 py-0.5 rounded-full uppercase tracking-wide">
+              Pending Parent Response
+            </span>
+<span class="font-label-sm text-label-sm text-on-tertiary-fixed-variant">Ref: DEMO-PROP-2026-0018</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-tertiary-fixed font-medium leading-relaxed">
+            This is a proposed alternative time from Pine Valley Feline Sanctuary. Your appointment is not finalized until you review and confirm below.
+          </p>
+</div>
+</div>
+</div>
+<!-- Proposal Header -->
+<div class="px-space-xs">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">An Alternative Appointment Time Is Ready</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Please review the proposed schedule for Luna's digestive examination.</p>
+</div>
+<!-- Side-by-Side Comparison Card -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md flex flex-col gap-space-md">
+<!-- Pet & Consultation Meta -->
+<div class="flex items-center justify-between pb-space-sm bg-surface-container-low/50 p-space-sm rounded-DEFAULT">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-primary-container text-[20px]">medical_services</span>
+<span class="font-label-md text-label-md font-semibold text-on-surface truncate">Digestive Concerns • 30 Min Exam</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex-shrink-0">Luna (4y 2m • 4.10 kg)</span>
+</div>
+<!-- Schedule Comparison Stack -->
+<div class="flex flex-col gap-space-sm">
+<!-- Original (Unavailable) -->
+<div class="bg-surface-container-low/60 rounded-DEFAULT p-space-md flex flex-col gap-1.5 opacity-80">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-semibold text-error uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">cancel</span>
+              Original Request Unavailable
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant line-through">Mon, Nov 2, 2026</span>
+</div>
+<div class="flex items-center justify-between">
+<p class="font-body-md text-body-md text-on-surface-variant line-through font-medium">10:30 AM (Suite B)</p>
+<span class="font-label-sm text-label-sm bg-error-container text-on-error-container px-2 py-0.5 rounded-full">Conflict: Emergency Laparoscopy</span>
+</div>
+</div>
+<!-- Proposed Alternative (Highlighted) -->
+<div class="bg-primary/10 rounded-DEFAULT p-space-md flex flex-col gap-space-xs shadow-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold text-primary uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+              Proposed Alternative Time
+            </span>
+<span class="font-label-sm text-label-sm bg-primary text-on-primary font-semibold px-2 py-0.5 rounded-full">Recommended</span>
+</div>
+<div class="flex items-baseline justify-between mt-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold text-primary">Wednesday, Nov 4, 2026</h3>
+<span class="font-title-lg text-title-lg text-primary font-bold">11:00 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Duration: 30 minutes • Suite B Stress-Free Feline Room</p>
+</div>
+</div>
+<!-- Clinical & Team Details -->
+<div class="bg-surface-container-low rounded-DEFAULT p-space-md flex flex-col gap-space-sm">
+<h4 class="font-label-md text-label-md font-bold text-on-surface uppercase tracking-wide">Care Team &amp; Suite Details</h4>
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container shadow-sm flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Warm professional headshot of Dr. Melissa Aris female veterinarian in clinical teal scrub uniform smiling gently with stethoscope around neck in bright modern clinic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxpB22eNICjhwJa2ETU3CNZ8eea0ss9PwHbnOk69H8OrxrmM4Sw8LQxYSo_-y1MSqj1RvwNTIybiukcnyZ7eHupNAJROJIgP6NizTj1FDxZIUrYvKI9XwIJn9IpE_VP5BhENhqplB-2kuMGgZVjAcaurkPUaG9eFmq3sFtlUAERSPSnMsTYsWMtLhwgfUrGQz47pkuczvuLCW10LDiVvLXz9dIq7OyFyxDMA5nFpE"/>
+</div>
+<div class="min-w-0">
+<p class="font-title-lg text-title-lg text-on-surface font-semibold truncate">Dr. Melissa Aris, DVM, DACVS</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Lead Surgeon • Pine Valley Feline Sanctuary</p>
+<p class="font-label-sm text-label-sm text-primary font-medium mt-0.5">Assigned Tech: Sora Tanaka, CVT</p>
+</div>
+</div>
+<div class="pt-space-xs">
+<div class="bg-surface-container-lowest p-space-sm rounded-DEFAULT flex items-start gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-primary-container text-[18px] mt-0.5 flex-shrink-0">format_quote</span>
+<p class="font-body-sm text-body-sm italic text-on-surface-variant leading-relaxed">
+              “Hello Sarah, We want to make sure Luna gets a thorough digestive check with Dr. Aris in our quiet pheromone-diffused suite. Wednesday at 11:00 AM gives us dedicated time with zero rush.”
+            </p>
+</div>
+</div>
+</div>
+<!-- Location & Comfort Feature Pill -->
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm px-1">
+<span class="material-symbols-outlined text-primary-container text-[18px]">spa</span>
+<span>Suite B includes active Feliway calming pheromones and quiet curbside carrier intake.</span>
+</div>
+</div>
+<!-- Decision Action Panel -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col gap-space-sm">
+<button class="w-full bg-primary text-on-primary py-space-md px-space-md rounded-full font-label-lg text-label-lg font-bold flex items-center justify-center gap-space-xs shadow-md hover:opacity-95 transition-all" onclick="acceptAppointment()" type="button">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Accept Proposed Time (Wed, Nov 4 • 11:00 AM)</span>
+</button>
+<button class="w-full bg-surface-container text-on-surface py-space-sm px-space-md rounded-full font-label-lg text-label-lg font-semibold flex items-center justify-center gap-space-xs hover:bg-surface-container-high transition-all" onclick="openRescheduleModal()" type="button">
+<span class="material-symbols-outlined text-[18px]">event_repeat</span>
+<span>Request Another Time</span>
+</button>
+<button class="w-full py-space-xs text-center font-label-md text-label-md text-outline hover:text-error transition-colors" onclick="cancelPrompt()" type="button">
+        Decline &amp; Cancel Appointment Request
+      </button>
+</div>
+</section>
+<!-- ======================================================== -->
+<!-- VIEW 3: ACCEPTANCE CONFIRMATION VIEW                     -->
+<!-- ======================================================== -->
+<section class="view-panel hidden flex flex-col gap-space-md animate-fade-in" id="view-confirmed">
+<!-- Celebration Hero Card -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md flex flex-col items-center text-center gap-space-md">
+<div class="w-16 h-16 rounded-full bg-primary/10 text-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[36px]" style="font-variation-settings: 'FILL' 1;">task_alt</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm bg-primary/15 text-primary font-bold px-3 py-1 rounded-full uppercase tracking-wider mx-auto">
+          Accepted — Pending Clinic Finalization
+        </span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold mt-1">Thank you, Sarah!</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">
+          Luna’s alternative appointment response was received. Pine Valley Feline Sanctuary is locking in the schedule.
+        </p>
+</div>
+<!-- Confirmed Appointment Box -->
+<div class="w-full bg-surface-container-low rounded-DEFAULT p-space-md text-left flex flex-col gap-space-sm">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-label-md text-label-md font-bold text-on-surface">Confirmed Time &amp; Location</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Ref: DEMO-APT-2026-0042-CONF</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Date &amp; Time</p>
+<p class="font-title-lg text-title-lg text-on-surface font-bold">Wed, Nov 4, 2026</p>
+<p class="font-body-sm text-body-sm text-primary font-semibold">11:00 AM (30 min)</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Attending Vet</p>
+<p class="font-title-lg text-title-lg text-on-surface font-semibold">Dr. Melissa Aris</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">DACVS Lead Surgeon</p>
+</div>
+</div>
+<div class="pt-space-xs">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Facility</p>
+<p class="font-body-md text-body-md text-on-surface font-medium">Pine Valley Feline Sanctuary • Suite B</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hood River, OR (Curbside cat carrier intake ready)</p>
+</div>
+</div>
+<!-- Timeline Progress Indicator -->
+<div class="w-full flex flex-col gap-space-sm text-left pt-space-xs">
+<h3 class="font-label-md text-label-md font-bold text-on-surface uppercase tracking-wider">Appointment Lifecycle</h3>
+<ol class="flex flex-col gap-space-sm">
+<li class="flex items-center gap-space-sm">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<div class="min-w-0 flex-1">
+<p class="font-label-md text-label-md text-on-surface font-semibold truncate">Request Submitted</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Nov 1, 09:14 AM</p>
+</div>
+</li>
+<li class="flex items-center gap-space-sm">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<div class="min-w-0 flex-1">
+<p class="font-label-md text-label-md text-on-surface font-semibold truncate">Alternative Time Proposed</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Nov 1, 09:35 AM</p>
+</div>
+</li>
+<li class="flex items-center gap-space-sm">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<div class="min-w-0 flex-1">
+<p class="font-label-md text-label-md text-primary font-bold truncate">Proposed Time Accepted by You</p>
+<p class="font-label-sm text-label-sm text-primary">Just now</p>
+</div>
+</li>
+<li class="flex items-center gap-space-sm opacity-70">
+<span class="w-6 h-6 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[14px]">hourglass_top</span>
+</span>
+<div class="min-w-0 flex-1">
+<p class="font-label-md text-label-md text-on-surface font-medium truncate">Clinic Reception Final Confirmation</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Est. within 15 minutes</p>
+</div>
+</li>
+</ol>
+</div>
+</div>
+<!-- Preparation Checklist Card -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-primary-container text-[20px]">fact_check</span>
+<h3 class="font-title-lg text-title-lg font-bold">Preparation for Luna</h3>
+</div>
+<ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px] flex-shrink-0 mt-0.5">timer</span>
+<span>Arrive 10 minutes early so Luna can settle comfortably in the pheromone suite.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px] flex-shrink-0 mt-0.5">no_food</span>
+<span>Fast from solid wet or dry meals 2 hours before exam if possible.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px] flex-shrink-0 mt-0.5">description</span>
+<span>Bring current food packaging labels or photo of previous dietary notes.</span>
+</li>
+</ul>
+<!-- Urgent triage callout -->
+<div class="bg-secondary-fixed/50 p-space-sm rounded-DEFAULT flex items-start gap-space-xs mt-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0 mt-0.5">warning</span>
+<p class="font-label-sm text-label-sm text-on-secondary-fixed leading-tight">
+<strong>Emergency Warning:</strong> If Luna displays open-mouth breathing, sudden lethargy, or intractable vomiting before Wednesday, call <strong>Columbia Gorge Pet Emergency</strong> at (541) 555-0911 immediately.
+        </p>
+</div>
+</div>
+<!-- Quick Action Buttons -->
+<div class="flex flex-col gap-space-xs">
+<button class="w-full bg-primary text-on-primary py-space-sm px-space-md rounded-full font-label-lg text-label-lg font-bold flex items-center justify-center gap-space-xs shadow-sm hover:opacity-95 transition-all" onclick="triggerCalendarToast()" type="button">
+<span class="material-symbols-outlined text-[18px]">calendar_add_on</span>
+<span>Add to Apple / Google Calendar (.ics)</span>
+</button>
+<button class="w-full bg-surface-container-low text-on-surface py-space-sm px-space-md rounded-full font-label-md text-label-md font-medium text-center hover:bg-surface-container transition-all" onclick="switchView('proposal')" type="button">
+        Back to Proposal Details
+      </button>
+</div>
+</section>
+<!-- ======================================================== -->
+<!-- VIEW 4: REQUEST ANOTHER TIME FLOW                         -->
+<!-- ======================================================== -->
+<section class="view-panel hidden flex flex-col gap-space-md animate-fade-in" id="view-reschedule">
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed/60 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[22px]">edit_calendar</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Request a Different Slot</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Let Dr. Aris’s team know when you and Luna are free</p>
+</div>
+</div>
+<!-- Time of Day preference chips -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md font-bold text-on-surface">Preferred Time Window</label>
+<div class="grid grid-cols-3 gap-2">
+<button class="chip-window bg-primary text-on-primary font-label-sm text-label-sm py-space-xs px-space-sm rounded-full text-center transition-all" onclick="selectChip(this, 'window')" type="button">
+            ☀️ Morning
+          </button>
+<button class="chip-window bg-surface-container-low text-on-surface font-label-sm text-label-sm py-space-xs px-space-sm rounded-full text-center transition-all" onclick="selectChip(this, 'window')" type="button">
+            🌤️ Afternoon
+          </button>
+<button class="chip-window bg-surface-container-low text-on-surface font-label-sm text-label-sm py-space-xs px-space-sm rounded-full text-center transition-all" onclick="selectChip(this, 'window')" type="button">
+            ✨ Flexible
+          </button>
+</div>
+</div>
+<!-- Preferred alternative day options -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md font-bold text-on-surface">Available Dates</label>
+<div class="flex flex-col gap-2">
+<label class="flex items-center gap-space-sm p-space-sm rounded-DEFAULT bg-surface-container-low cursor-pointer hover:bg-surface-container transition-all">
+<input checked="" class="w-4 h-4 accent-primary" name="pref_date" type="radio"/>
+<div class="min-w-0 flex-1">
+<p class="font-label-md text-label-md text-on-surface font-semibold">Thursday, Nov 5, 2026</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Suite B with Dr. Melissa Aris</p>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">Recommended</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-sm rounded-DEFAULT bg-surface-container-low cursor-pointer hover:bg-surface-container transition-all">
+<input class="w-4 h-4 accent-primary" name="pref_date" type="radio"/>
+<div class="min-w-0 flex-1">
+<p class="font-label-md text-label-md text-on-surface font-semibold">Friday, Nov 6, 2026</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Suite A with Dr. Robert Sterling</p>
+</div>
+</label>
+<label class="flex items-center gap-space-sm p-space-sm rounded-DEFAULT bg-surface-container-low cursor-pointer hover:bg-surface-container transition-all">
+<input class="w-4 h-4 accent-primary" name="pref_date" type="radio"/>
+<div class="min-w-0 flex-1">
+<p class="font-label-md text-label-md text-on-surface font-semibold">Next Week (Nov 9 – 13)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Flexible scheduling window</p>
+</div>
+</label>
+</div>
+</div>
+<!-- Note to clinic -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md font-bold text-on-surface" for="reschedule-note">Note to Pine Valley Reception</label>
+<textarea class="w-full bg-surface-container-low text-on-surface p-space-sm rounded-DEFAULT font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest transition-all" id="reschedule-note" placeholder="e.g., Thursday morning between 9:30 AM and 11:30 AM works best with my transit..." rows="3"></textarea>
+</div>
+<!-- Notice box -->
+<div class="bg-surface-container-high/40 p-space-sm rounded-DEFAULT flex items-start gap-space-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-primary flex-shrink-0 mt-0.5">info</span>
+<p class="font-label-sm text-label-sm leading-tight">
+          Submitting this change request updates status to <strong>PENDING CLINIC REVIEW</strong>. Dr. Aris's coordinator will review and reply within 2 business hours.
+        </p>
+</div>
+<!-- Action buttons -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<button class="w-full bg-primary text-on-primary py-space-sm px-space-md rounded-full font-label-lg text-label-lg font-bold flex items-center justify-center gap-space-xs shadow-sm hover:opacity-95 transition-all" onclick="submitRescheduleRequest()" type="button">
+<span class="material-symbols-outlined text-[18px]">send</span>
+<span>Submit New Time Preference</span>
+</button>
+<button class="w-full bg-surface-container-low text-on-surface py-space-sm px-space-md rounded-full font-label-md text-label-md text-center hover:bg-surface-container transition-all" onclick="switchView('proposal')" type="button">
+          Cancel &amp; Keep Original Proposal
+        </button>
+</div>
+</div>
+</section>
+<!-- Interactive Feedback Toast (Floating Notification) -->
+<div class="fixed bottom-6 left-1/2 transform -translate-x-1/2 max-w-sm w-11/12 bg-inverse-surface text-inverse-on-surface px-space-md py-space-sm rounded-full shadow-xl flex items-center justify-between gap-space-xs z-50 transition-opacity duration-300 opacity-0 pointer-events-none" id="demo-toast">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-primary-fixed text-[20px]" id="toast-icon">check_circle</span>
+<span class="font-label-md text-label-md truncate" id="toast-message">Simulated Action Executed</span>
+</div>
+<button class="text-inverse-on-surface/80 hover:text-inverse-on-surface" onclick="hideToast()" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<script>
+  // Simple Tab View Switcher
+  function switchView(viewName) {
+    const panels = ['sms', 'proposal', 'confirmed', 'reschedule'];
+    panels.forEach(p => {
+      const el = document.getElementById('view-' + p);
+      const btn = document.getElementById('tab-btn-' + p);
+      if (el) {
+        if (p === viewName) {
+          el.classList.remove('hidden');
+        } else {
+          el.classList.add('hidden');
+        }
+      }
+      if (btn) {
+        if (p === viewName) {
+          btn.className = "tab-btn active flex-shrink-0 px-space-md py-space-xs rounded-full font-label-md text-label-md transition-all duration-200 bg-primary text-on-primary shadow-sm font-semibold";
+        } else {
+          btn.className = "tab-btn flex-shrink-0 px-space-md py-space-xs rounded-full font-label-md text-label-md transition-all duration-200 bg-surface-container-low text-on-surface hover:bg-surface-container";
+        }
+      }
+    });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // Accept Appointment Action
+  function acceptAppointment() {
+    switchView('confirmed');
+    showToast("Proposal Accepted! Pine Valley notified.", "task_alt");
+  }
+
+  // Reschedule Trigger
+  function openRescheduleModal() {
+    switchView('reschedule');
+  }
+
+  // Submit Reschedule Preferences
+  function submitRescheduleRequest() {
+    showToast("Preferences sent! Clinic will propose new slot.", "send");
+    setTimeout(() => {
+      switchView('proposal');
+    }, 1200);
+  }
+
+  // Cancel Prompt simulation
+  function cancelPrompt() {
+    if (confirm("Are you sure you want to decline this alternative proposal and cancel the exam request for Luna?")) {
+      showToast("Appointment request cancelled (Demo).", "cancel");
+    }
+  }
+
+  // Calendar Toast
+  function triggerCalendarToast() {
+    showToast("Demo .ics calendar file exported!", "calendar_today");
+  }
+
+  // Generic Toast Notification
+  let toastTimer = null;
+  function showToast(msg, iconName = 'check_circle') {
+    const toast = document.getElementById('demo-toast');
+    const msgEl = document.getElementById('toast-message');
+    const iconEl = document.getElementById('toast-icon');
+    if (!toast) return;
+
+    if (msgEl) msgEl.innerText = msg;
+    if (iconEl) iconEl.innerText = iconName;
+
+    toast.classList.remove('opacity-0', 'pointer-events-none');
+    toast.classList.add('opacity-100');
+
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      hideToast();
+    }, 3200);
+  }
+
+  function hideToast() {
+    const toast = document.getElementById('demo-toast');
+    if (toast) {
+      toast.classList.remove('opacity-100');
+      toast.classList.add('opacity-0', 'pointer-events-none');
+    }
+  }
+
+  // Chip Selector for time of day
+  function selectChip(buttonEl, group) {
+    const buttons = document.querySelectorAll('.chip-' + group);
+    buttons.forEach(b => {
+      b.classList.remove('bg-primary', 'text-on-primary');
+      b.classList.add('bg-surface-container-low', 'text-on-surface');
+    });
+    buttonEl.classList.remove('bg-surface-container-low', 'text-on-surface');
+    buttonEl.classList.add('bg-primary', 'text-on-primary');
+  }
+</script></main></body></html>

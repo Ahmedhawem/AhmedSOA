@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#f9f9ff;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary": "#ffffff", "on-surface": "#0c1c32", "primary-container": "#087f8c", "inverse-on-surface": "#ebf1ff", "on-primary-fixed-variant": "#004f57", "surface-container-low": "#f0f3ff", "secondary-fixed": "#ffdad8", "surface-dim": "#cbdbf9", "on-primary": "#ffffff", "primary-fixed": "#95f1ff", "surface-container-high": "#dee8ff", "outline": "#6e797b", "on-primary-fixed": "#001f24", "secondary-container": "#ff6b6b", "background": "#f9f9ff", "on-primary-container": "#effdff", "on-secondary-fixed-variant": "#8c1520", "surface-bright": "#f9f9ff", "on-background": "#0c1c32", "on-secondary-fixed": "#410006", "surface-container": "#e7eeff", "inverse-surface": "#223148", "on-tertiary-fixed-variant": "#5d4200", "on-error": "#ffffff", "on-tertiary-fixed": "#261900", "surface-container-highest": "#d5e3ff", "error": "#ba1a1a", "primary-fixed-dim": "#79d4e2", "inverse-primary": "#79d4e2", "on-surface-variant": "#3e494a", "surface-variant": "#d5e3ff", "on-secondary": "#ffffff", "tertiary-fixed-dim": "#f4be4e", "secondary-fixed-dim": "#ffb3b0", "tertiary-fixed": "#ffdea4", "tertiary-container": "#956c00", "on-secondary-container": "#6d0010", "surface-tint": "#006874", "secondary": "#ae2f34", "surface-container-lowest": "#ffffff", "tertiary": "#765500", "surface": "#f9f9ff", "on-error-container": "#93000a", "outline-variant": "#bdc9ca", "error-container": "#ffdad6", "primary": "#00646f", "on-tertiary-container": "#fff9f5" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "space-xl": "2.5rem", "margin": "1.5rem", "space-md": "1rem", "gutter": "1.5rem" }, "fontFamily": { "display-lg-mobile": ["Plus Jakarta Sans"], "title-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-sm": ["Manrope"], "headline-md": ["Plus Jakarta Sans"], "body-md": ["Manrope"], "display-lg": ["Plus Jakarta Sans"], "body-lg": ["Manrope"], "body-sm": ["Manrope"], "label-md": ["Manrope"], "headline-sm": ["Plus Jakarta Sans"], "label-lg": ["Manrope"] }, "fontSize": { "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "title-lg": ["18px", {"lineHeight": "24px", "fontWeight": "600"}], "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}], "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600"}], "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}], "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}], "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}], "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}], "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}], "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}], "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Go back" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/60 transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back_ios_new</span></button><h1 class="font-title-lg text-title-lg text-on-surface tracking-tight line-clamp-1">Notification History &amp; Log</h1></div><div class="flex items-center gap-space-sm"><button aria-label="Close" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/60 transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">close</span></button></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface flex-grow"><div class="flex flex-col w-full pb-8">
+<!-- Governance Demo Simulation Banner -->
+<div class="w-full bg-surface-container-high rounded-lg p-space-sm mb-space-md shadow-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Demo Simulation</span>
+<span class="font-label-sm text-label-sm text-outline">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">DEMO-CLINIC-005</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-snug">
+          Simulated prototype log for <strong class="text-on-surface">Pine Valley Feline Sanctuary</strong> (Nov 20, 2026). No live push/SMS notifications were dispatched.
+        </p>
+</div>
+</div>
+</div>
+<!-- Pet Switcher & Quick Actions Strip -->
+<div class="flex items-center justify-between gap-space-sm mb-space-md">
+<div class="flex items-center gap-space-sm overflow-x-auto py-1">
+<div class="flex items-center gap-space-xs bg-surface-container-lowest px-3 py-1.5 rounded-full shadow-sm">
+<div class="w-7 h-7 rounded-full overflow-hidden shrink-0 relative bg-primary/10">
+<img class="w-full h-full object-cover" data-alt="Close up photograph of a playful calico cat named Luna with radiant eyes sitting warmly on a clean cream blanket, bathed in natural soft clinic light with teal-tinted modern interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnvZIRgFEkEY6rx5qnYPlrkYI9c1aDUHOyWm51_piSkERICdd7mMVafcYb25CpErIzMOXfm_TpA0y8RAhur2UVIp8gXO8PNiSzpWhA2quXuYGhsLQd5Vq60sL6b-zieV8ZoM-L39xDiDWTUxd6VOYGpO8zd_giGxrlFE5zZvp-kXfWy6edW2V5ZTpdSB_oZ31sdINJj3DbFBAmwxgrqC-52_EP4IdybnKQ8Wtrv9w"/>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-bold leading-none">Luna</span>
+<span class="font-label-sm text-label-sm text-primary leading-none text-[10px]">Feline • 3y</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-full">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="activeFilterBadge">Showing All (6)</span>
+</div>
+</div>
+<!-- Mark All Read Interactive Button -->
+<button class="flex items-center gap-1.5 bg-primary-container/10 hover:bg-primary-container/20 active:scale-95 text-primary px-3 py-1.5 rounded-full transition-all shrink-0" id="markAllBtn" onclick="markAllAsRead()">
+<span class="material-symbols-outlined text-[18px]">done_all</span>
+<span class="font-label-sm text-label-sm font-semibold">Mark All Read</span>
+</button>
+</div>
+<!-- Segmented Filter Pills Carousel -->
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar pb-space-sm mb-space-md">
+<button class="filter-pill active shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm transition-all" onclick="setFilter('all', this)">
+<span>All</span>
+<span class="filter-count bg-on-primary/20 text-on-primary text-[10px] px-1.5 py-0.5 rounded-full" id="count-all">6</span>
+</button>
+<button class="filter-pill shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md hover:bg-surface-container shadow-sm transition-all" onclick="setFilter('unread', this)">
+<span>Unread</span>
+<span class="filter-count bg-secondary-container text-on-secondary text-[10px] px-1.5 py-0.5 rounded-full font-bold" id="count-unread">2</span>
+</button>
+<button class="filter-pill shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md hover:bg-surface-container shadow-sm transition-all" onclick="setFilter('preventive', this)">
+<span class="material-symbols-outlined text-[16px] text-primary">health_and_safety</span>
+<span>Preventive Care</span>
+</button>
+<button class="filter-pill shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md hover:bg-surface-container shadow-sm transition-all" onclick="setFilter('medication', this)">
+<span class="material-symbols-outlined text-[16px] text-tertiary">vaccines</span>
+<span>Medication</span>
+</button>
+<button class="filter-pill shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md hover:bg-surface-container shadow-sm transition-all" onclick="setFilter('appointment', this)">
+<span class="material-symbols-outlined text-[16px] text-primary-container">calendar_today</span>
+<span>Appointments</span>
+</button>
+<button class="filter-pill shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md hover:bg-surface-container shadow-sm transition-all" onclick="setFilter('telehealth', this)">
+<span class="material-symbols-outlined text-[16px] text-primary">video_camera_front</span>
+<span>Tele-Consultation</span>
+</button>
+<button class="filter-pill shrink-0 flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md hover:bg-surface-container shadow-sm transition-all" onclick="setFilter('security', this)">
+<span class="material-symbols-outlined text-[16px] text-outline">lock</span>
+<span>Account</span>
+</button>
+</div>
+<!-- Notification Timeline Wrapper -->
+<div class="flex flex-col gap-space-lg w-full" id="timelineContainer">
+<!-- Group 1: TODAY -->
+<section class="notification-group flex flex-col gap-space-sm" data-group="today">
+<div class="flex items-center justify-between px-1">
+<h2 class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-bold">Today — Friday, Nov 20, 2026</h2>
+<span class="font-label-sm text-label-sm text-primary font-semibold">2 Events</span>
+</div>
+<!-- Item 1: Revolution Plus Reminder (Unread, Preventive) -->
+<article class="notif-card bg-surface-container-lowest rounded-lg p-space-md shadow-sm transition-all duration-200 active:scale-[0.99] relative cursor-pointer" data-category="preventive" data-id="notif-1" data-unread="true" onclick="openDetailSheet(1)">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary-container/15 text-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">shield_with_heart</span>
+</div>
+<div class="flex flex-col flex-grow min-w-0">
+<div class="flex items-center justify-between gap-space-xs mb-1">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm">
+                Preventive Care
+              </span>
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm text-outline">9:00 AM • Just now</span>
+<span class="unread-dot w-2 h-2 rounded-full bg-primary-container shrink-0"></span>
+</div>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface line-clamp-1 mb-1">Luna's Preventive Reminder: Revolution Plus</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 mb-space-sm">Scheduled topical dose due today at 9:00 AM. Review veterinary guidance for parasite protection.</p>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<button class="px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm hover:brightness-105 transition-all" onclick="event.stopPropagation(); openDetailSheet(1)">
+                View Reminder
+              </button>
+<button class="mark-toggle-btn px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-all" onclick="event.stopPropagation(); toggleReadState('notif-1')">
+                Mark Read
+              </button>
+</div>
+</div>
+</div>
+</article>
+<!-- Item 2: Self-Reported Care Log (Read, Medication) -->
+<article class="notif-card bg-surface-container-lowest rounded-lg p-space-md shadow-sm transition-all duration-200 active:scale-[0.99] relative cursor-pointer opacity-95" data-category="medication" data-id="notif-2" data-unread="false" onclick="openDetailSheet(2)">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-tertiary/15 text-tertiary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]">edit_note</span>
+</div>
+<div class="flex flex-col flex-grow min-w-0">
+<div class="flex items-center justify-between gap-space-xs mb-1">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">
+                  Care Activity Log
+                </span>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm text-[10px]">
+                  Unverified Owner Log
+                </span>
+</div>
+<span class="font-label-sm text-label-sm text-outline shrink-0">9:15 AM • 15m ago</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface line-clamp-1 mb-1">Self-Reported Activity Logged</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Revolution Plus status marked as Applied by Sarah Jenkins (DEMO). Auto-synced with Luna's pet profile.</p>
+</div>
+</div>
+</article>
+</section>
+<!-- Group 2: YESTERDAY -->
+<section class="notification-group flex flex-col gap-space-sm" data-group="yesterday">
+<div class="flex items-center justify-between px-1">
+<h2 class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-bold">Yesterday — Thursday, Nov 19, 2026</h2>
+<span class="font-label-sm text-label-sm text-primary font-semibold">2 Events</span>
+</div>
+<!-- Item 3: Tele-consultation (Unread) -->
+<article class="notif-card bg-surface-container-lowest rounded-lg p-space-md shadow-sm transition-all duration-200 active:scale-[0.99] relative cursor-pointer" data-category="telehealth" data-id="notif-3" data-unread="true" onclick="openDetailSheet(3)">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary/15 text-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]">video_chat</span>
+</div>
+<div class="flex flex-col flex-grow min-w-0">
+<div class="flex items-center justify-between gap-space-xs mb-1">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high text-on-primary-fixed-variant font-label-sm text-label-sm">
+                Tele-Consultation
+              </span>
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm text-outline">3:30 PM</span>
+<span class="unread-dot w-2 h-2 rounded-full bg-primary-container shrink-0"></span>
+</div>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface line-clamp-1 mb-1">48-Hour Virtual Tele-Check-in Follow-up</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 mb-space-sm">Dr. Melissa Aris completed the post-operative review notes for Luna with clinical recovery score 9.4/10.</p>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<button class="px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm hover:brightness-105 transition-all" onclick="event.stopPropagation(); openDetailSheet(3)">
+                View Summary
+              </button>
+<button class="mark-toggle-btn px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-all" onclick="event.stopPropagation(); toggleReadState('notif-3')">
+                Mark Read
+              </button>
+</div>
+</div>
+</div>
+</article>
+<!-- Item 4: Appointment Confirmed (Read) -->
+<article class="notif-card bg-surface-container-lowest rounded-lg p-space-md shadow-sm transition-all duration-200 active:scale-[0.99] relative cursor-pointer opacity-95" data-category="appointment" data-id="notif-4" data-unread="false" onclick="openDetailSheet(4)">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary-container/15 text-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]">event_available</span>
+</div>
+<div class="flex flex-col flex-grow min-w-0">
+<div class="flex items-center justify-between gap-space-xs mb-1">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+                Appointment
+              </span>
+<span class="font-label-sm text-label-sm text-outline">11:00 AM</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface line-clamp-1 mb-1">Appointment Finalization Confirmed</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Alternative slot accepted for Pine Valley Feline Sanctuary with Dr. Aris. Arrival guidance attached.</p>
+</div>
+</div>
+</article>
+</section>
+<!-- Group 3: EARLIER THIS MONTH -->
+<section class="notification-group flex flex-col gap-space-sm" data-group="earlier">
+<div class="flex items-center justify-between px-1">
+<h2 class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-bold">Earlier This Month</h2>
+<span class="font-label-sm text-label-sm text-primary font-semibold">2 Events</span>
+</div>
+<!-- Item 5: Biometric Security (Read) -->
+<article class="notif-card bg-surface-container-lowest rounded-lg p-space-md shadow-sm transition-all duration-200 active:scale-[0.99] relative cursor-pointer opacity-95" data-category="security" data-id="notif-5" data-unread="false" onclick="openDetailSheet(5)">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]">fingerprint</span>
+</div>
+<div class="flex flex-col flex-grow min-w-0">
+<div class="flex items-center justify-between gap-space-xs mb-1">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+                Security
+              </span>
+<span class="font-label-sm text-label-sm text-outline">Nov 12, 2026</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface line-clamp-1 mb-1">Biometric Authentication Enabled</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">FaceID &amp; Passcode authorization successfully configured for Sarah Jenkins personal vault.</p>
+</div>
+</div>
+</article>
+<!-- Item 6: Wellness Planning (Read) -->
+<article class="notif-card bg-surface-container-lowest rounded-lg p-space-md shadow-sm transition-all duration-200 active:scale-[0.99] relative cursor-pointer opacity-95" data-category="preventive" data-id="notif-6" data-unread="false" onclick="openDetailSheet(6)">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary/15 text-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]">dentistry</span>
+</div>
+<div class="flex flex-col flex-grow min-w-0">
+<div class="flex items-center justify-between gap-space-xs mb-1">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm">
+                Preventive Care
+              </span>
+<span class="font-label-sm text-label-sm text-outline">Nov 04, 2026</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface line-clamp-1 mb-1">Annual Dental &amp; Renal Panel Upcoming</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Pine Valley Sanctuary recommends scheduling preventive feline dentistry in April 2027.</p>
+</div>
+</div>
+</article>
+</section>
+</div>
+<!-- Friendly Empty State Illustration & Content (Hidden by default) -->
+<div class="hidden flex-col items-center justify-center text-center py-space-xl px-space-md" id="emptyState">
+<div class="w-24 h-24 rounded-full bg-primary/10 flex items-center justify-center mb-space-md relative">
+<span class="material-symbols-outlined text-primary text-[48px]" style="font-variation-settings: 'FILL' 1;">pets</span>
+<div class="absolute -bottom-1 -right-1 w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[18px]">done</span>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">You're All Caught Up!</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mb-space-lg">
+      No unread notifications right now. Luna's health records, vaccine logs, and appointments are current.
+    </p>
+<button class="px-space-lg py-space-sm rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-sm hover:brightness-105 active:scale-95 transition-all" onclick="setFilter('all', document.querySelector('.filter-pill'))">
+      View All Past Logs
+    </button>
+</div>
+<!-- Detail Bottom Sheet Modal & Backdrop -->
+<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-sm z-50 transition-opacity duration-300 opacity-0 pointer-events-none" id="detailBackdrop" onclick="closeDetailSheet()"></div>
+<div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-50 bg-surface-container-lowest rounded-t-xl p-space-lg shadow-2xl transition-transform duration-300 translate-y-full flex flex-col max-h-[751px] overflow-y-auto" id="detailSheet">
+<!-- Sheet Drag Handle -->
+<div class="w-12 h-1.5 bg-surface-container-highest rounded-full mx-auto mb-space-md shrink-0"></div>
+<div class="flex items-start justify-between gap-space-sm mb-space-sm">
+<div class="flex flex-col">
+<span class="inline-flex self-start items-center px-2.5 py-1 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-semibold mb-1.5" id="sheetCategory">
+          Preventive Care
+        </span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight" id="sheetTitle">Notification Details</h3>
+</div>
+<button class="w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center hover:bg-surface-container-high transition-colors shrink-0" onclick="closeDetailSheet()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Metadata Card -->
+<div class="bg-surface-container-low rounded-lg p-space-sm mb-space-md flex flex-col gap-1.5">
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<span class="text-outline">Patient:</span>
+<span class="text-on-surface font-semibold">Luna (Feline, 3 yrs)</span>
+</div>
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<span class="text-outline">Attribution / Clinic:</span>
+<span class="text-primary font-semibold">Pine Valley Feline Sanctuary</span>
+</div>
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<span class="text-outline">Timestamp:</span>
+<span class="text-on-surface" id="sheetTimestamp">Nov 20, 2026 • 9:00 AM</span>
+</div>
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<span class="text-outline">Status:</span>
+<span class="inline-flex items-center gap-1 font-bold text-primary" id="sheetStatus">Unread Log</span>
+</div>
+</div>
+<!-- Body content -->
+<div class="flex flex-col gap-space-sm mb-space-lg">
+<h4 class="font-title-lg text-title-lg text-on-surface">Event Information</h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed" id="sheetDescription">
+        Scheduled topical dose due today. Veterinary guidance highlights application at the base of the skull directly onto dry skin.
+      </p>
+<!-- Doctor / Care Staff Attachment Simulation -->
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container-lowest shadow-sm mt-1">
+<div class="w-10 h-10 rounded-full overflow-hidden shrink-0 relative bg-primary/10">
+<img class="w-full h-full object-cover" data-alt="Warm portrait of compassionate veterinary clinician Dr Melissa Aris wearing teal scrubs smiling in a modern bright veterinary hospital setting with gentle warm sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3Znti0tqeOou9qcSs726dDNaYY8vJmg5G28HF3eWQ5RfxsDeloAbPHCP2ZGa2hJnqv7YBiBqX1hWLx-GRsNu2IfU42Rqy5hNRsTt-0uadLIv0XCGVU3PTsSy7JZIcMdlYQbPP5S6iggM_dJzCe1V3GmKt4C61udoTl22CFQQkwTVIA64fOwcanVBdKLn1mZineo-vofJrtTvgF3AMlGK5vAOG4v3IXOeXtjli1dM"/>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Dr. Melissa Aris, DVM</span>
+<span class="font-label-sm text-label-sm text-outline">Lead Feline Specialist</span>
+</div>
+<button class="ml-auto text-primary text-label-sm font-label-sm font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[16px]">chat</span> Chat
+        </button>
+</div>
+</div>
+<!-- Sheet Bottom Action Buttons -->
+<div class="flex flex-col gap-space-xs mt-auto pt-space-sm">
+<button class="w-full py-3.5 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-sm font-semibold flex items-center justify-center gap-2 hover:brightness-105 active:scale-[0.98] transition-all" onclick="dismissSheetWithAction('open_care')">
+<span class="material-symbols-outlined text-[20px]">medical_services</span>
+        Open Luna's Care Tab
+      </button>
+<button class="w-full py-3 rounded-full bg-surface-container text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-colors font-medium" onclick="closeDetailSheet()">
+        Dismiss &amp; Return to Log
+      </button>
+</div>
+</div>
+<!-- Toast notification for interactive feedback -->
+<div class="fixed top-20 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface px-4 py-2 rounded-full shadow-lg text-label-md font-label-md z-50 opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2" id="toastNotification">
+<span class="material-symbols-outlined text-[18px] text-primary-fixed">check_circle</span>
+<span id="toastMessage">All notifications marked as read</span>
+</div>
+</div>
+<script>
+  // Prototype data map for detailed sheet modal
+  const notifData = {
+    1: {
+      category: "Preventive Care",
+      title: "Luna's Preventive Reminder: Revolution Plus",
+      timestamp: "Nov 20, 2026 • 9:00 AM (Just now)",
+      unread: true,
+      description: "Scheduled topical dose due today at 9:00 AM. Veterinary guidance from Pine Valley Sanctuary highlights applying one single-dose tube directly to the skin at the base of Luna's neck in front of shoulder blades."
+    },
+    2: {
+      category: "Care Activity Log",
+      title: "Self-Reported Activity Logged",
+      timestamp: "Nov 20, 2026 • 9:15 AM (15m ago)",
+      unread: false,
+      description: "Sarah Jenkins submitted a self-reported dosage record confirming Revolution Plus was topically administered. Note: Unverified entries count toward schedule adherence but require clinical review during regular check-ins."
+    },
+    3: {
+      category: "Tele-Consultation",
+      title: "48-Hour Virtual Tele-Check-in Follow-up",
+      timestamp: "Nov 19, 2026 • 3:30 PM",
+      unread: true,
+      description: "Dr. Melissa Aris reviewed the visual wound site pictures submitted for Luna's post-operative recovery. Healing is progressing optimally with minimal inflammation. Next telehealth review recommended in 7 days."
+    },
+    4: {
+      category: "Appointment",
+      title: "Appointment Finalization Confirmed",
+      timestamp: "Nov 19, 2026 • 11:00 AM",
+      unread: false,
+      description: "Your alternative appointment slot for Luna's comprehensive health wellness consultation has been locked for Pine Valley Feline Sanctuary. In-person visit check-in starts 10 minutes prior."
+    },
+    5: {
+      category: "Security",
+      title: "Biometric Authentication Enabled",
+      timestamp: "Nov 12, 2026 • 4:12 PM",
+      unread: false,
+      description: "FaceID and secure biometric PIN authentication were successfully activated on your mobile device for Sarah Jenkins' PawCare primary account. Enhanced pet health record encryption is active."
+    },
+    6: {
+      category: "Preventive Care",
+      title: "Annual Dental & Renal Panel Upcoming",
+      timestamp: "Nov 04, 2026 • 10:00 AM",
+      unread: false,
+      description: "Routine diagnostic advisory: Pine Valley Feline Sanctuary recommends scheduling Luna's stage-2 dental scale & polish alongside her early renal blood chemistry panel for April 2027."
+    }
+  };
+
+  let currentActiveId = null;
+
+  function setFilter(filterType, buttonEl) {
+    // Update active pill UI
+    document.querySelectorAll('.filter-pill').forEach(btn => {
+      btn.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+      btn.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+      const count = btn.querySelector('.filter-count');
+      if (count && !count.classList.contains('bg-secondary-container')) {
+        count.classList.remove('bg-on-primary/20', 'text-on-primary');
+        count.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+      }
+    });
+
+    buttonEl.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+    buttonEl.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+    const activeCount = buttonEl.querySelector('.filter-count');
+    if (activeCount && !activeCount.classList.contains('bg-secondary-container')) {
+      activeCount.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+      activeCount.classList.add('bg-on-primary/20', 'text-on-primary');
+    }
+
+    const cards = document.querySelectorAll('.notif-card');
+    let visibleCount = 0;
+
+    cards.forEach(card => {
+      const isUnread = card.getAttribute('data-unread') === 'true';
+      const category = card.getAttribute('data-category');
+      let matches = false;
+
+      if (filterType === 'all') {
+        matches = true;
+      } else if (filterType === 'unread') {
+        matches = isUnread;
+      } else if (filterType === category) {
+        matches = true;
+      }
+
+      if (matches) {
+        card.classList.remove('hidden');
+        visibleCount++;
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+
+    // Check group headers
+    document.querySelectorAll('.notification-group').forEach(group => {
+      const visibleChildCards = group.querySelectorAll('.notif-card:not(.hidden)');
+      if (visibleChildCards.length === 0) {
+        group.classList.add('hidden');
+      } else {
+        group.classList.remove('hidden');
+      }
+    });
+
+    // Show empty state if no notifications match
+    const emptyState = document.getElementById('emptyState');
+    const timelineContainer = document.getElementById('timelineContainer');
+    const summaryBadge = document.getElementById('activeFilterBadge');
+
+    if (visibleCount === 0) {
+      emptyState.classList.remove('hidden');
+      emptyState.classList.add('flex');
+      timelineContainer.classList.add('hidden');
+    } else {
+      emptyState.classList.add('hidden');
+      emptyState.classList.remove('flex');
+      timelineContainer.classList.remove('hidden');
+    }
+
+    // Update active filter badge text
+    const filterNames = {
+      all: 'Showing All (' + visibleCount + ')',
+      unread: 'Unread Only (' + visibleCount + ')',
+      preventive: 'Preventive (' + visibleCount + ')',
+      medication: 'Medication (' + visibleCount + ')',
+      appointment: 'Appointments (' + visibleCount + ')',
+      telehealth: 'Tele-Consults (' + visibleCount + ')',
+      security: 'Account (' + visibleCount + ')'
+    };
+    summaryBadge.textContent = filterNames[filterType] || 'Showing (' + visibleCount + ')';
+  }
+
+  function toggleReadState(cardId) {
+    const card = document.querySelector(`[data-id="${cardId}"]`);
+    if (!card) return;
+
+    const isCurrentlyUnread = card.getAttribute('data-unread') === 'true';
+    const idNum = cardId.replace('notif-', '');
+
+    if (isCurrentlyUnread) {
+      card.setAttribute('data-unread', 'false');
+      const dot = card.querySelector('.unread-dot');
+      if (dot) dot.remove();
+      const toggleBtn = card.querySelector('.mark-toggle-btn');
+      if (toggleBtn) toggleBtn.remove();
+      card.classList.add('opacity-95');
+      if (notifData[idNum]) notifData[idNum].unread = false;
+      showToast('Notification marked as read');
+    }
+
+    updateUnreadCount();
+  }
+
+  function markAllAsRead() {
+    const unreadCards = document.querySelectorAll('.notif-card[data-unread="true"]');
+    unreadCards.forEach(card => {
+      card.setAttribute('data-unread', 'false');
+      const dot = card.querySelector('.unread-dot');
+      if (dot) dot.remove();
+      const toggleBtn = card.querySelector('.mark-toggle-btn');
+      if (toggleBtn) toggleBtn.remove();
+      card.classList.add('opacity-95');
+    });
+
+    Object.keys(notifData).forEach(k => notifData[k].unread = false);
+    updateUnreadCount();
+    showToast('All notifications marked as read');
+  }
+
+  function updateUnreadCount() {
+    const unreadCount = document.querySelectorAll('.notif-card[data-unread="true"]').length;
+    const unreadBadge = document.getElementById('count-unread');
+    if (unreadBadge) {
+      unreadBadge.textContent = unreadCount;
+      if (unreadCount === 0) {
+        unreadBadge.classList.remove('bg-secondary-container', 'text-on-secondary');
+        unreadBadge.classList.add('bg-surface-container', 'text-outline');
+      }
+    }
+  }
+
+  function openDetailSheet(id) {
+    currentActiveId = id;
+    const item = notifData[id];
+    if (!item) return;
+
+    document.getElementById('sheetCategory').textContent = item.category;
+    document.getElementById('sheetTitle').textContent = item.title;
+    document.getElementById('sheetTimestamp').textContent = item.timestamp;
+    document.getElementById('sheetDescription').textContent = item.description;
+
+    const statusEl = document.getElementById('sheetStatus');
+    if (item.unread) {
+      statusEl.textContent = 'Unread Notification';
+      statusEl.className = 'inline-flex items-center gap-1 font-bold text-secondary-container';
+    } else {
+      statusEl.textContent = 'Read & Archived';
+      statusEl.className = 'inline-flex items-center gap-1 font-bold text-primary';
+    }
+
+    const backdrop = document.getElementById('detailBackdrop');
+    const sheet = document.getElementById('detailSheet');
+
+    backdrop.classList.remove('opacity-0', 'pointer-events-none');
+    backdrop.classList.add('opacity-100');
+    sheet.classList.remove('translate-y-full');
+    sheet.classList.add('translate-y-0');
+  }
+
+  function closeDetailSheet() {
+    const backdrop = document.getElementById('detailBackdrop');
+    const sheet = document.getElementById('detailSheet');
+
+    backdrop.classList.remove('opacity-100');
+    backdrop.classList.add('opacity-0', 'pointer-events-none');
+    sheet.classList.remove('translate-y-0');
+    sheet.classList.add('translate-y-full');
+
+    // Auto mark as read upon closing detail
+    if (currentActiveId) {
+      toggleReadState('notif-' + currentActiveId);
+    }
+  }
+
+  function dismissSheetWithAction(action) {
+    closeDetailSheet();
+    if (action === 'open_care') {
+      showToast("Redirecting to Luna's Care Tab...");
+    }
+  }
+
+  function showToast(text) {
+    const toast = document.getElementById('toastNotification');
+    const msg = document.getElementById('toastMessage');
+    msg.textContent = text;
+    toast.classList.remove('opacity-0', 'pointer-events-none');
+    toast.classList.add('opacity-100');
+
+    setTimeout(() => {
+      toast.classList.remove('opacity-100');
+      toast.classList.add('opacity-0', 'pointer-events-none');
+    }, 2400);
+  }
+</script></main></body></html>

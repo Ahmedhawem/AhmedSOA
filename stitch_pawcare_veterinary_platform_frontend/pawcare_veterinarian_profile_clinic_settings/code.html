@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>PawCare Workspace</title><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary-fixed-variant": "#004f57", "surface-container-highest": "#d5e3ff", "on-secondary-fixed-variant": "#8c1520", "surface-tint": "#006874", "surface-container": "#e7eeff", "on-error-container": "#93000a", "primary-fixed": "#95f1ff", "inverse-on-surface": "#ebf1ff", "on-secondary-fixed": "#410006", "surface": "#f9f9ff", "tertiary-container": "#956c00", "on-tertiary-fixed": "#261900", "on-primary": "#ffffff", "inverse-primary": "#79d4e2", "primary": "#00646f", "on-tertiary-fixed-variant": "#5d4200", "surface-bright": "#f9f9ff", "background": "#f9f9ff", "inverse-surface": "#223148", "secondary-fixed": "#ffdad8", "outline": "#6e797b", "outline-variant": "#bdc9ca", "surface-container-low": "#f0f3ff", "tertiary-fixed": "#ffdea4", "on-surface": "#0c1c32", "on-secondary": "#ffffff", "on-primary-container": "#effdff", "on-primary-fixed": "#001f24", "on-background": "#0c1c32", "tertiary": "#765500", "error-container": "#ffdad6", "surface-variant": "#d5e3ff", "error": "#ba1a1a", "surface-dim": "#cbdbf9", "surface-container-high": "#dee8ff", "secondary-container": "#ff6b6b", "on-tertiary-container": "#fff9f5", "surface-container-lowest": "#ffffff", "on-tertiary": "#ffffff", "secondary": "#ae2f34", "primary-container": "#087f8c", "secondary-fixed-dim": "#ffb3b0", "on-error": "#ffffff", "primary-fixed-dim": "#79d4e2", "tertiary-fixed-dim": "#f4be4e", "on-surface-variant": "#3e494a", "on-secondary-container": "#6d0010" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-lg": "1.5rem", "space-md": "1rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "margin": "1.5rem", "gutter": "1.5rem" }, "fontFamily": { "label-sm": ["Manrope"], "body-lg": ["Manrope"], "body-md": ["Manrope"], "display-lg-mobile": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-lg": ["Manrope"], "headline-lg": ["Plus Jakarta Sans"], "title-lg": ["Plus Jakarta Sans"], "body-sm": ["Manrope"], "headline-md": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "label-md": ["Manrope"] }, "fontSize": { "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "title-lg": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }] } } } }</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(32,47,70,0.06)]"><div class="flex flex-col"><div class="h-20 px-space-lg flex items-center gap-space-sm"><img alt="Modern, friendly, and trustworthy vector-style logo for 'PawCare', a digital veterinary and pet-care platform. Combine a stylized paw print with a heart or subtle veterinary medical cross inside the main pad. Use Vibrant Teal (#087F8C) as the primary mark color, Coral (#FF6B6B) for the heart accent, and Midnight Navy (#202F46) for clean, rounded geometric typography. Clean white background, flat vector aesthetic, high contrast, no clutter.. Design context: - Primary color: #087f8c - Font: plusJakartaSans - Mode: light - Roundness: rounded-full . The logo should be visually consistent with these brand tokens." class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrA-DqKZEBjt0hNyVGogixgG0bec8GJslC6Tc7C3k2A5t7nFkABfHc2KqWE36VT-78qewAlHeDlPgZF3iKnh_xpm0bUzBx0SYbdTyepV89Gxj4dozjht4TgN2DRAilAXm4G4X4mj1uBzemQAA9wXbdkcXirX7KVVsMo4Ay_x7DcWlBIi07ts7p4xx6fc-m2XYrLwceKHWHczkd0Ynhtq9NTMcb-nFB0N0vlsRKPQEfOF"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight leading-none">PawCare</span><span class="font-label-sm text-label-sm text-on-surface-variant">Clinical &amp; Operations</span></div></div><div class="px-space-md py-space-xs"><div class="px-space-sm pb-space-xs font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Navigation</div><nav class="space-y-space-xs" data-active-classes="bg-primary-container text-on-primary font-bold shadow-[0_2px_8px_rgba(8,127,140,0.15)]"><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="clinical-overview" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="font-label-lg text-label-lg">Overview</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="veterinary-appointments" href="#"><span class="material-symbols-outlined text-[20px]">calendar_month</span><span class="font-label-lg text-label-lg">Appointments</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="patient-records" href="#"><span class="material-symbols-outlined text-[20px]">pets</span><span class="font-label-lg text-label-lg">Patients</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="treatments-and-vaccines" href="#"><span class="material-symbols-outlined text-[20px]">vaccines</span><span class="font-label-lg text-label-lg">Treatments &amp; Vaccines</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="telehealth-consultations" href="#"><span class="material-symbols-outlined text-[20px]">videocam</span><span class="font-label-lg text-label-lg">Consultations</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="clinic-governance" href="#"><span class="material-symbols-outlined text-[20px]">verified</span><span class="font-label-lg text-label-lg">Clinic Governance</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="user-management" href="#"><span class="material-symbols-outlined text-[20px]">manage_accounts</span><span class="font-label-lg text-label-lg">User Management</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="reports-and-audits" href="#"><span class="material-symbols-outlined text-[20px]">analytics</span><span class="font-label-lg text-label-lg">Reports &amp; Audits</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full transition-all bg-primary-container text-on-primary font-bold shadow-[0_2px_8px_rgba(8,127,140,0.15)]" data-path="clinic-settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span class="font-label-lg text-label-lg">Settings</span></a></nav></div></div><div class="p-space-md"><div class="p-space-sm rounded-DEFAULT bg-surface-container-low flex items-center justify-between"><div class="flex items-center gap-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col"><span class="font-label-md text-label-md text-on-surface leading-tight">Dr. Sarah Chen</span><span class="font-body-sm text-body-sm text-on-surface-variant">Lead Practitioner</span></div></div><span class="material-symbols-outlined text-on-surface-variant text-[20px]">expand_more</span></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-20 bg-surface-container-lowest/80 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(32,47,70,0.04)] flex items-center justify-between px-space-xl"><div class="flex items-center gap-space-sm"><img alt="Modern, friendly, and trustworthy vector-style logo for 'PawCare', a digital veterinary and pet-care platform. Combine a stylized paw print with a heart or subtle veterinary medical cross inside the main pad. Use Vibrant Teal (#087F8C) as the primary mark color, Coral (#FF6B6B) for the heart accent, and Midnight Navy (#202F46) for clean, rounded geometric typography. Clean white background, flat vector aesthetic, high contrast, no clutter.. Design context: - Primary color: #087f8c - Font: plusJakartaSans - Mode: light - Roundness: rounded-full . The logo should be visually consistent with these brand tokens." class="h-8 w-auto object-contain sm:hidden" src="https://lh3.googleusercontent.com/aida/ALJJyrA-DqKZEBjt0hNyVGogixgG0bec8GJslC6Tc7C3k2A5t7nFkABfHc2KqWE36VT-78qewAlHeDlPgZF3iKnh_xpm0bUzBx0SYbdTyepV89Gxj4dozjht4TgN2DRAilAXm4G4X4mj1uBzemQAA9wXbdkcXirX7KVVsMo4Ay_x7DcWlBIi07ts7p4xx6fc-m2XYrLwceKHWHczkd0Ynhtq9NTMcb-nFB0N0vlsRKPQEfOF"/><div class="relative w-80"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">search</span><input class="w-full h-10 pl-9 pr-4 rounded-full bg-surface text-on-surface placeholder:text-on-surface-variant font-body-sm text-body-sm outline-none focus:ring-2 focus:ring-primary" placeholder="Search pet records, microchips, appointments..." type="text"/></div></div><div class="flex items-center gap-space-md"><button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[20px]">notifications</span></button><button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[20px]">help</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="w-full pt-20 px-space-xl pb-space-xl bg-background min-h-screen"><div class="flex flex-col w-full">
+<!-- Persistent Simulation Protocol Banner -->
+<div class="w-full bg-surface-container-high text-on-surface rounded-DEFAULT p-space-sm mb-space-lg flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-2.5 h-2.5 rounded-full bg-secondary-container animate-pulse"></div>
+<span class="font-label-sm text-label-sm tracking-wider uppercase font-semibold text-secondary">DEMO SIMULATION • DEMO-CLINIC-005</span>
+<span class="text-outline-variant">•</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-medium">Pine Valley Feline Sanctuary. Fictional veterinarian credentials &amp; clinic operational configurations. Simulated date: Friday, Nov 20, 2026.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-primary/10 text-primary font-medium">Sandbox Mode Active</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">shield_lock</span>
+</div>
+</div>
+<!-- Header Section with Dual View Controller Switcher -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md mb-space-xl">
+<div>
+<div class="flex items-center gap-space-xs text-primary mb-1">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-bold">Veterinary Operations Hub</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Staff Credentials &amp; Clinic Configuration</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Manage veterinary clinical licensure, bio metrics, inpatient scope, and institutional practice rules.</p>
+</div>
+<!-- Segmented Tab Bar Switcher -->
+<div class="inline-flex p-1.5 rounded-full bg-surface-container-low shadow-sm">
+<button class="flex items-center gap-2 px-space-md py-2 rounded-full font-label-lg text-label-lg transition-all bg-primary-container text-on-primary font-bold shadow-sm" id="tab-vet-btn" onclick="switchTab('vet')">
+<span class="material-symbols-outlined text-[18px]">badge</span>
+<span>Attending Veterinarian</span>
+</button>
+<button class="flex items-center gap-2 px-space-md py-2 rounded-full font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface" id="tab-clinic-btn" onclick="switchTab('clinic')">
+<span class="material-symbols-outlined text-[18px]">local_hospital</span>
+<span>Sanctuary Settings</span>
+</button>
+</div>
+</div>
+<!-- SECTION 1: ATTENDING VETERINARIAN PROFILE (PERSONAL) -->
+<div class="flex flex-col space-y-space-lg" id="section-vet">
+<!-- Top Vet Identity Bento -->
+<div class="grid grid-cols-12 gap-space-md">
+<!-- Profile Primary Card -->
+<div class="col-span-12 lg:col-span-8 bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-primary/5 blur-2xl pointer-events-none"></div>
+<div class="flex flex-col sm:flex-row items-start sm:items-center gap-space-md">
+<div class="relative group">
+<img class="w-28 h-28 rounded-full object-cover shadow-md" data-alt="Close up professional portrait of Dr Melissa Aris, a warm and confident Asian-American female veterinarian in her late thirties wearing crisp teal scrubs with a gentle smile against a soft warm clinic background with modern medical lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB99rXgIp9oC0iQGhufHrohheGrWduQ64VTloi_rmSHaHdkUITXTnmsgnCh7ATsq-9XKqTMop1M1D0Rfvo3eikUV6TABqy3LaILvqmtKbDlH4CmAURuY2M8hrrKcLEwqqdZE29hCgYhOp1Bs_w_MNrtr_Fz_KRy0Gsz0hW9H1tqcg7-vzUlr1kW2k11ZXoyGt8iSA1nbjM83PH04M_Q0BYFPggYhepKMrOanFjAEm8"/>
+<button class="absolute inset-0 bg-inverse-surface/60 rounded-full opacity-0 group-hover:opacity-100 flex flex-col items-center justify-center text-inverse-on-surface transition-opacity text-center p-1" onclick="triggerAvatarDemo()">
+<span class="material-symbols-outlined text-[20px]">photo_camera</span>
+<span class="font-label-sm text-label-sm text-[10px] leading-tight">Update Headshot</span>
+</button>
+<div class="absolute -bottom-1 -right-1 w-7 h-7 rounded-full bg-primary flex items-center justify-center text-on-primary shadow-sm" title="Active On-Duty">
+<span class="material-symbols-outlined text-[16px]">stethoscope</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="flex flex-wrap items-center gap-space-xs mb-1">
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-tight">Dr. Melissa Aris, DVM</h2>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-label-sm font-label-sm bg-primary/10 text-primary font-semibold">
+<span class="material-symbols-outlined text-[14px]">verified</span> ABVP Certified
+              </span>
+</div>
+<p class="font-title-lg text-title-lg text-primary font-medium">Feline Practice Specialist &amp; Medical Director</p>
+<div class="flex flex-wrap items-center gap-y-1 gap-x-4 mt-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">domain</span>
+                Pine Valley Feline Sanctuary
+              </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">workspace_premium</span>
+                14 Years Clinical Practice
+              </span>
+<span class="flex items-center gap-1 text-on-surface font-semibold">
+<span class="material-symbols-outlined text-[16px] text-secondary-container">pets</span>
+                Fear-Free Certified Hospital Lead
+              </span>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-md flex flex-wrap items-center justify-between gap-space-sm bg-surface-container-low/60 rounded-DEFAULT p-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold">Medical License ID</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">#CA-VET-88491 <span class="font-normal text-on-surface-variant font-body-sm text-body-sm">(State Board Verified)</span></span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Renewal Date: <strong class="text-on-surface">Oct 2027</strong></span>
+<span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
+<span class="inline-flex px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-surface-container-lowest text-primary font-bold shadow-sm">Standing: In Good Order</span>
+</div>
+</div>
+</div>
+<!-- Quick Metrics & Clinical Triage Status -->
+<div class="col-span-12 lg:col-span-4 bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold text-on-surface-variant">Attending Metrics</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">Wk 47 Live</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm mb-space-md">
+<div class="bg-surface-container-low rounded-DEFAULT p-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Weekly SOAP Inpatients</span>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">38</span>
+<span class="font-label-sm text-label-sm text-primary flex items-center gap-0.5 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span> +12% vol
+              </span>
+</div>
+<div class="bg-surface-container-low rounded-DEFAULT p-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Surgery Pod Utilization</span>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">94%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant block mt-0.5">Suite A &amp; B</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-highest/50 rounded-DEFAULT p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">edit_note</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Live Profile Editing</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" id="edit-toggle" onchange="toggleVetEditMode(this.checked)" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+</div>
+</div>
+<!-- Vet Detailed Form / View Mode Grid -->
+<div class="grid grid-cols-12 gap-space-md">
+<!-- Contact & Communication Credentials -->
+<div class="col-span-12 lg:col-span-4 space-y-space-md">
+<div class="bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-sm">
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold mb-space-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">contact_phone</span>
+            Direct Clinical Contact
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Encrypted clinic routing for specialized emergency consults and lab dispatches.</p>
+<div class="space-y-space-sm">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1 uppercase font-semibold">Institutional Email</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md px-3 py-2 rounded-DEFAULT transition-all focus:outline-none focus:bg-surface-container-lowest focus:shadow-sm" id="vet-email" readonly="" type="email" value="melissa.aris.dvm@pinevalleycare.org"/>
+<span class="material-symbols-outlined absolute right-3 top-2.5 text-on-surface-variant text-[18px]">alternate_email</span>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1 uppercase font-semibold">Direct Clinical Extension</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md px-3 py-2 rounded-DEFAULT transition-all focus:outline-none focus:bg-surface-container-lowest focus:shadow-sm" id="vet-ext" readonly="" type="text" value="Station Ext: #401 (Surg Pod 1)"/>
+<span class="material-symbols-outlined absolute right-3 top-2.5 text-on-surface-variant text-[18px]">phone_in_talk</span>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1 uppercase font-semibold">Secure Direct Mobile</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md px-3 py-2 rounded-DEFAULT transition-all focus:outline-none focus:bg-surface-container-lowest focus:shadow-sm" id="vet-phone" readonly="" type="text" value="+1 (555) 019-2834"/>
+<span class="material-symbols-outlined absolute right-3 top-2.5 text-on-surface-variant text-[18px]">lock</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Specialties Tags Card -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">stars</span>
+              Clinical Focus
+            </h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">3 Registered</span>
+</div>
+<div class="flex flex-wrap gap-2">
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span>Feline Internal Medicine</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+<span>Geriatric Oncology Care</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span>
+<span>Advanced Soft Tissue Spay/Neuter</span>
+</div>
+</div>
+<div class="mt-space-md p-space-sm rounded-DEFAULT bg-surface-container-low flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">sound_detection_dog_barking</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Dr. Melissa Aris holds Level 3 Cat-Friendly Practice (CFP) Gold Certification. Authorized for high-complexity surgical oncology procedures.
+            </p>
+</div>
+</div>
+</div>
+<!-- Clinical Bio, Philosophy & Direct Editable Controls -->
+<div class="col-span-12 lg:col-span-8 bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-sm flex flex-col justify-between">
+<div class="space-y-space-md">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Clinical Philosophy &amp; Practice Overview</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Published to the Pine Valley Parent Gateway &amp; Telehealth Consultation Portal.</p>
+</div>
+<span class="hidden px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold uppercase tracking-wider" id="edit-badge">
+              Editing Unlocked
+            </span>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1 uppercase font-semibold">Practitioner Statement &amp; Bio</label>
+<textarea class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md p-3.5 rounded-DEFAULT leading-relaxed transition-all focus:outline-none focus:bg-surface-container-lowest focus:shadow-sm resize-none" id="vet-bio" readonly="" rows="5">With over 14 years of intensive clinical experience dedicated solely to feline well-being, Dr. Melissa Aris has pioneered low-stress handling protocols and fear-free hospital environments. Following her residency at UC Davis and ABVP Feline certification, she established the sanctuary's palliative feline geriatric wing, merging minimally invasive diagnostic monitoring with compassionate holistic care.</textarea>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1 uppercase font-semibold">Residency &amp; Academic Honors</label>
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md px-3 py-2 rounded-DEFAULT transition-all focus:outline-none focus:bg-surface-container-lowest focus:shadow-sm" id="vet-edu" readonly="" type="text" value="DVM, UC Davis School of Veterinary Medicine (Honors)"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1 uppercase font-semibold">DEA Clinical Prescriber Class</label>
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md px-3 py-2 rounded-DEFAULT transition-all focus:outline-none focus:bg-surface-container-lowest focus:shadow-sm" id="vet-dea" readonly="" type="text" value="Schedules II-V Authorized (EXP: 09/2028)"/>
+</div>
+</div>
+<!-- Interactive Clinical Equipment Certifications Matrix -->
+<div class="bg-surface-container-low rounded-DEFAULT p-space-md">
+<span class="font-label-md text-label-md text-on-surface font-bold block mb-2">Registered Clinic Privileges</span>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm text-body-sm font-body-sm">
+<div class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>Cryosurgical Suite Operative</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>Ultrasound Tier 2 Cardiac</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>Inpatient Tele-Triage Leader</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Row -->
+<div class="mt-space-lg pt-space-md flex flex-wrap items-center justify-end gap-space-sm opacity-50 pointer-events-none transition-all" id="vet-action-bar">
+<button class="px-space-md py-2 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" onclick="resetVetForm()" type="button">
+            Discard Revisions
+          </button>
+<button class="px-space-lg py-2.5 rounded-full bg-primary text-on-primary font-label-lg text-label-lg font-bold shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all flex items-center gap-2" onclick="saveVetProfile()" type="button">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Save Profile (Demo)</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION 2: SANCTUARY CLINIC SETTINGS (CLINIC-WIDE) -->
+<div class="hidden flex flex-col space-y-space-lg" id="section-clinic">
+<!-- Sanctuary Identity Overview Hero Strip -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg relative overflow-hidden">
+<div class="flex items-start sm:items-center gap-space-md">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[36px]">pets</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">Pine Valley Feline Sanctuary</h2>
+<span class="inline-flex px-2.5 py-0.5 rounded-full font-label-sm text-label-sm bg-primary-container text-on-primary font-bold">Primary Facility</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Specialized Emergency, Surgical &amp; Preventive Feline Medical Center</p>
+<div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-2 text-on-surface-variant font-body-sm text-body-sm">
+<span>Clinic ID: <strong class="text-on-surface font-semibold">DEMO-CLINIC-005</strong></span>
+<span>Taxonomy: <strong>Cat-Exclusive Facility (No Canines)</strong></span>
+<span>Accreditation: <strong>AAHA Feline Standard</strong></span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-low p-space-sm rounded-DEFAULT shrink-0">
+<div class="flex flex-col text-right">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant font-semibold">Global Status</span>
+<span class="font-label-lg text-label-lg font-bold text-primary flex items-center gap-1 justify-end">
+<span class="w-2 h-2 rounded-full bg-primary"></span> Fully Operational
+          </span>
+</div>
+<button class="px-space-md py-2 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md font-semibold hover:bg-surface-container-highest transition-colors shadow-sm" id="facility-lock-btn" onclick="toggleFacilityLock()">
+          Lock Configuration
+        </button>
+</div>
+</div>
+<!-- Core Clinic Settings Bento Grid -->
+<div class="grid grid-cols-12 gap-space-md">
+<!-- Physical Facility, Contact & Public Portal Coordinates -->
+<div class="col-span-12 lg:col-span-6 bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">pin_drop</span>
+              Physical Facility &amp; Gateways
+            </h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">GIS Calibrated</span>
+</div>
+<div class="space-y-space-sm">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1 uppercase font-semibold">Facility Street Address</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md px-3 py-2 rounded-DEFAULT focus:outline-none focus:bg-surface-container-lowest focus:shadow-sm" id="clinic-address" type="text" value="1042 Whispering Pines Rd, Pine Valley District"/>
+<span class="material-symbols-outlined absolute right-3 top-2.5 text-on-surface-variant text-[18px]">location_on</span>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1 uppercase font-semibold">Emergency 24/7 Dispatch</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md px-3 py-2 rounded-DEFAULT focus:outline-none focus:bg-surface-container-lowest focus:shadow-sm" id="clinic-hotline" type="text" value="(555) 019-2834"/>
+<span class="material-symbols-outlined absolute right-3 top-2.5 text-secondary-container text-[18px]">emergency</span>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1 uppercase font-semibold">Public Client Portal</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md px-3 py-2 rounded-DEFAULT focus:outline-none focus:bg-surface-container-lowest focus:shadow-sm" id="clinic-url" type="text" value="pinevalleycare.org"/>
+<span class="material-symbols-outlined absolute right-3 top-2.5 text-on-surface-variant text-[18px]">language</span>
+</div>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1 uppercase font-semibold">Telehealth Digital Node</label>
+<input class="w-full bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm px-3 py-2 rounded-DEFAULT" readonly="" type="text" value="node-pvfs-telehealth.pawcare.mesh/secure"/>
+</div>
+</div>
+</div>
+<div class="mt-space-md p-space-sm rounded-DEFAULT bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">local_shipping</span>
+<span class="font-body-sm text-body-sm text-on-surface">Ambulatory Oxygen Transport Unit Available</span>
+</div>
+<span class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-surface-container-lowest text-primary font-bold shadow-sm">Fleet Unit #2 Ready</span>
+</div>
+</div>
+<!-- Operational Hours Matrix -->
+<div class="col-span-12 lg:col-span-6 bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">schedule</span>
+              Operational Hours Matrix
+            </h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">PST Timezone</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">Defines client appointment availability and staffing shift schedules.</p>
+<div class="space-y-2">
+<div class="flex items-center justify-between p-2 rounded-DEFAULT bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md font-bold text-on-surface w-24">Mon - Fri</span>
+<span class="inline-flex px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-primary/10 text-primary font-semibold">Standard Shift</span>
+</div>
+<span class="font-body-md text-body-md font-semibold text-on-surface">08:00 — 18:00</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-DEFAULT bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md font-bold text-on-surface w-24">Saturday</span>
+<span class="inline-flex px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-tertiary-container/10 text-tertiary font-semibold">Weekend Core</span>
+</div>
+<span class="font-body-md text-body-md font-semibold text-on-surface">09:00 — 15:00</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-DEFAULT bg-secondary-fixed/30 text-secondary">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md font-bold w-24">Sunday</span>
+<span class="inline-flex px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-secondary-container text-on-secondary font-bold">Restricted</span>
+</div>
+<span class="font-body-md text-body-md font-bold">Emergency Inpatients Only</span>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-2 flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">event_available</span>
+            24/7 Critical Care Doctor on On-Call Roster
+          </span>
+<a class="text-primary font-label-sm text-label-sm font-bold hover:underline" href="#">Adjust Rotations</a>
+</div>
+</div>
+</div>
+<!-- Clinical Services & Species Scope + Consultation Buffers -->
+<div class="grid grid-cols-12 gap-space-md">
+<!-- Clinical Services & Species Scope -->
+<div class="col-span-12 lg:col-span-7 bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-sm">
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold mb-space-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">vaccines</span>
+          Clinical Services &amp; Facility Bed Capacity
+        </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Active modular capabilities enabled for real-time appointment bookings.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<div class="p-space-sm rounded-DEFAULT bg-surface-container-low flex items-start gap-space-xs">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">pets</span>
+</div>
+<div>
+<span class="font-label-md text-label-md font-bold text-on-surface block">Feline-Only Facility</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Acoustic and pheromone separated canine-free environment.</span>
+</div>
+</div>
+<div class="p-space-sm rounded-DEFAULT bg-surface-container-low flex items-start gap-space-xs">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">surgical</span>
+</div>
+<div>
+<span class="font-label-md text-label-md font-bold text-on-surface block">Surgery Suite A &amp; B</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dual laminar flow HEPA filtered sterile operating rooms.</span>
+</div>
+</div>
+<div class="p-space-sm rounded-DEFAULT bg-surface-container-low flex items-start gap-space-xs">
+<div class="w-8 h-8 rounded-full bg-primary-fixed-dim text-on-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">emergency_home</span>
+</div>
+<div>
+<span class="font-label-md text-label-md font-bold text-on-surface block">Inpatient Pods (6 Beds)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">4 Standard Oxygen Pods + 2 Intensive Iso-Care Chambers.</span>
+</div>
+</div>
+<div class="p-space-sm rounded-DEFAULT bg-surface-container-low flex items-start gap-space-xs">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">fact_check</span>
+</div>
+<div>
+<span class="font-label-md text-label-md font-bold text-on-surface block">Immunization Ledger</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Automated Rabies, FVRCP &amp; FeLV compliance logging.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Consultation & Scheduling Preferences -->
+<div class="col-span-12 lg:col-span-5 bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold mb-space-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">tune</span>
+            Consultation Scheduling Rules
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Algorithmic appointment pacing parameters.</p>
+<div class="space-y-space-sm">
+<div class="flex items-center justify-between p- space-xs">
+<div>
+<span class="font-label-md text-label-md text-on-surface font-bold block">Standard Check-In Duration</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Default slot allocation</span>
+</div>
+<div class="flex items-center gap-2">
+<select class="bg-surface-container-low text-on-surface font-body-sm text-body-sm px-3 py-1.5 rounded-DEFAULT focus:outline-none">
+<option selected="">30 Minutes</option>
+<option>45 Minutes</option>
+<option>60 Minutes</option>
+</select>
+</div>
+</div>
+<div class="flex items-center justify-between p-space-xs">
+<div>
+<span class="font-label-md text-label-md text-on-surface font-bold block">SOAP Chart Buffer</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Post-consult notes buffer</span>
+</div>
+<div class="flex items-center gap-2">
+<select class="bg-surface-container-low text-on-surface font-body-sm text-body-sm px-3 py-1.5 rounded-DEFAULT focus:outline-none">
+<option selected="">15 Minutes</option>
+<option>20 Minutes</option>
+<option>None (Back-to-back)</option>
+</select>
+</div>
+</div>
+<div class="flex items-center justify-between p-space-xs">
+<div>
+<span class="font-label-md text-label-md text-on-surface font-bold block">Auto-Triage Emergency Override</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Triggers immediate bed lock</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+</div>
+</div>
+<div class="mt-space-md p-space-xs rounded-DEFAULT bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm">
+<span>* Changes impact next calendar cycle starting Mon, 00:00 PST.</span>
+</div>
+</div>
+</div>
+<!-- Sanctuary Team Directory -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm mb-space-md">
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">groups</span>
+            Sanctuary Staff &amp; Veterinary Directory
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Active practitioners authorized under DEMO-CLINIC-005 institutional umbrella.</p>
+</div>
+<button class="inline-flex items-center gap-1.5 px-space-md py-2 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md font-semibold hover:bg-surface-container hover:text-primary transition-colors" onclick="alert('Demo: Staff member invitation workflow opened.')">
+<span class="material-symbols-outlined text-[18px]">person_add</span>
+<span>Add Care Staff</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Melissa Aris -->
+<div class="p-space-md rounded-DEFAULT bg-surface-container-low/70 flex flex-col justify-between space-y-space-sm">
+<div class="flex items-center gap-3">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm" data-alt="Small circular avatar of Dr Melissa Aris, smiling female lead veterinary surgeon with short dark hair in clean medical teal scrub attire." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAweyzojrFQstRnlVePxNCoooY5GIMM0oNxocsJ4C53Fsv5zGp9k4Xdr0YSMxniVqeuQY2Q3oZ5xw9in5-WD2exCqGXKoYJVsEh18nS8WqGz4euYxnS_Exsxqq6GRw4hB4ti1t5LWsYGasfVT9h5N9VSwlMYDkOnmdGaSM5T0H5YqStRLywhgJBnwDhwBqiAKedZSVLwFzlciwoR3yf-_axjxSvg-SRmw3SfHvK6iY"/>
+<div>
+<span class="font-label-lg text-label-lg font-bold text-on-surface block leading-tight">Dr. Melissa Aris</span>
+<span class="font-body-sm text-body-sm text-primary font-semibold">Lead DVM / Director</span>
+</div>
+</div>
+<div class="text-body-sm font-body-sm text-on-surface-variant">
+<span>Specialty: Feline Internal Med</span>
+<div class="mt-1 flex items-center gap-1 text-[11px] text-primary font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Primary Signatory
+            </div>
+</div>
+</div>
+<!-- Dr Keith Lin -->
+<div class="p-space-md rounded-DEFAULT bg-surface-container-low/70 flex flex-col justify-between space-y-space-sm">
+<div class="flex items-center gap-3">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm" data-alt="Professional headshot of Dr Keith Lin, a male veterinarian in early forties with glasses and navy scrubs standing in modern clean clinic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCZkrGPy2Sk8XACXLX4M3RLwO9tjJoRAIgHaEPnZ6sMVQLMDQHV7W4LJnEXtHMzMI3KaCCKUDRN7iDGKtvUwKxIzTn2YlKQS8A3TuF1iKXDnrQZxmBJDsHWKcSwf8YHwbswHsrGxfKd7TstT1Aj2jMZg1Rgo7WtN7vnrcX9S_nCN1pujZpmlCn1LftNFilMg9C5DlgKesPzxiiNta7ptl875z6O0Ij6iDYz5d75X8"/>
+<div>
+<span class="font-label-lg text-label-lg font-bold text-on-surface block leading-tight">Dr. Keith Lin</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Associate Surgeon DVM</span>
+</div>
+</div>
+<div class="text-body-sm font-body-sm text-on-surface-variant">
+<span>Specialty: Orthopedic &amp; Dental</span>
+<div class="mt-1 flex items-center gap-1 text-[11px] text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span> Suite B Lead
+            </div>
+</div>
+</div>
+<!-- Tech Jackson -->
+<div class="p-space-md rounded-DEFAULT bg-surface-container-low/70 flex flex-col justify-between space-y-space-sm">
+<div class="flex items-center gap-3">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm" data-alt="Friendly portrait of Tech Jackson, male veterinary technician with warm smile wearing light grey medical uniform in clinical laboratory." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2fWUSnxFC4gO9XiTyCM--NtYVNdpj7WENH-P1MRZsQ4_Q8u0N6ToRw2nXq8s8EigXyihBLR2x0rs9P5XZxnvdKfO6WWlulX6BmU7LKlVvtsyBSguF1jPXU-lR6qhCsegSBh5qqQjJbUxNqqSl44WExBY3gO2GqpOGym2J6-YGpm74LEI4-hSjluveHbDKxvS3REdhRbQV9-so_YuKa4-4w4qzw1runOdahilvw9Y"/>
+<div>
+<span class="font-label-lg text-label-lg font-bold text-on-surface block leading-tight">Tech Jackson</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Senior Vet Nurse (RVT)</span>
+</div>
+</div>
+<div class="text-body-sm font-body-sm text-on-surface-variant">
+<span>Specialty: Anesthesia &amp; Triage</span>
+<div class="mt-1 flex items-center gap-1 text-[11px] text-primary font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Floor Supervisor
+            </div>
+</div>
+</div>
+<!-- Elena Rostova -->
+<div class="p-space-md rounded-DEFAULT bg-surface-container-low/70 flex flex-col justify-between space-y-space-sm">
+<div class="flex items-center gap-3">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm" data-alt="Portrait of Elena Rostova, blonde female practice operations director in clean contemporary clinic management attire with tablet computer in background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx0EAL-9WlA0JSQghAdQBMrgbV1aGUddEFIsuYplZqx7jg_peueaj6oh4JcDTJEn0XhMc3YfIzT39XFI9814nVdbCDFZ9MQfbLeNYXwPlu-zvqJH9CRh_NtJut6_yCcDg6wGAqL7ujx-TnTnwfe8uD9oHxbWicA8fc6cQt5j-3-PIv-z6ATwip-kwGSOcx4TfIJ-fkgObbcpRKYpMPAR9_2iduPGxUDxqfRNW4QTo"/>
+<div>
+<span class="font-label-lg text-label-lg font-bold text-on-surface block leading-tight">Elena Rostova</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Practice Director</span>
+</div>
+</div>
+<div class="text-body-sm font-body-sm text-on-surface-variant">
+<span>Scope: Sanctuary Operations</span>
+<div class="mt-1 flex items-center gap-1 text-[11px] text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span> Governance Admin
+            </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Clinic Bottom Save / Discard Bar -->
+<div class="w-full bg-surface-container-lowest p-space-md rounded-DEFAULT shadow-sm flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">info</span>
+<span>Modifications require Lead DVM or Practice Director electronic authorization.</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-2.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-colors" onclick="discardClinicChanges()">
+          Discard Changes
+        </button>
+<button class="px-space-lg py-2.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg font-bold shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all flex items-center gap-2" onclick="saveClinicConfig()">
+<span class="material-symbols-outlined text-[18px]">cloud_done</span>
+<span>Save Clinic Configuration</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Notification Toast Demo Layer -->
+<div class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none" id="toast-notification">
+<div class="bg-inverse-surface text-inverse-on-surface px-space-md py-space-sm rounded-DEFAULT shadow-xl flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary-fixed text-[20px]" id="toast-icon">check_circle</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold" id="toast-title">Configuration Updated</span>
+<span class="font-body-sm text-body-sm text-inverse-on-surface/80" id="toast-desc">Simulated database sync completed successfully.</span>
+</div>
+</div>
+</div>
+<!-- Embedded Client Logic for Tab Switching and Demo Interactions -->
+<script>
+    function switchTab(target) {
+      const vetSec = document.getElementById('section-vet');
+      const clinicSec = document.getElementById('section-clinic');
+      const vetBtn = document.getElementById('tab-vet-btn');
+      const clinicBtn = document.getElementById('tab-clinic-btn');
+
+      if (target === 'vet') {
+        vetSec.classList.remove('hidden');
+        clinicSec.classList.add('hidden');
+        
+        vetBtn.className = 'flex items-center gap-2 px-space-md py-2 rounded-full font-label-lg text-label-lg transition-all bg-primary-container text-on-primary font-bold shadow-sm';
+        clinicBtn.className = 'flex items-center gap-2 px-space-md py-2 rounded-full font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface';
+      } else {
+        clinicSec.classList.remove('hidden');
+        vetSec.classList.add('hidden');
+
+        clinicBtn.className = 'flex items-center gap-2 px-space-md py-2 rounded-full font-label-lg text-label-lg transition-all bg-primary-container text-on-primary font-bold shadow-sm';
+        vetBtn.className = 'flex items-center gap-2 px-space-md py-2 rounded-full font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface';
+      }
+    }
+
+    function toggleVetEditMode(enabled) {
+      const fields = ['vet-email', 'vet-ext', 'vet-phone', 'vet-bio', 'vet-edu', 'vet-dea'];
+      const actionBar = document.getElementById('vet-action-bar');
+      const badge = document.getElementById('edit-badge');
+
+      fields.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.readOnly = !enabled;
+          if (enabled) {
+            el.classList.add('bg-surface-container-lowest', 'ring-2', 'ring-primary/30');
+            el.classList.remove('bg-surface-container-low');
+          } else {
+            el.classList.remove('bg-surface-container-lowest', 'ring-2', 'ring-primary/30');
+            el.classList.add('bg-surface-container-low');
+          }
+        }
+      });
+
+      if (enabled) {
+        actionBar.classList.remove('opacity-50', 'pointer-events-none');
+        badge.classList.remove('hidden');
+      } else {
+        actionBar.classList.add('opacity-50', 'pointer-events-none');
+        badge.classList.add('hidden');
+      }
+    }
+
+    function resetVetForm() {
+      document.getElementById('vet-email').value = 'melissa.aris.dvm@pinevalleycare.org';
+      document.getElementById('vet-ext').value = 'Station Ext: #401 (Surg Pod 1)';
+      document.getElementById('vet-phone').value = '+1 (555) 019-2834';
+      document.getElementById('vet-bio').value = 'With over 14 years of intensive clinical experience dedicated solely to feline well-being, Dr. Melissa Aris has pioneered low-stress handling protocols and fear-free hospital environments. Following her residency at UC Davis and ABVP Feline certification, she established the sanctuary\'s palliative feline geriatric wing, merging minimally invasive diagnostic monitoring with compassionate holistic care.';
+      
+      const toggle = document.getElementById('edit-toggle');
+      toggle.checked = false;
+      toggleVetEditMode(false);
+      showToast('Revisions Discarded', 'Restored Dr. Melissa Aris credentials to active certified baseline.', 'info');
+    }
+
+    function saveVetProfile() {
+      const toggle = document.getElementById('edit-toggle');
+      toggle.checked = false;
+      toggleVetEditMode(false);
+      showToast('Dr. Aris Profile Saved', 'Updated medical bio & verified credentials cached into demo registry.', 'check_circle');
+    }
+
+    function saveClinicConfig() {
+      showToast('Sanctuary Configuration Synced', 'DEMO-CLINIC-005 rules, surgery suites, & hours confirmed.', 'cloud_done');
+    }
+
+    function discardClinicChanges() {
+      document.getElementById('clinic-address').value = '1042 Whispering Pines Rd, Pine Valley District';
+      document.getElementById('clinic-hotline').value = '(555) 019-2834';
+      document.getElementById('clinic-url').value = 'pinevalleycare.org';
+      showToast('Changes Reverted', 'Clinic operational parameters restored to default state.', 'history');
+    }
+
+    function toggleFacilityLock() {
+      const btn = document.getElementById('facility-lock-btn');
+      if (btn.innerText.includes('Lock')) {
+        btn.innerText = 'Unlock Configuration';
+        showToast('Facility Config Locked', 'Administrative changes restricted to verified root credentials.', 'lock');
+      } else {
+        btn.innerText = 'Lock Configuration';
+        showToast('Facility Config Unlocked', 'Editing unlocked for authorized practice directors.', 'lock_open');
+      }
+    }
+
+    function triggerAvatarDemo() {
+      showToast('Headshot Upload Demo', 'File selector opened in simulated veterinary credentials vault.', 'photo_library');
+    }
+
+    function showToast(title, desc, iconName) {
+      const toast = document.getElementById('toast-notification');
+      document.getElementById('toast-title').innerText = title;
+      document.getElementById('toast-desc').innerText = desc;
+      document.getElementById('toast-icon').innerText = iconName;
+
+      toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+      setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+      }, 3500);
+    }
+  </script>
+</div></main></div></body></html>

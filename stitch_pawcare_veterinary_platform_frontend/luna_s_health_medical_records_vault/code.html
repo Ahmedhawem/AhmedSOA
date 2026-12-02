@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "error": "#ba1a1a", "outline": "#6e797b", "surface-variant": "#d5e3ff", "surface-dim": "#cbdbf9", "on-secondary": "#ffffff", "on-secondary-container": "#6d0010", "tertiary-fixed-dim": "#f4be4e", "outline-variant": "#bdc9ca", "on-error": "#ffffff", "on-surface-variant": "#3e494a", "on-error-container": "#93000a", "surface": "#f9f9ff", "secondary-container": "#ff6b6b", "primary-fixed": "#95f1ff", "surface-container": "#e7eeff", "on-secondary-fixed-variant": "#8c1520", "background": "#f9f9ff", "secondary": "#ae2f34", "primary-container": "#087f8c", "on-tertiary": "#ffffff", "surface-bright": "#f9f9ff", "surface-container-highest": "#d5e3ff", "on-primary-fixed-variant": "#004f57", "on-primary": "#ffffff", "surface-container-low": "#f0f3ff", "secondary-fixed": "#ffdad8", "on-background": "#0c1c32", "on-primary-container": "#effdff", "on-tertiary-fixed-variant": "#5d4200", "on-primary-fixed": "#001f24", "primary-fixed-dim": "#79d4e2", "surface-container-high": "#dee8ff", "error-container": "#ffdad6", "tertiary-container": "#956c00", "on-secondary-fixed": "#410006", "tertiary": "#765500", "on-surface": "#0c1c32", "on-tertiary-container": "#fff9f5", "on-tertiary-fixed": "#261900", "primary": "#00646f", "surface-container-lowest": "#ffffff", "secondary-fixed-dim": "#ffb3b0", "inverse-primary": "#79d4e2", "inverse-surface": "#223148", "inverse-on-surface": "#ebf1ff", "tertiary-fixed": "#ffdea4", "surface-tint": "#006874" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "margin": "1.5rem", "space-md": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "gutter": "1.5rem", "space-lg": "1.5rem", "space-xl": "2.5rem" }, fontFamily: { "title-lg": ["Plus Jakarta Sans"], "body-lg": ["Manrope"], "body-md": ["Manrope"], "display-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-lg": ["Manrope"], "headline-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-sm": ["Manrope"], "label-md": ["Manrope"], "body-sm": ["Manrope"], "display-lg-mobile": ["Plus Jakarta Sans"] }, fontSize: { "title-lg": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } }</script><style>body { min-height: max(884px, 100dvh); }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs min-w-0 flex-1"><button aria-label="Go back" class="w-10 h-10 -ml-2 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors shrink-0" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><img alt="PawCare Logo" class="h-7 w-auto object-contain shrink-0 hidden sm:block" src="https://lh3.googleusercontent.com/aida/ALJJyrA-DqKZEBjt0hNyVGogixgG0bec8GJslC6Tc7C3k2A5t7nFkABfHc2KqWE36VT-78qewAlHeDlPgZF3iKnh_xpm0bUzBx0SYbdTyepV89Gxj4dozjht4TgN2DRAilAXm4G4X4mj1uBzemQAA9wXbdkcXirX7KVVsMo4Ay_x7DcWlBIi07ts7p4xx6fc-m2XYrLwceKHWHczkd0Ynhtq9NTMcb-nFB0N0vlsRKPQEfOF"/><div class="flex flex-col min-w-0"><span class="font-label-sm text-label-sm text-primary uppercase tracking-wider leading-none">PawCare</span><h1 class="font-title-lg text-title-lg text-on-surface truncate leading-tight">Luna'S Health &amp; Medical Records Vault</h1></div></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Notifications" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm text-on-primary font-title-lg text-[13px]"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full">
+<!-- Persistent Governance Notice -->
+<div class="w-full bg-surface-container-high px-gutter py-space-sm text-on-surface">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-tertiary-container shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">shield</span>
+<div class="flex-1 min-w-0">
+<div class="flex flex-wrap items-center gap-space-xs mb-1">
+<span class="bg-surface-container-lowest text-on-surface font-label-sm text-label-sm px-2 py-0.5 rounded-full shadow-sm">SEC-V3 GOVERNED DEMO</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pine Valley Feline Sanctuary • DEMO-CLINIC-005</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-tight">
+          DEMO SIMULATION — Fictional veterinary records and documents for interface demonstration only. No real medical records, laboratory results, prescriptions, signatures, or clinical decisions are stored or verified.
+        </p>
+</div>
+</div>
+</div>
+<div class="px-gutter pt-space-md pb-space-lg flex flex-col gap-space-lg max-w-lg mx-auto w-full">
+<!-- Top Nav Action -->
+<div class="flex items-center justify-between">
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-bold hover:underline" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+        Back to Home
+      </a>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase">Vault Storage: Active</span>
+</div>
+<!-- Patient Identity Card -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-[0_4px_20px_rgba(12,28,50,0.06)] relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-surface-container rounded-full opacity-60 pointer-events-none"></div>
+<div class="flex items-start gap-space-md relative z-10">
+<div class="relative shrink-0">
+<div class="w-16 h-16 rounded-full overflow-hidden bg-surface-container-high ring-2 ring-primary-container/20">
+<img class="w-full h-full object-cover" data-alt="Playful close-up portrait of a lovely Domestic Shorthair cat named Luna with soft brown tabby markings and expressive emerald green eyes sitting calmly in a brightly lit warm clinic setting with pastel cream background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrii3k11i6y0uErmyYqV6uaTvRd2dEFzoI2LTolMl8qJLixrDlecNkuh4GmWDJwCX94WA3-WtkPMpviSpHkzUlMNazSRP9iUrjWo-XNrSvsZSD4JO2WRe2TAPrKT8bLAVeyuPcy5b_LVN78ZjsU_SO3ENGdbedbYGbj0rsgbXll1dXHgBK6Q61CJv-qWCkMbn53VkQ8EdvhEnguDFG5wewBdejTcHyqHoaAPvXqJ4"/>
+</div>
+<span class="absolute -bottom-1 -right-1 bg-primary text-on-primary rounded-full p-0.5 shadow">
+<span class="material-symbols-outlined text-[14px] block">pets</span>
+</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface truncate">Luna</h2>
+<span class="bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-2.5 py-0.5 rounded-full inline-flex items-center gap-1 shrink-0">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+              Recovery plan completed — DEMO
+            </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Domestic Shorthair • 4 yrs, 2 mos • Spayed female
+          </p>
+<div class="mt-space-sm pt-space-sm flex flex-wrap items-center gap-x-4 gap-y-1 font-label-md text-label-md text-on-surface">
+<div class="flex items-center gap-1">
+<span class="text-on-surface-variant font-normal">Weight:</span>
+<span class="font-bold text-primary">4.10 kg</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="text-on-surface-variant font-normal">Parent:</span>
+<span class="font-semibold">Sarah Jenkins</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="text-on-surface-variant font-normal">Ref:</span>
+<span class="font-mono text-on-surface-variant">DEMO-APT-2026-0042</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Category Summary Metrics (Bento 4-Pack) -->
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-title-lg text-title-lg text-on-surface">Record Categories</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">9 Total Archives</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Cat 1 -->
+<div class="bg-surface-container-lowest hover:bg-surface-container-low transition-all p-space-md rounded p-3 flex flex-col justify-between shadow-sm cursor-pointer group" onclick="filterByCategory('consultations')">
+<div class="flex items-start justify-between">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">clinical_notes</span>
+</div>
+<span class="font-title-lg text-title-lg font-bold text-on-surface">2</span>
+</div>
+<div class="mt-3">
+<div class="font-label-md text-label-md text-on-surface font-semibold group-hover:text-primary transition-colors">SOAP &amp; Consults</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Latest: Nov 4</div>
+<span class="text-primary font-label-sm text-label-sm mt-1 inline-flex items-center gap-0.5">View →</span>
+</div>
+</div>
+<!-- Cat 2 -->
+<div class="bg-surface-container-lowest hover:bg-surface-container-low transition-all p-space-md rounded p-3 flex flex-col justify-between shadow-sm cursor-pointer group" onclick="filterByCategory('diagnostics')">
+<div class="flex items-start justify-between">
+<div class="w-8 h-8 rounded-full bg-surface-variant flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[18px]">biotech</span>
+</div>
+<span class="font-title-lg text-title-lg font-bold text-on-surface">2</span>
+</div>
+<div class="mt-3">
+<div class="font-label-md text-label-md text-on-surface font-semibold group-hover:text-primary transition-colors">Diagnostic Results</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Latest: Nov 6</div>
+<span class="text-primary font-label-sm text-label-sm mt-1 inline-flex items-center gap-0.5">View →</span>
+</div>
+</div>
+<!-- Cat 3 -->
+<div class="bg-surface-container-lowest hover:bg-surface-container-low transition-all p-space-md rounded p-3 flex flex-col justify-between shadow-sm cursor-pointer group" onclick="filterByCategory('treatments')">
+<div class="flex items-start justify-between">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[18px]">medication</span>
+</div>
+<span class="font-title-lg text-title-lg font-bold text-on-surface">3</span>
+</div>
+<div class="mt-3">
+<div class="font-label-md text-label-md text-on-surface font-semibold group-hover:text-primary transition-colors">Treatments &amp; Rx</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Latest: Nov 9</div>
+<span class="text-primary font-label-sm text-label-sm mt-1 inline-flex items-center gap-0.5">View →</span>
+</div>
+</div>
+<!-- Cat 4 -->
+<div class="bg-surface-container-lowest hover:bg-surface-container-low transition-all p-space-md rounded p-3 flex flex-col justify-between shadow-sm cursor-pointer group" onclick="filterByCategory('discharge')">
+<div class="flex items-start justify-between">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">assignment_turned_in</span>
+</div>
+<span class="font-title-lg text-title-lg font-bold text-on-surface">2</span>
+</div>
+<div class="mt-3">
+<div class="font-label-md text-label-md text-on-surface font-semibold group-hover:text-primary transition-colors">Discharge Docs</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Latest: Nov 10</div>
+<span class="text-primary font-label-sm text-label-sm mt-1 inline-flex items-center gap-0.5">View →</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Discharge Document Spotlight Banner -->
+<div class="bg-gradient-to-br from-primary-container to-primary text-on-primary rounded-lg p-space-lg shadow-md relative overflow-hidden">
+<div class="relative z-10 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="bg-on-primary/20 backdrop-blur text-on-primary text-label-sm font-label-sm px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+            Primary Document
+          </span>
+<span class="text-label-sm font-label-sm text-on-primary-container">Nov 4–6, 2026</span>
+</div>
+<div>
+<h4 class="font-title-lg text-title-lg font-bold leading-snug">Luna — Finalized Discharge &amp; Home Care Summary</h4>
+<p class="font-body-sm text-body-sm text-on-primary-container mt-1">
+            Supervised by Dr. Melissa Aris, DVM, DACVS • Ref: DEMO-APT-2026-0042
+          </p>
+</div>
+<div class="flex flex-wrap gap-space-xs pt-space-xs">
+<button class="bg-surface-container-lowest text-primary font-label-md text-label-md font-bold px-4 py-2 rounded-full shadow hover:bg-surface-container-low transition-colors inline-flex items-center gap-1.5" onclick="openModal('Luna — Finalized Discharge &amp; Home Care Summary', 'Discharge &amp; Follow-up', 'Nov 6, 2026', 'Dr. Melissa Aris, DVM, DACVS', 'Post-acute gastrointestinal episode completed. Patient exhibited prompt clinical recovery with stabilized appetite, normal hydration, negative pancreatitis snap, and uneventful reintroduction of normal dry kibble. All medications successfully completed Nov 9.')">
+<span class="material-symbols-outlined text-[16px]">visibility</span> Preview Document
+          </button>
+<button class="bg-on-primary/15 hover:bg-on-primary/25 text-on-primary font-label-md text-label-md px-3.5 py-2 rounded-full transition-colors inline-flex items-center gap-1" onclick="showToast('Home care notes: Luna transitioned to standard dry kibble. Keep hydration clean and log stool daily.')">
+<span class="material-symbols-outlined text-[16px]">info</span> Home Care Notes
+          </button>
+</div>
+</div>
+</div>
+<!-- Search & Filter Area -->
+<div class="flex flex-col gap-space-sm">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant font-body-md text-body-md pl-10 pr-4 py-3 rounded shadow-sm focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" id="recordSearchInput" onkeyup="handleSearch()" placeholder="Search records by title, clinician, or test..." type="text"/>
+</div>
+<!-- Filter Chips & Sort -->
+<div class="flex items-center justify-between gap-space-xs overflow-x-auto pb-1">
+<div class="flex items-center gap-1.5 shrink-0" id="filterChipContainer">
+<button class="filter-chip active bg-primary text-on-primary font-label-sm text-label-sm px-3.5 py-1.5 rounded-full transition-colors font-semibold" onclick="setFilter('all', this)">All (5)</button>
+<button class="filter-chip bg-surface-container-high text-on-surface font-label-sm text-label-sm px-3 py-1.5 rounded-full transition-colors hover:bg-surface-variant" onclick="setFilter('consultations', this)">Consultations</button>
+<button class="filter-chip bg-surface-container-high text-on-surface font-label-sm text-label-sm px-3 py-1.5 rounded-full transition-colors hover:bg-surface-variant" onclick="setFilter('diagnostics', this)">Diagnostics</button>
+<button class="filter-chip bg-surface-container-high text-on-surface font-label-sm text-label-sm px-3 py-1.5 rounded-full transition-colors hover:bg-surface-variant" onclick="setFilter('treatments', this)">Treatments</button>
+<button class="filter-chip bg-surface-container-high text-on-surface font-label-sm text-label-sm px-3 py-1.5 rounded-full transition-colors hover:bg-surface-variant" onclick="setFilter('discharge', this)">Discharge</button>
+</div>
+<button class="shrink-0 text-on-surface-variant hover:text-on-surface flex items-center gap-1 font-label-sm text-label-sm py-1 px-2 rounded hover:bg-surface-container-high" id="sortBtn" onclick="toggleSortDirection()">
+<span class="material-symbols-outlined text-[16px]">swap_vert</span>
+<span id="sortLabel">Newest</span>
+</button>
+</div>
+</div>
+<!-- Chronological Document Timeline & Record Cards -->
+<div class="flex flex-col gap-space-md" id="recordList">
+<!-- Item 1: Nov 10 Milestone -->
+<div class="record-item bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col gap-space-sm" data-category="discharge" data-date="2026-11-10" data-search="recovery plan milestone summary discharge follow-up melissa aris sora tanaka">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="w-8 h-8 rounded-full bg-secondary-fixed text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</span>
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Discharge &amp; Follow-up</span>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Nov 10, 2026</div>
+</div>
+</div>
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full">DEMO / ILLUSTRATIVE</span>
+</div>
+<div>
+<h4 class="font-title-lg text-title-lg text-on-surface font-bold">Recovery Plan Milestone Summary</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+            Attributed to Dr. Melissa Aris &amp; Sora Tanaka, CVT. Complete resolution of acute symptoms, regular bowel patterns re-established, transitioned fully back to standard feeding routine.
+          </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-surface-container-high">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Authored: S. Tanaka, CVT</span>
+<button class="bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md px-3 py-1.5 rounded-full transition-colors font-semibold inline-flex items-center gap-1" onclick="openModal('Recovery Plan Milestone Summary', 'Discharge &amp; Follow-up', 'Nov 10, 2026', 'Dr. Melissa Aris &amp; Sora Tanaka, CVT', 'Final post-illness milestone evaluation for Luna Jenkins. Cat has maintained baseline appetite of 100% normal portioning without nausea, emesis, or discomfort. GI transition timeline achieved cleanly.')">
+            View Details <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Item 2: Nov 6 Virtual Check-in -->
+<div class="record-item bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col gap-space-sm" data-category="consultations" data-date="2026-11-06" data-search="48-hour virtual check-in summary consultations sora tanaka apt-2026-0042">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="w-8 h-8 rounded-full bg-primary-fixed text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">videocam</span>
+</span>
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-semibold">Consultations</span>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Nov 6, 2026 • 2:15 PM</div>
+</div>
+</div>
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full">DEMO / ILLUSTRATIVE</span>
+</div>
+<div>
+<h4 class="font-title-lg text-title-lg text-on-surface font-bold">48-Hour Virtual Check-in Summary</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+            Conducted by Sora Tanaka, CVT. Patient Luna demonstrated high playfulness, accepted Proviable-DC paste readily, no relapse in regurgitation. Ref: APT-2026-0042.
+          </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-surface-container-high">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Telehealth Video Archive</span>
+<button class="bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md px-3 py-1.5 rounded-full transition-colors font-semibold inline-flex items-center gap-1" onclick="openModal('48-Hour Virtual Check-in Summary', 'Consultations', 'Nov 6, 2026', 'Sora Tanaka, CVT', 'Telehealth triage check-in via PawCare Virtual Portal. Patient visually alert, grooming, tail held high. Sarah J. reported no further episodes of lethargy. Weight stable at 4.10 kg.')">
+            View Details <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Item 3: Nov 6 SNAP fPL Pancreatic Lipase Assay -->
+<div class="record-item bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col gap-space-sm" data-category="diagnostics" data-date="2026-11-06" data-search="snap fpl pancreatic lipase assay diagnostics in-house negative &lt;3.5">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="w-8 h-8 rounded-full bg-surface-variant text-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">biotech</span>
+</span>
+<div>
+<span class="font-label-sm text-label-sm text-primary-container uppercase font-semibold">Diagnostics</span>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Nov 6, 2026 • 11:30 AM</div>
+</div>
+</div>
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full">DEMO / ILLUSTRATIVE</span>
+</div>
+<div>
+<div class="flex items-center justify-between">
+<h4 class="font-title-lg text-title-lg text-on-surface font-bold">SNAP fPL Pancreatic Lipase Assay</h4>
+<span class="bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-2 py-0.5 rounded-full font-bold">NEGATIVE &lt;3.5 µg/L</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+            Point-of-care serum assessment. Results confirm normal pancreatic lipase range, ruling out acute pancreatitis exacerbation.
+          </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-surface-container-high">
+<span class="font-label-sm text-label-sm text-on-surface-variant">POC Diagnostic Suite</span>
+<button class="bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md px-3 py-1.5 rounded-full transition-colors font-semibold inline-flex items-center gap-1" onclick="openModal('SNAP fPL Pancreatic Lipase Assay', 'Diagnostics', 'Nov 6, 2026', 'Fictional In-House Laboratory Demo', 'Test: In-house SNAP feline Pancreatic Lipase (fPL). Sample: Serum. Optical density visual interpretation: Clear negative window. Quantitative equivalent: &lt;3.5 µg/L (Baseline feline reference &lt;3.5 µg/L). Result validated for demonstration.')">
+            View Details <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Item 4: Nov 4 Finalized SOAP Note -->
+<div class="record-item bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col gap-space-sm" data-category="consultations" data-date="2026-11-04" data-search="finalized soap note demo-soap-2026-1104-0042 dr melissa aris suite b">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="w-8 h-8 rounded-full bg-primary-fixed text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">description</span>
+</span>
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-semibold">Consultations</span>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Nov 4, 2026 • 04:45 PM</div>
+</div>
+</div>
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full">DEMO / ILLUSTRATIVE</span>
+</div>
+<div>
+<h4 class="font-title-lg text-title-lg text-on-surface font-bold">Finalized SOAP Note DEMO-SOAP-2026-1104-0042</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+            Authored by Dr. Melissa Aris, DVM, DACVS • In-Clinic Suite B. Subjective &amp; Objective examination notes following acute dietary indiscretion presentation.
+          </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-surface-container-high">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ref: DEMO-SOAP-2026-1104</span>
+<button class="bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md px-3 py-1.5 rounded-full transition-colors font-semibold inline-flex items-center gap-1" onclick="openModal('Finalized SOAP Note DEMO-SOAP-2026-1104-0042', 'Consultations', 'Nov 4, 2026', 'Dr. Melissa Aris, DVM, DACVS', 'S: Patient presented for acute lethargy and single vomitus event following accidental ingestion of rich holiday treat. O: Temperature 101.4F, HR 172, RR 28, Pink mm, CRT &lt;2s. Soft non-painful abdomen. A: Mild uncomplicated acute gastritis. P: Cerenia SQ single dose, 5-day Proviable course, temporary GI wet diet.')">
+            View Details <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Item 5: Nov 4 Initial Consultation -->
+<div class="record-item bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col gap-space-sm" data-category="consultations" data-date="2026-11-04" data-search="initial consultation comprehensive examination melissa aris dvm intake">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="w-8 h-8 rounded-full bg-primary-fixed text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">medical_services</span>
+</span>
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-semibold">Consultations</span>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Nov 4, 2026 • 10:15 AM</div>
+</div>
+</div>
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full">DEMO / ILLUSTRATIVE</span>
+</div>
+<div>
+<h4 class="font-title-lg text-title-lg text-on-surface font-bold">Initial Consultation &amp; Comprehensive Examination</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+            Intake and vital registration with Dr. Melissa Aris, DVM. Complete physical examination, abdominal palpation, hydration assessment.
+          </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-surface-container-high">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Primary Intake Record</span>
+<button class="bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md px-3 py-1.5 rounded-full transition-colors font-semibold inline-flex items-center gap-1" onclick="openModal('Initial Consultation &amp; Comprehensive Examination', 'Consultations', 'Nov 4, 2026', 'Dr. Melissa Aris, DVM', 'Patient: Luna Jenkins. Weight 4.10kg. Physical exam reveals clear lung fields, normal heart sounds without murmur, clean oral cavity without dental lesions. Vital parameters within standard normal feline reference range.')">
+            View Details <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Empty State Container (shown when search has 0 results) -->
+<div class="hidden bg-surface-container-lowest p-space-xl rounded-lg text-center flex flex-col items-center justify-center gap-space-sm shadow-sm" id="emptyState">
+<div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[32px]">folder_off</span>
+</div>
+<div>
+<h4 class="font-title-lg text-title-lg text-on-surface font-bold">No Records Found</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 max-w-xs mx-auto">
+          No demonstration files match your current search criteria or category filter. Try clearing filters.
+        </p>
+</div>
+<button class="mt-2 bg-primary text-on-primary font-label-md text-label-md px-4 py-2 rounded-full font-bold" onclick="resetFilters()">
+        Reset Search &amp; Filters
+      </button>
+</div>
+<!-- Dedicated Diagnostic Results Section (Requirement 6) -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">chips</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Diagnostic Highlights</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">In-House Lab POC</span>
+</div>
+<!-- Feature Card: SNAP fPL Result -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-title-lg text-title-lg text-on-surface font-bold">SNAP fPL — Pancreatic Lipase</span>
+<span class="bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-2 py-0.5 rounded-full font-bold">NEGATIVE</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Date: Nov 6, 2026 • Attributed: Fictional in-house demonstration record</p>
+</div>
+</div>
+<!-- Meter bar representation -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-col gap-1.5">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-on-surface-variant">Measured Value: <strong class="text-primary font-bold">&lt;3.5 µg/L</strong></span>
+<span class="text-primary font-semibold">Normal Baseline (&lt;3.5 µg/L)</span>
+</div>
+<div class="w-full bg-surface-container-high h-2.5 rounded-full overflow-hidden flex">
+<div class="bg-primary-container h-full w-1/4 rounded-full"></div>
+</div>
+<div class="flex justify-between text-[10px] text-on-surface-variant uppercase tracking-wider">
+<span>Normal (&lt;3.5)</span>
+<span>Borderline (3.5–5.3)</span>
+<span>Abnormal (&gt;5.4)</span>
+</div>
+</div>
+<!-- Warning Banner -->
+<div class="bg-surface-container p-2.5 rounded flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant shrink-0 mt-0.5">info</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">
+            This is fictional demonstration data, not a real laboratory result. It must not be used for diagnosis or treatment.
+          </p>
+</div>
+</div>
+<!-- Point-of-Care Ultrasound (POCUS) card -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">radiology</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-surface font-bold">Point-of-Care Ultrasound (POCUS)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Nov 4, 2026 • Attending Imaging</div>
+</div>
+</div>
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full">DEMO</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mt-2">
+          Duodenal wall measurement: <strong>1.8mm</strong> (Within normal limits). Intact wall layering, no evidence of luminal obstruction, free abdominal fluid, or mechanical foreign body.
+        </p>
+</div>
+</div>
+<!-- Chronological Treatment & Medication History (Requirement 7) -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[22px]">pill</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Treatment &amp; Regimen History</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 Courses Logged</span>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm flex flex-col gap-space-md">
+<!-- Med 1 -->
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed text-tertiary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-surface font-bold">Proviable-DC paste</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Illustrative 5-day course • Nov 5–9, 2026</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Dual-strain synbiotic digestive support paste</div>
+</div>
+</div>
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full font-semibold shrink-0">Finished</span>
+</div>
+<div class="h-px bg-surface-container-high"></div>
+<!-- Med 2 -->
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed text-tertiary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-surface font-bold">Royal Canin Gastrointestinal Wet Food</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Illustrative dietary transition support • Nov 4–9, 2026</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Status: 100% normal dry kibble resumed Nov 10</div>
+</div>
+</div>
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full font-semibold shrink-0">Completed</span>
+</div>
+<div class="h-px bg-surface-container-high"></div>
+<!-- Med 3 -->
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed text-tertiary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-surface font-bold">Cerenia SQ Injection (10 mg/mL)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Administered in clinic Nov 4, 2026 • Suite B</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Single in-clinic antiemetic intervention</div>
+</div>
+</div>
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full font-semibold shrink-0">Completed</span>
+</div>
+<div class="p-2.5 bg-surface-container-low rounded text-on-surface-variant font-body-sm text-body-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary">lock</span>
+<span>Fictional demonstration historical entries. Does not constitute an active prescription.</span>
+</div>
+</div>
+</div>
+<!-- Security & Sign-off Footer Card -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col gap-space-sm text-on-surface-variant text-center">
+<div class="flex items-center justify-center gap-1.5 text-primary font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+<span>PawCare Vault Security Attestation</span>
+</div>
+<p class="font-body-sm text-body-sm leading-relaxed max-w-sm mx-auto">
+        Medical records stored in this vault are governed by Pine Valley Feline Sanctuary demo simulation standards. Exportable certificates remain watermarked as illustrative prototypes.
+      </p>
+</div>
+</div>
+<!-- Interactive Document Detail Modal / Bottom Sheet -->
+<div class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-inverse-surface/60 backdrop-blur-sm p-0 sm:p-4" id="documentModal">
+<div class="bg-surface-container-lowest w-full max-w-lg rounded-t-lg sm:rounded-lg max-h-[795px] overflow-y-auto flex flex-col shadow-2xl relative animate-in slide-in-from-bottom duration-200">
+<!-- Watermark Background -->
+<div class="absolute inset-0 pointer-events-none flex items-center justify-center opacity-5 select-none overflow-hidden">
+<span class="font-display-lg text-display-lg font-bold rotate-[-30deg] tracking-widest text-on-surface">DEMO RECORD</span>
+</div>
+<!-- Modal Header -->
+<div class="sticky top-0 bg-surface-container-lowest px-gutter py-space-md border-b border-surface-container-high flex items-center justify-between z-20">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold" id="modalCategory">Category</span>
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold truncate max-w-[260px]" id="modalTitle">Document Title</h3>
+</div>
+<button aria-label="Close modal" class="w-9 h-9 rounded-full bg-surface-container-high hover:bg-surface-variant flex items-center justify-center text-on-surface transition-colors" onclick="closeModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Modal Body -->
+<div class="p-gutter flex flex-col gap-space-md z-10">
+<div class="flex flex-wrap items-center justify-between text-on-surface-variant font-label-md text-label-md bg-surface-container-low p-space-sm rounded">
+<div><strong class="text-on-surface">Date:</strong> <span id="modalDate">--</span></div>
+<div><strong class="text-on-surface">Author:</strong> <span id="modalAuthor">--</span></div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Clinical Content Transcription</span>
+<div class="bg-surface-container-lowest p-space-md rounded border border-surface-container-high font-body-md text-body-md text-on-surface leading-relaxed min-h-[120px] whitespace-pre-line" id="modalContent">
+            --
+          </div>
+</div>
+<div class="p-space-sm bg-surface-container-high rounded text-on-surface font-body-sm text-body-sm flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-tertiary shrink-0 mt-0.5">policy</span>
+<span>Compliance notice: This document preview is locked for illustrative simulation. Official feline medical export keys are restricted to licensed clinic portals.</span>
+</div>
+<!-- Simulation Actions -->
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md font-bold py-2.5 px-3 rounded-full hover:bg-primary-container transition-colors flex items-center justify-center gap-1.5 shadow-sm" onclick="triggerSimAction('PDF Download')">
+<span class="material-symbols-outlined text-[18px]">download</span> Download PDF
+          </button>
+<button class="w-full bg-surface-container-high text-on-surface font-label-md text-label-md font-bold py-2.5 px-3 rounded-full hover:bg-surface-variant transition-colors flex items-center justify-center gap-1.5" onclick="triggerSimAction('Print Summary')">
+<span class="material-symbols-outlined text-[18px]">print</span> Print Summary
+          </button>
+</div>
+</div>
+<div class="p-gutter pt-0 pb-space-lg text-center z-10">
+<button class="text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm underline" onclick="closeModal()">
+          Dismiss Document Viewer
+        </button>
+</div>
+</div>
+</div>
+<!-- Micro-Toast Floating Notice -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 hidden bg-inverse-surface text-inverse-on-surface px-4 py-3 rounded shadow-xl font-body-sm text-body-sm max-w-sm w-[90%] text-center transition-all duration-300" id="toastNotification">
+<span id="toastText">Simulation Notice</span>
+</div>
+</div>
+<script>
+  let activeFilter = 'all';
+  let sortAscending = false;
+
+  function setFilter(category, buttonElement) {
+    activeFilter = category;
+    document.querySelectorAll('.filter-chip').forEach(el => {
+      el.classList.remove('active', 'bg-primary', 'text-on-primary');
+      el.classList.add('bg-surface-container-high', 'text-on-surface');
+    });
+    if (buttonElement) {
+      buttonElement.classList.add('active', 'bg-primary', 'text-on-primary');
+      buttonElement.classList.remove('bg-surface-container-high', 'text-on-surface');
+    }
+    applyFilterAndSearch();
+  }
+
+  function filterByCategory(category) {
+    const chip = document.querySelector(`.filter-chip[onclick*="${category}"]`);
+    if (chip) {
+      setFilter(category, chip);
+    }
+  }
+
+  function handleSearch() {
+    applyFilterAndSearch();
+  }
+
+  function applyFilterAndSearch() {
+    const searchVal = (document.getElementById('recordSearchInput').value || '').toLowerCase().trim();
+    const items = document.querySelectorAll('.record-item');
+    let visibleCount = 0;
+
+    items.forEach(item => {
+      const cat = item.getAttribute('data-category');
+      const searchData = item.getAttribute('data-search') || '';
+      const matchesCategory = (activeFilter === 'all' || cat === activeFilter);
+      const matchesSearch = !searchVal || searchData.includes(searchVal);
+
+      if (matchesCategory && matchesSearch) {
+        item.style.display = 'flex';
+        visibleCount++;
+      } else {
+        item.style.display = 'none';
+      }
+    });
+
+    const emptyState = document.getElementById('emptyState');
+    if (visibleCount === 0) {
+      emptyState.classList.remove('hidden');
+    } else {
+      emptyState.classList.add('hidden');
+    }
+  }
+
+  function resetFilters() {
+    document.getElementById('recordSearchInput').value = '';
+    const allChip = document.querySelector('.filter-chip[onclick*="all"]');
+    setFilter('all', allChip);
+  }
+
+  function toggleSortDirection() {
+    sortAscending = !sortAscending;
+    const sortLabel = document.getElementById('sortLabel');
+    sortLabel.textContent = sortAscending ? 'Oldest' : 'Newest';
+
+    const container = document.getElementById('recordList');
+    const items = Array.from(container.querySelectorAll('.record-item'));
+
+    items.sort((a, b) => {
+      const dateA = new Date(a.getAttribute('data-date')).getTime();
+      const dateB = new Date(b.getAttribute('data-date')).getTime();
+      return sortAscending ? dateA - dateB : dateB - dateA;
+    });
+
+    items.forEach(node => container.appendChild(node));
+  }
+
+  function openModal(title, category, date, author, content) {
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalCategory').textContent = category;
+    document.getElementById('modalDate').textContent = date;
+    document.getElementById('modalAuthor').textContent = author;
+    document.getElementById('modalContent').textContent = content;
+
+    const modal = document.getElementById('documentModal');
+    modal.classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal() {
+    const modal = document.getElementById('documentModal');
+    modal.classList.add('hidden');
+    document.body.style.overflow = '';
+  }
+
+  function triggerSimAction(actionName) {
+    showToast("Simulation Notice: Prototype document viewer only. No actual PDF file or network print job is created.");
+  }
+
+  let toastTimeout;
+  function showToast(message) {
+    const toast = document.getElementById('toastNotification');
+    const toastText = document.getElementById('toastText');
+    toastText.textContent = message;
+    toast.classList.remove('hidden');
+    clearTimeout(toastTimeout);
+    toastTimeout = setTimeout(() => {
+      toast.classList.add('hidden');
+    }, 4500);
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(12,28,50,0.06)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-20 px-space-xs max-w-lg mx-auto"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="care" href="#"><span class="material-symbols-outlined text-[24px]">medical_services</span><span class="font-label-sm text-label-sm mt-0.5">Care</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="meal-tracking-appetite-log" href="#"><span class="material-symbols-outlined text-[24px]">restaurant</span><span class="font-label-sm text-label-sm mt-0.5">Meals</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="lunas-health-medical-records-vault" href="#"><span class="material-symbols-outlined text-[24px]">folder_shared</span><span class="font-label-sm text-label-sm mt-0.5">Records</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined text-[24px]">pets</span><span class="font-label-sm text-label-sm mt-0.5">Profile</span></a></div></nav></body></html>

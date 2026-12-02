@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary": "#ffffff", "background": "#f9f9ff", "secondary": "#ae2f34", "on-secondary-fixed": "#410006", "inverse-on-surface": "#ebf1ff", "on-primary-fixed-variant": "#004f57", "on-tertiary-fixed": "#261900", "surface": "#f9f9ff", "on-surface": "#0c1c32", "secondary-container": "#ff6b6b", "surface-bright": "#f9f9ff", "surface-container-low": "#f0f3ff", "on-surface-variant": "#3e494a", "primary-container": "#087f8c", "surface-container": "#e7eeff", "primary-fixed": "#95f1ff", "primary": "#00646f", "tertiary-fixed-dim": "#f4be4e", "on-tertiary-fixed-variant": "#5d4200", "surface-dim": "#cbdbf9", "surface-tint": "#006874", "surface-container-highest": "#d5e3ff", "tertiary": "#765500", "surface-variant": "#d5e3ff", "on-primary-fixed": "#001f24", "outline-variant": "#bdc9ca", "on-secondary-fixed-variant": "#8c1520", "secondary-fixed": "#ffdad8", "error": "#ba1a1a", "surface-container-high": "#dee8ff", "on-primary-container": "#effdff", "error-container": "#ffdad6", "on-background": "#0c1c32", "tertiary-container": "#956c00", "on-tertiary-container": "#fff9f5", "surface-container-lowest": "#ffffff", "tertiary-fixed": "#ffdea4", "on-tertiary": "#ffffff", "on-secondary-container": "#6d0010", "on-error": "#ffffff", "primary-fixed-dim": "#79d4e2", "inverse-surface": "#223148", "on-error-container": "#93000a", "on-secondary": "#ffffff", "secondary-fixed-dim": "#ffb3b0", "outline": "#6e797b", "inverse-primary": "#79d4e2" }, borderRadius: { DEFAULT: "1rem", lg: "2rem", xl: "3rem", full: "9999px" }, spacing: { "space-xl": "2.5rem", "space-lg": "1.5rem", "space-xs": "0.25rem", margin: "1.5rem", gutter: "1.5rem", "space-sm": "0.5rem", "space-md": "1rem" }, fontFamily: { "headline-md": ["Plus Jakarta Sans"], "body-lg": ["Manrope"], "headline-sm": ["Plus Jakarta Sans"], "body-sm": ["Manrope"], "body-md": ["Manrope"], "display-lg": ["Plus Jakarta Sans"], "label-lg": ["Manrope"], "label-sm": ["Manrope"], "headline-lg": ["Plus Jakarta Sans"], "title-lg": ["Plus Jakarta Sans"], "label-md": ["Manrope"], "display-lg-mobile": ["Plus Jakarta Sans"] }, fontSize: { "headline-md": ["24px", { lineHeight: "32px", fontWeight: "600" }], "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }], "headline-sm": ["20px", { lineHeight: "28px", fontWeight: "600" }], "body-sm": ["12px", { lineHeight: "18px", fontWeight: "400" }], "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }], "display-lg": ["48px", { lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "700" }], "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }], "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.03em", fontWeight: "600" }], "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.01em", fontWeight: "700" }], "title-lg": ["18px", { lineHeight: "24px", fontWeight: "600" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "600" }], "display-lg-mobile": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen selection:bg-primary/20"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="bg-surface-container-high/60 px-4 py-1 flex items-center justify-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span><span class="font-label-sm text-label-sm text-primary tracking-wide uppercase font-semibold">PawCare Demo Sandbox</span></div><div class="h-16 px-3 flex items-center justify-between gap-2"><div class="flex items-center gap-1.5 min-w-0 flex-1"><button aria-label="Go Back" class="w-11 h-11 -ml-1 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container transition-colors shrink-0" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[22px]">arrow_back</span></button><img alt="PawCare" class="h-7 w-auto object-contain shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrB2pMeBjub2-EegfOdsnOS97Ue2UyewlWR5UYugMUcP98pI8dCzO-eLaNRnEemi5bUoiyuEdEGe-S56VXfBAIB17mPs2YwFkHsF8Rs-gRBX4aM_9i4Om7ZO2UHkndZbDMe0oIGZi3eAa7k-vaLOfVMyDIYb-VIf2-Z6hTqNr23qQ3AraCgZOEklaa3Qcakb938XqJkc4stlvu2yz8VyEaHhCukcw-v_itjUyg958aoo"/><h1 class="font-title-lg text-title-lg text-on-surface truncate">Virtual Tele Check In</h1></div><div class="flex items-center gap-2 shrink-0"><div class="flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant text-[11px] font-label-sm"><span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span><span class="hidden sm:inline font-semibold">Ready</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary font-semibold text-xs shadow-[0_2px_8px_rgba(8,127,140,0.25)] shrink-0" title="Sarah Jenkins">SJ</div></div></div></header><main class="flex flex-col relative w-full px-4 pt-24 pb-8 bg-surface min-h-screen"><div class="flex flex-col w-full max-w-3xl mx-auto space-y-4">
+<!-- Governed Demo Alert Header -->
+<div class="rounded-DEFAULT bg-surface-container-high/70 p-3 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5">
+<div class="flex items-start gap-2.5 min-w-0">
+<div class="w-7 h-7 rounded-full bg-secondary-container/20 text-secondary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="font-label-sm text-label-sm bg-secondary-container/25 text-on-secondary-container px-2 py-0.5 rounded-full font-semibold uppercase tracking-wider">Demo Simulation</span>
+<span class="font-label-sm text-label-sm bg-surface-container-highest text-on-surface-variant px-2 py-0.5 rounded-full">SEC-V3 Sandbox</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+          Fictional tele-consultation preview for Pine Valley Feline Sanctuary (DEMO-CLINIC-005). No live clinical emergency link.
+        </p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant/80 shrink-0 self-end sm:self-center font-mono">APT-2026-0042</span>
+</div>
+<!-- Pet Profile & Consultation Header Card -->
+<div class="rounded-lg bg-surface-container-lowest p-4 sm:p-5 shadow-[0_4px_24px_rgba(32,47,70,0.06)] relative overflow-hidden">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="flex items-center gap-3.5">
+<div class="relative shrink-0">
+<img class="w-16 h-16 rounded-full object-cover shadow-sm bg-surface-container" data-alt="A portrait of an alert, beautiful Domestic Shorthair cat named Luna with soft grey-and-white tabby fur and warm golden-green eyes resting peacefully on a mint green blanket, warm morning sunlight, vibrant teal tones, veterinary aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZlfgtJrLluUlXG59kLd1pCIexpuhbBzfs9PpLGFFCv95v0kYg6r0lebp4z6tpeZ2GwjAQPl67nka3ZFqnjhSiIR0lJCDSu1ovjslIrFFVfB4H1TaZ5cIhgZKjEoIsUwvfdbg8ITB3CfGydSa2yMKnqsoZJrZTr7K3F3QOnQrv6XA0SslTb8kR7DjvVIE711BwDv_gptysDM7NH_Tv83ublI_7kVdOykRy5Q60k7U"/>
+<div class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-xs">
+<span class="material-symbols-outlined text-[13px]">pets</span>
+</div>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface truncate">Luna</h2>
+<span class="font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed-variant px-2 py-0.5 rounded-full">4y 2m • DSH</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Spayed Female • 4.10 kg • Parent: <strong class="text-on-surface">Sarah Jenkins (#9021)</strong></p>
+<div class="flex items-center gap-1.5 mt-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">stethoscope</span>
+<span>Attending: <strong>Sora Tanaka, CVT</strong> (Escalation: Dr. M. Aris, DVM)</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:items-end justify-center bg-surface-container-low sm:bg-transparent p-3 sm:p-0 rounded-DEFAULT">
+<div class="flex items-center gap-1.5 mb-1" id="consultStatusBadge">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container animate-ping"></span>
+<span class="font-label-md text-label-md text-primary font-bold uppercase tracking-wide">Live Room Open</span>
+</div>
+<div class="font-title-lg text-title-lg text-on-surface font-bold">Fri, Nov 6 • 11:00 AM</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">15 min 48-Hour Recovery Check-in</div>
+</div>
+</div>
+</div>
+<!-- Video Telehealth Consultation Container -->
+<div class="rounded-lg bg-inverse-surface text-inverse-on-surface p-4 sm:p-5 shadow-[0_8px_32px_rgba(32,47,70,0.12)] relative flex flex-col gap-3 overflow-hidden">
+<!-- Live Header Meta Bar -->
+<div class="flex items-center justify-between text-xs font-label-sm z-10">
+<div class="flex items-center gap-2">
+<span class="flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-container/90 text-on-primary font-semibold">
+<span class="w-2 h-2 rounded-full bg-primary-fixed animate-pulse"></span>
+<span id="callStatusText">PVP SECURE ENCRYPTED ROOM</span>
+</span>
+<span class="text-inverse-on-surface/70 hidden sm:inline">18ms • Pine Valley Suite B</span>
+</div>
+<div class="flex items-center gap-1.5 bg-inverse-surface/80 px-2.5 py-1 rounded-full font-mono text-tertiary-fixed font-bold">
+<span class="material-symbols-outlined text-[15px] text-tertiary-fixed">schedule</span>
+<span id="callDurationTimer">00:00</span>
+</div>
+</div>
+<!-- Main Video Frame -->
+<div class="relative w-full aspect-[16/10] sm:aspect-[16/9] bg-on-background/40 rounded-DEFAULT overflow-hidden shadow-inner flex items-center justify-center">
+<!-- Simulated Tech Video Stream -->
+<img class="w-full h-full object-cover transition-opacity duration-300" data-alt="Warm and smiling female veterinary nurse Sora Tanaka wearing Pine Valley teal surgical scrubs with stethoscope around neck and wireless headset in a modern bright veterinary consultation clinic with soft warm background lighting and pastel walls." id="clinicianStream" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHe_JXSM4Gh9zBr-hmJxfz7PkExKPgYFesWVATlcIb2swx2voUvv8oeg3wdl5boiNjaO4Mnado4qoHNbR-H_1L_wLHGWTVqUOJXWVHMWM6uh2EqQSMuL8mrtmCk0fEToyeK8We4kXG2qLWF9fWOB7yS0dYeWlqyJiYi8RSP597sSRfl92fPBmzCtQ7lH7G91ZaLWCeLNCRtQUOWtwb6NFepu5St1nqOsci7NyPSMw"/>
+<!-- Video Off Fallback for Clinician (hidden by default) -->
+<div class="hidden absolute inset-0 flex flex-col items-center justify-center bg-inverse-surface/95 text-center p-4" id="clinicianMutedView">
+<div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-[32px]">videocam_off</span>
+</div>
+<p class="font-title-lg text-title-lg text-inverse-on-surface">Camera Paused</p>
+</div>
+<!-- Tech Speaking / Presence Floating Chip -->
+<div class="absolute top-3 left-3 bg-inverse-surface/85 backdrop-blur-md px-3 py-1.5 rounded-full flex items-center gap-2 shadow-sm">
+<div class="flex items-end gap-0.5 h-3.5">
+<span class="w-1 bg-primary-fixed-dim rounded-full animate-bounce h-2"></span>
+<span class="w-1 bg-primary-fixed-dim rounded-full animate-bounce h-3.5 [animation-delay:0.15s]"></span>
+<span class="w-1 bg-primary-fixed-dim rounded-full animate-bounce h-2.5 [animation-delay:0.3s]"></span>
+</div>
+<span class="font-label-sm text-label-sm text-inverse-on-surface font-semibold">Sora Tanaka, CVT (Speaking)</span>
+</div>
+<!-- Self / Luna Picture-in-Picture (PiP) Window -->
+<div class="absolute bottom-3 right-3 w-28 sm:w-36 aspect-[4/3] rounded-DEFAULT overflow-hidden bg-surface-variant/90 shadow-lg transition-transform hover:scale-105 cursor-pointer" id="pipContainer">
+<img class="w-full h-full object-cover" data-alt="Cozy sunlit living room camera view showing domestic tabby cat Luna curled up resting peacefully next to owner Sarah's hand gently stroking Luna's fur." id="selfCamStream" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvRr_GdIwwN6BlkYlWdr3W2XvlDkss5HJneZW8ldgAyLW9IvxElrjjASY6MjREQKk9U1LuHsndnwesQX21mbk5y98ukkugom15OVbEQGoegHy85dBylEi2gI3psJSzPggGqwbVM3b9gzwoynYTuX7IBRsx4aa_F0Cf_S6dBpBpZ84oLQkkr87yT_exJLCmohkWHNCY_x6GBdpHCEJTIsXLr5YVBhPBANnTdTkSZXM"/>
+<div class="hidden absolute inset-0 bg-inverse-surface/90 flex flex-col items-center justify-center text-center p-1" id="selfCamOffPlaceholder">
+<span class="material-symbols-outlined text-inverse-on-surface/60 text-[20px]">videocam_off</span>
+<span class="text-[9px] text-inverse-on-surface/80">Self Cam Off</span>
+</div>
+<div class="absolute bottom-1 left-1.5 text-[10px] font-semibold bg-inverse-surface/80 px-1.5 py-0.5 rounded text-inverse-on-surface flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+<span id="camSourceLabel">Luna Cam</span>
+</div>
+</div>
+<!-- Call Connected Overlay State (Pre-join state vs in-call) -->
+<div class="absolute inset-0 bg-inverse-surface/75 backdrop-blur-sm flex flex-col items-center justify-center p-6 text-center z-20" id="prejoinOverlay">
+<div class="w-16 h-16 rounded-full bg-primary-container text-on-primary flex items-center justify-center mb-3 shadow-md animate-pulse">
+<span class="material-symbols-outlined text-[32px]">video_camera_front</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-inverse-on-surface">Ready to connect with Sora?</h3>
+<p class="font-body-md text-body-md text-inverse-on-surface/80 max-w-sm mt-1">Reviewing Luna's post-indiscretion recovery and dietary progress.</p>
+<button class="mt-4 px-6 py-2.5 rounded-full bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg font-bold shadow-md transition-all flex items-center gap-2 active:scale-95" id="joinCallBtn">
+<span class="material-symbols-outlined text-[20px]">call</span>
+<span>Join Tele-Consultation</span>
+</button>
+</div>
+</div>
+<!-- Interactive Call Controls Bar -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5 text-xs text-inverse-on-surface/80">
+<span class="material-symbols-outlined text-[16px] text-primary-fixed">headphones</span>
+<span class="truncate hidden xs:inline" id="audioDeviceName">AirPods Pro (Sarah)</span>
+</div>
+<div class="flex items-center gap-2 sm:gap-3">
+<!-- Mic Toggle -->
+<button aria-label="Toggle Microphone" class="w-11 h-11 rounded-full bg-inverse-surface/90 hover:bg-surface-variant/30 text-inverse-on-surface flex items-center justify-center transition-colors" id="toggleMicBtn">
+<span class="material-symbols-outlined text-[20px]" id="micIcon">mic</span>
+</button>
+<!-- Video Toggle -->
+<button aria-label="Toggle Camera" class="w-11 h-11 rounded-full bg-inverse-surface/90 hover:bg-surface-variant/30 text-inverse-on-surface flex items-center justify-center transition-colors" id="toggleCamBtn">
+<span class="material-symbols-outlined text-[20px]" id="camIcon">videocam</span>
+</button>
+<!-- Flip Cam -->
+<button aria-label="Flip Camera View" class="w-11 h-11 rounded-full bg-inverse-surface/90 hover:bg-surface-variant/30 text-inverse-on-surface flex items-center justify-center transition-colors" id="flipCamBtn" title="Switch between Selfie &amp; Luna Cam">
+<span class="material-symbols-outlined text-[20px]">flip_camera_ios</span>
+</button>
+<!-- End Call / Complete Consult CTA -->
+<button class="px-4 py-2.5 rounded-full bg-secondary hover:bg-secondary/90 text-on-secondary font-label-md text-label-md font-bold flex items-center gap-1.5 transition-colors shadow-sm active:scale-95" id="endCallBtn">
+<span class="material-symbols-outlined text-[18px]">call_end</span>
+<span class="hidden sm:inline">End &amp; Wrap-up</span>
+</button>
+</div>
+<div class="flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-primary-fixed px-2 py-0.5 rounded bg-primary/20">HD 1080p</span>
+</div>
+</div>
+</div>
+<!-- Pre-Consultation Checklist -->
+<div class="rounded-DEFAULT bg-surface-container-low p-4 shadow-xs">
+<div class="flex items-center justify-between mb-2.5">
+<h3 class="font-title-lg text-title-lg text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">fact_check</span>
+<span>Sarah's Pre-Checklist</span>
+</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container px-2 py-0.5 rounded-full" id="checklistProgress">3 of 3 ready</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+<label class="flex items-center gap-2.5 p-2.5 rounded-DEFAULT bg-surface-container-lowest cursor-pointer hover:bg-surface-container/50 transition-colors">
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-0 accent-primary" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface font-medium leading-tight">Luna is calm in well-lit room</span>
+</label>
+<label class="flex items-center gap-2.5 p-2.5 rounded-DEFAULT bg-surface-container-lowest cursor-pointer hover:bg-surface-container/50 transition-colors">
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-0 accent-primary" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface font-medium leading-tight">Royal Canin GI &amp; Proviable on hand</span>
+</label>
+<label class="flex items-center gap-2.5 p-2.5 rounded-DEFAULT bg-surface-container-lowest cursor-pointer hover:bg-surface-container/50 transition-colors">
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-0 accent-primary" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface font-medium leading-tight">Photos/Notes ready for CVT</span>
+</label>
+</div>
+</div>
+<!-- Clinical Symptom Progress Questionnaire (Owner-Reported) -->
+<div class="rounded-lg bg-surface-container-lowest p-4 sm:p-5 shadow-[0_4px_24px_rgba(32,47,70,0.06)] space-y-4">
+<div class="flex items-center justify-between flex-wrap gap-2">
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">48-Hour Recovery Intake</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">PARENT-REPORTED PROGRESS — Fictional Intake Data (Not formal diagnosis)</p>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container px-2.5 py-1 rounded-full text-on-surface-variant font-medium">SOAP Addendum #0042</span>
+</div>
+<!-- Appetite Status -->
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center justify-between">
+<span>1. Appetite Status</span>
+<span class="text-primary font-normal text-xs" id="appetiteFeedback">Improved</span>
+</label>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-2" id="appetiteGroup">
+<button class="symptom-btn active-state px-3 py-2.5 rounded-DEFAULT text-left text-xs sm:text-sm font-medium transition-all bg-primary-container text-on-primary shadow-xs" data-val="improved" type="button">
+          Improved (Eating warmed GI food)
+        </button>
+<button class="symptom-btn px-3 py-2.5 rounded-DEFAULT text-left text-xs sm:text-sm font-medium transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-val="unchanged" type="button">
+          Unchanged
+        </button>
+<button class="symptom-btn px-3 py-2.5 rounded-DEFAULT text-left text-xs sm:text-sm font-medium transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-val="worse" type="button">
+          Worse / Refusing food
+        </button>
+</div>
+</div>
+<!-- Vomiting Episodes -->
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center justify-between">
+<span>2. Vomiting / Regurgitation Episodes</span>
+<span class="text-primary font-normal text-xs" id="vomitFeedback">None (Resolved)</span>
+</label>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-2" id="vomitGroup">
+<button class="symptom-btn active-state px-3 py-2.5 rounded-DEFAULT text-left text-xs sm:text-sm font-medium transition-all bg-primary-container text-on-primary shadow-xs" data-val="none" type="button">
+          None in past 48 hours (Resolved)
+        </button>
+<button class="symptom-btn px-3 py-2.5 rounded-DEFAULT text-left text-xs sm:text-sm font-medium transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-val="reduced" type="button">
+          Reduced (1 minor clear episode)
+        </button>
+<button class="symptom-btn px-3 py-2.5 rounded-DEFAULT text-left text-xs sm:text-sm font-medium transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-val="frequent" type="button">
+          Continued / Frequent
+        </button>
+</div>
+</div>
+<!-- Hydration Status -->
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center justify-between">
+<span>3. Hydration &amp; Drinking</span>
+<span class="text-primary font-normal text-xs" id="hydrationFeedback">Normal</span>
+</label>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-2" id="hydrationGroup">
+<button class="symptom-btn active-state px-3 py-2.5 rounded-DEFAULT text-left text-xs sm:text-sm font-medium transition-all bg-primary-container text-on-primary shadow-xs" data-val="normal" type="button">
+          Normal (Drinking from fountain)
+        </button>
+<button class="symptom-btn px-3 py-2.5 rounded-DEFAULT text-left text-xs sm:text-sm font-medium transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-val="reduced" type="button">
+          Reduced drinking
+        </button>
+<button class="symptom-btn px-3 py-2.5 rounded-DEFAULT text-left text-xs sm:text-sm font-medium transition-all bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-val="unsure" type="button">
+          Unsure / Needs check
+        </button>
+</div>
+</div>
+<!-- Energy & Observation Note -->
+<div class="rounded-DEFAULT bg-surface-container-low p-3 space-y-1">
+<div class="flex items-center gap-1.5 text-xs font-semibold text-primary">
+<span class="material-symbols-outlined text-[16px]">sentiment_satisfied</span>
+<span>Energy &amp; Behavior Observation</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+        "Luna has emerged from the closet and is lounging on her living room cat tree. Purring when petted."
+      </p>
+</div>
+<!-- Sarah's Question Input -->
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="ownerQuestionInput">Sarah's Question for Sora &amp; Dr. Aris</label>
+<textarea class="w-full rounded-DEFAULT bg-surface-container-lowest p-3 font-body-sm text-body-sm text-on-surface focus:outline-none focus:bg-surface-container-low transition-colors shadow-inner" id="ownerQuestionInput" placeholder="Ask your care team a question..." rows="2">She finished 3/4 can of the Royal Canin GI food today and kept it down easily. When can we reintroduce her normal crunchy kibble?</textarea>
+</div>
+<!-- Questionnaire Action Button -->
+<div class="flex items-center justify-between pt-1">
+<span class="text-xs text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">sync</span>
+        Synced to Clinician Portal
+      </span>
+<button class="px-4 py-2 rounded-full bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md font-semibold transition-colors flex items-center gap-1.5 shadow-sm active:scale-95" id="updateIntakeBtn">
+<span class="material-symbols-outlined text-[16px]">send</span>
+<span>Update Care Team</span>
+</button>
+</div>
+</div>
+<!-- Suite B Diagnostic Update & Lab Result Release -->
+<div class="rounded-lg bg-surface-container-lowest p-4 sm:p-5 shadow-[0_4px_24px_rgba(32,47,70,0.06)] space-y-3">
+<div class="flex items-start justify-between gap-2">
+<div>
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">Suite B Diagnostic Release</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Authored &amp; Signed by Dr. Melissa Aris, DVM, DACVS</p>
+</div>
+<span class="font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed-variant px-2.5 py-1 rounded-full font-semibold">NORMAL / NEGATIVE</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<!-- SNAP fPL Card -->
+<div class="rounded-DEFAULT bg-surface-container-low p-3.5 space-y-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-bold">In-House SNAP fPL</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">&lt; 3.5 μg/L (Normal)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Feline Pancreas-Specific Lipase test completed Nov 4.</p>
+<div class="bg-surface-container-lowest rounded-DEFAULT p-2 text-[11px] font-body-sm text-on-surface">
+<strong>Dr. Aris Note:</strong> "Supports acute transient dietary indiscretion rather than active pancreatic inflammation. Excellent prognosis."
+        </div>
+</div>
+<!-- Point-of-Care Ultrasound -->
+<div class="rounded-DEFAULT bg-surface-container-low p-3.5 space-y-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-bold">Point-of-Care Ultrasound (POCUS)</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">Unremarkable</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Duodenal &amp; gastric wall evaluation post-sedation.</p>
+<div class="bg-surface-container-lowest rounded-DEFAULT p-2 text-[11px] font-body-sm text-on-surface">
+<strong>Findings:</strong> Normal duodenal wall layering (1.8mm). No obstructive foreign radiopaque mass detected.
+        </div>
+</div>
+</div>
+</div>
+<!-- Medication & Home Care Adherence Review -->
+<div class="rounded-lg bg-surface-container-lowest p-4 sm:p-5 shadow-[0_4px_24px_rgba(32,47,70,0.06)] space-y-3">
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">medication</span>
+<span>Prescribed Care Schedule</span>
+</h3>
+<div class="space-y-2.5">
+<!-- Cerenia -->
+<div class="flex items-center justify-between p-3 rounded-DEFAULT bg-surface-container-low">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">vaccines</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-surface font-bold">Cerenia SQ Injection (10 mg/mL)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Administered in clinic Nov 4 • 24hr anti-emetic window completed</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface-variant px-2.5 py-1 rounded-full font-semibold">Completed</span>
+</div>
+<!-- Proviable -->
+<div class="flex items-center justify-between p-3 rounded-DEFAULT bg-surface-container-low">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">colorize</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-surface font-bold">Proviable-DC Paste Syringe</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">1 mL orally every 12 hours with food (Day 2 of 5)</div>
+</div>
+</div>
+<div class="flex items-center gap-1 font-label-sm text-label-sm">
+<span class="px-2 py-0.5 rounded bg-primary-fixed text-on-primary-fixed-variant font-bold">Dose 3 Given</span>
+<span class="text-on-surface-variant">Dose 4 (7:00 PM)</span>
+</div>
+</div>
+<!-- Diet -->
+<div class="flex items-center justify-between p-3 rounded-DEFAULT bg-surface-container-low">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">restaurant</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-surface font-bold">Royal Canin Feline Gastrointestinal Wet</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Small frequent feedings (warmed slightly) • Day 2 of 4</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-primary-fixed-dim text-on-primary-fixed-variant px-2.5 py-1 rounded-full font-semibold">On Track</span>
+</div>
+</div>
+</div>
+<!-- Emergency Warning & Triage Guardrails -->
+<div class="rounded-lg bg-secondary-fixed/40 p-4 shadow-sm flex items-start gap-3">
+<div class="w-9 h-9 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">emergency</span>
+</div>
+<div class="space-y-1">
+<h4 class="font-label-lg text-label-lg text-on-secondary-fixed font-bold uppercase tracking-wide">Emergency Triage Notice</h4>
+<p class="font-body-sm text-body-sm text-on-secondary-fixed">
+        If Luna experiences active retching, total refusal to drink for &gt;12 hours, extreme lethargy, or labored breathing, do not wait for virtual consultation. Contact 24/7 Columbia Gorge Pet ER at <strong>(541) 555-0911</strong> immediately.
+      </p>
+</div>
+</div>
+<!-- Wrap-up Action Button Bar -->
+<div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3">
+<a class="font-label-md text-label-md text-primary hover:underline flex items-center gap-1 order-2 sm:order-1" href="#">
+<span class="material-symbols-outlined text-[18px]">description</span>
+<span>View Finalized Nov 4 SOAP Record (SOAP-2026-1104-0042)</span>
+</a>
+<button class="w-full sm:w-auto px-6 py-3 rounded-full bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg font-bold shadow-md transition-all flex items-center justify-center gap-2 active:scale-95 order-1 sm:order-2" id="triggerCompleteModalBtn">
+<span class="material-symbols-outlined text-[20px]">task_alt</span>
+<span>Complete Tele-Check-in</span>
+</button>
+</div>
+<!-- Consultation Completed Summary Modal / Panel -->
+<div class="hidden rounded-xl bg-surface-container-lowest p-5 sm:p-6 shadow-[0_12px_40px_rgba(32,47,70,0.15)] space-y-4" id="consultationSummaryPanel">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[28px]">verified</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed-variant px-2.5 py-0.5 rounded-full font-bold">CONSULTATION COMPLETED</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Tele-Check-in Summary Released</h3>
+</div>
+</div>
+<div class="p-4 rounded-DEFAULT bg-surface-container-low space-y-2">
+<div class="font-label-md text-label-md text-on-surface font-bold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">rate_review</span>
+<span>Clinician Summary &amp; Next Steps</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+        "Luna is demonstrating excellent clinical recovery with full cessation of vomiting and robust appetite recovery. Continue Royal Canin GI wet food for 2 more days, then proceed with a 4-day gradual reintroduction of her standard crunchy kibble (25/50/75% ratio). Complete full 5-day Proviable course. No escalation required."
+      </p>
+<div class="pt-2 flex items-center justify-between text-xs text-on-surface-variant flex-wrap gap-2">
+<span>Electronically Signed: <strong>Sora Tanaka, CVT</strong> &amp; <strong>Melissa Aris, DVM, DACVS</strong></span>
+<span>Nov 6, 2026 • Pine Valley Telehealth</span>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-2.5 pt-2">
+<button class="w-full sm:flex-1 py-2.5 px-4 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1.5" onclick="alert('Downloading Tele-Checkin Notes PDF (SOAP-2026-1104-0042-EXT)...')">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Download Summary PDF</span>
+</button>
+<button class="w-full sm:flex-1 py-2.5 px-4 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1.5" onclick="alert('Pine Valley Care Team Chat is active. Response time ~10 mins.')">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>Message Care Team</span>
+</button>
+<button class="w-full sm:w-auto px-5 py-2.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md font-bold hover:bg-primary transition-colors" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+        Return to Top
+      </button>
+</div>
+</div>
+</div>
+<script>
+  (function initVirtualConsultation() {
+    // Call State
+    let isConnected = false;
+    let isMuted = false;
+    let isCamOff = false;
+    let isLunaCam = true;
+    let timerSeconds = 0;
+    let timerInterval = null;
+
+    // Elements
+    const joinCallBtn = document.getElementById('joinCallBtn');
+    const endCallBtn = document.getElementById('endCallBtn');
+    const prejoinOverlay = document.getElementById('prejoinOverlay');
+    const callStatusText = document.getElementById('callStatusText');
+    const callDurationTimer = document.getElementById('callDurationTimer');
+    const toggleMicBtn = document.getElementById('toggleMicBtn');
+    const micIcon = document.getElementById('micIcon');
+    const toggleCamBtn = document.getElementById('toggleCamBtn');
+    const camIcon = document.getElementById('camIcon');
+    const flipCamBtn = document.getElementById('flipCamBtn');
+    const pipContainer = document.getElementById('pipContainer');
+    const selfCamStream = document.getElementById('selfCamStream');
+    const selfCamOffPlaceholder = document.getElementById('selfCamOffPlaceholder');
+    const camSourceLabel = document.getElementById('camSourceLabel');
+    const triggerCompleteModalBtn = document.getElementById('triggerCompleteModalBtn');
+    const consultationSummaryPanel = document.getElementById('consultationSummaryPanel');
+    const updateIntakeBtn = document.getElementById('updateIntakeBtn');
+
+    // Timer format
+    function formatTime(totalSec) {
+      const mins = Math.floor(totalSec / 60).toString().padStart(2, '0');
+      const secs = (totalSec % 60).toString().padStart(2, '0');
+      return mins + ':' + secs;
+    }
+
+    // Connect Call
+    if (joinCallBtn) {
+      joinCallBtn.addEventListener('click', function() {
+        isConnected = true;
+        prejoinOverlay.classList.add('hidden');
+        callStatusText.textContent = 'CONNECTED • SORA TANAKA, CVT';
+        timerInterval = setInterval(() => {
+          timerSeconds++;
+          callDurationTimer.textContent = formatTime(timerSeconds);
+        }, 1000);
+      });
+    }
+
+    // Toggle Mic
+    if (toggleMicBtn) {
+      toggleMicBtn.addEventListener('click', function() {
+        isMuted = !isMuted;
+        if (isMuted) {
+          micIcon.textContent = 'mic_off';
+          toggleMicBtn.classList.add('bg-secondary-container', 'text-on-secondary-container');
+          toggleMicBtn.classList.remove('bg-inverse-surface/90', 'text-inverse-on-surface');
+        } else {
+          micIcon.textContent = 'mic';
+          toggleMicBtn.classList.remove('bg-secondary-container', 'text-on-secondary-container');
+          toggleMicBtn.classList.add('bg-inverse-surface/90', 'text-inverse-on-surface');
+        }
+      });
+    }
+
+    // Toggle Camera
+    if (toggleCamBtn) {
+      toggleCamBtn.addEventListener('click', function() {
+        isCamOff = !isCamOff;
+        if (isCamOff) {
+          camIcon.textContent = 'videocam_off';
+          toggleCamBtn.classList.add('bg-secondary-container', 'text-on-secondary-container');
+          toggleCamBtn.classList.remove('bg-inverse-surface/90', 'text-inverse-on-surface');
+          selfCamStream.classList.add('hidden');
+          selfCamOffPlaceholder.classList.remove('hidden');
+        } else {
+          camIcon.textContent = 'videocam';
+          toggleCamBtn.classList.remove('bg-secondary-container', 'text-on-secondary-container');
+          toggleCamBtn.classList.add('bg-inverse-surface/90', 'text-inverse-on-surface');
+          selfCamStream.classList.remove('hidden');
+          selfCamOffPlaceholder.classList.add('hidden');
+        }
+      });
+    }
+
+    // Flip Camera (Selfie vs Luna angle)
+    if (flipCamBtn) {
+      flipCamBtn.addEventListener('click', function() {
+        isLunaCam = !isLunaCam;
+        camSourceLabel.textContent = isLunaCam ? 'Luna Cam' : 'Sarah (Selfie)';
+      });
+    }
+
+    // Click PiP to toggle focus
+    if (pipContainer) {
+      pipContainer.addEventListener('click', function() {
+        isLunaCam = !isLunaCam;
+        camSourceLabel.textContent = isLunaCam ? 'Luna Cam' : 'Sarah (Selfie)';
+      });
+    }
+
+    // End Call / Complete Consult Button
+    function completeAndShowSummary() {
+      if (timerInterval) clearInterval(timerInterval);
+      isConnected = false;
+      callStatusText.textContent = 'CONSULTATION CONCLUDED';
+      if (consultationSummaryPanel) {
+        consultationSummaryPanel.classList.remove('hidden');
+        consultationSummaryPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    if (endCallBtn) endCallBtn.addEventListener('click', completeAndShowSummary);
+    if (triggerCompleteModalBtn) triggerCompleteModalBtn.addEventListener('click', completeAndShowSummary);
+
+    // Interactive Symptom Questionnaire Group Toggles
+    function setupRadioGroup(groupId, feedbackId) {
+      const container = document.getElementById(groupId);
+      const feedback = document.getElementById(feedbackId);
+      if (!container) return;
+
+      const buttons = container.querySelectorAll('.symptom-btn');
+      buttons.forEach(btn => {
+        btn.addEventListener('click', function() {
+          buttons.forEach(b => {
+            b.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-xs', 'active-state');
+            b.classList.add('bg-surface-container', 'text-on-surface-variant');
+          });
+          this.classList.remove('bg-surface-container', 'text-on-surface-variant');
+          this.classList.add('bg-primary-container', 'text-on-primary', 'shadow-xs', 'active-state');
+          if (feedback) {
+            feedback.textContent = this.textContent.trim().split('(')[0];
+          }
+        });
+      });
+    }
+
+    setupRadioGroup('appetiteGroup', 'appetiteFeedback');
+    setupRadioGroup('vomitGroup', 'vomitFeedback');
+    setupRadioGroup('hydrationGroup', 'hydrationFeedback');
+
+    // Update Care Team Toast
+    if (updateIntakeBtn) {
+      updateIntakeBtn.addEventListener('click', function() {
+        const origText = updateIntakeBtn.innerHTML;
+        updateIntakeBtn.innerHTML = '<span class="material-symbols-outlined text-[16px]">check</span><span>Transmitted!</span>';
+        updateIntakeBtn.classList.add('bg-primary');
+        setTimeout(() => {
+          updateIntakeBtn.innerHTML = origText;
+          updateIntakeBtn.classList.remove('bg-primary');
+        }, 2200);
+      });
+    }
+  })();
+</script></main></body></html>

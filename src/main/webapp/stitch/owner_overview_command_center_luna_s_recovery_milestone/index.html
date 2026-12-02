@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+
+<html lang="en" data-pawcare-palette="deep"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link rel="stylesheet" href="../../assets/pawcare-tailwind.css"/><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><img alt="Modern, friendly, and trustworthy vector-style logo for 'PawCare', a digital veterinary and pet-care platform. Combine a stylized paw print with a heart or subtle veterinary medical cross inside the main pad. Use Vibrant Teal (#087F8C) as the primary mark color, Coral (#FF6B6B) for the heart accent, and Midnight Navy (#202F46) for clean, rounded geometric typography. Clean white background, flat vector aesthetic, high contrast, no clutter.. Design context: - Primary color: #087f8c
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-full
+. The logo should be visually consistent with these brand tokens." class="h-8 w-auto object-contain shrink-0" src="../../assets/pawcare-logo.png"/><div class="flex flex-col min-w-0"><span class="font-label-sm text-label-sm text-primary uppercase tracking-wider leading-none">PawCare</span><h1 class="font-title-lg text-title-lg text-on-surface truncate leading-tight">Meal Tracking &amp; Appetite Log</h1></div></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Notifications" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full">
+<!-- 1. Persistent Simulation Governance Banner -->
+<section class="px-gutter pt-space-md pb-space-xs">
+<div class="bg-surface-container-high rounded-DEFAULT p-space-sm shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between flex-wrap gap-1">
+<span class="inline-flex items-center gap-1 bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full uppercase tracking-wider font-semibold">
+<span class="material-symbols-outlined text-[13px] text-primary" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+          SEC-V3 GOVERNED DEMO
+        </span>
+<span class="inline-flex items-center gap-1 bg-primary/10 text-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[13px]">location_on</span>
+          Pine Valley Feline Sanctuary • DEMO-CLINIC-005
+        </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-tight">
+<strong class="font-semibold text-on-surface">DEMO SIMULATION:</strong> Fictional pet-care dashboard and recovery history. All patient information, milestones, clinical details and actions are illustrative. No real veterinary care, medical clearance, booking or record updates occurred.
+      </p>
+</div>
+</section>
+<!-- 2. Header & Welcome Bar -->
+<section class="px-gutter pt-space-sm pb-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="relative">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container font-headline-sm text-headline-sm flex items-center justify-center font-bold shadow-sm">
+          SJ
+        </div>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-primary-fixed border-2 border-surface rounded-full"></span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Good morning, Sarah</h2>
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed-dim" style="font-variation-settings: 'FILL' 1;">arrow_back_ios_new</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Welcome back to PawCare Home</p>
+</div>
+</div>
+<!-- Simulated Active Notification Toast Anchor -->
+<div class="relative">
+<button aria-label="Simulated notification indicator" class="w-10 h-10 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center shadow-sm hover:bg-surface-container transition-colors relative" id="notif-btn">
+<span class="material-symbols-outlined text-[20px]">notifications_active</span>
+<span class="absolute top-1 right-1 w-2.5 h-2.5 bg-secondary rounded-full"></span>
+</button>
+<div class="hidden absolute right-0 mt-2 w-56 bg-inverse-surface text-inverse-on-surface text-label-sm font-label-sm p-space-sm rounded-DEFAULT shadow-lg z-30" id="notif-tooltip">
+<div class="flex items-center gap-1 text-primary-fixed mb-0.5">
+<span class="material-symbols-outlined text-[14px]">task_alt</span>
+<span class="font-semibold">Nov 10: Milestone reached!</span>
+</div>
+<span>Luna successfully completed her 4-day dietary reintroduction plan.</span>
+</div>
+</div>
+</section>
+<!-- 3. Luna's Celebratory Hero Card -->
+<section class="px-gutter py-space-sm">
+<div class="relative overflow-hidden bg-surface-container-lowest rounded-lg p-space-lg shadow-md flex flex-col gap-space-md">
+<!-- Glow effect decorative shapes -->
+<div class="absolute -top-16 -right-16 w-44 h-44 rounded-full bg-primary-fixed/30 blur-2xl pointer-events-none"></div>
+<div class="absolute -bottom-16 -left-16 w-44 h-44 rounded-full bg-tertiary-fixed/30 blur-2xl pointer-events-none"></div>
+<!-- Top Pet Badge & Photo Pill -->
+<div class="flex items-start justify-between gap-space-sm relative z-10">
+<div class="flex items-center gap-space-sm">
+<div class="w-16 h-16 rounded-full overflow-hidden bg-surface-container shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A portrait of Luna, a clean, sweet domestic shorthair cat with calm glowing green eyes, relaxed posture, warm domestic living room background with soft morning sunbeam, pet-care lifestyle photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU_IpxDFNAEIf95Xg9THBarjZP0zXmDXjhp-kX3hPnQLtr_4PdxtXp0xM2D8iVu-wuIBx4HNf45yNqiJI-BACwvWYq2bd7J3BmKB2UxtCeGmxau-N80AzMUSROsro7ekUS-h1C8COn5_x6bmFwFf7WCk79Uzw0Myllj3SD11W_74_7hAoXbzw2DwM5fIEt8sC42LwqHuBca_Jxm7cuutnvjF2_tdKQSPwsMMXCljk"/>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Luna</span>
+<span class="bg-primary/10 text-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full font-medium">Spayed Female</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Domestic Shorthair • 4y 2m • 4.10 kg</p>
+<span class="font-label-sm text-label-sm text-outline">Ref: DEMO-APT-2026-0042</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 bg-surface-container-low text-primary font-label-sm text-label-sm px-2.5 py-1 rounded-full font-semibold shrink-0">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">pets</span>
+          Active Pet
+        </span>
+</div>
+<!-- Milestone Celebration Ribbon -->
+<div class="bg-surface-container-low rounded-DEFAULT p-space-sm relative z-10 flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 bg-primary-container text-on-primary font-label-md text-label-md px-3 py-1 rounded-full font-bold shadow-sm">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+            RECOVERY PLAN COMPLETED
+          </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Tue, Nov 10, 2026</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold mt-1">Look how far Luna has come!</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Her demonstration recovery plan has reached its final milestone. Keep giving her the care, reassurance, and joyful cuddles she deserves.
+        </p>
+<!-- Progress ring / Kibble transition widget -->
+<div class="mt-space-xs pt-space-xs bg-surface-container-lowest rounded-DEFAULT p-space-sm flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="relative w-12 h-12 flex items-center justify-center">
+<svg class="w-12 h-12 transform -rotate-90" viewbox="0 0 36 36">
+<path class="text-surface-container-high" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3.5"></path>
+<path class="text-primary-container" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="100, 100" stroke-linecap="round" stroke-width="3.5"></path>
+</svg>
+<span class="absolute font-label-sm text-label-sm font-bold text-primary">100%</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">4-Day Diet Transition</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">100% usual crunchy kibble resumed</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary text-[24px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Recovery Journey Summary & Retrospective -->
+<section class="px-gutter py-space-sm">
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">timeline</span>
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">6-Day Recovery Journey</h3>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant px-2.5 py-0.5 rounded-full font-medium">Complete</span>
+</div>
+<!-- Timeline List -->
+<div class="relative flex flex-col gap-space-sm pl-2">
+<!-- Vertical connector line using background shift -->
+<div class="absolute left-[15px] top-3 bottom-3 w-0.5 bg-surface-container-high"></div>
+<!-- Nov 4 Item -->
+<div class="flex items-start gap-space-sm relative z-10">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[15px]">medical_services</span>
+</div>
+<div class="flex flex-col min-w-0 bg-surface-container-low rounded-DEFAULT p-space-sm w-full">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold">Nov 4 • Day 1</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">In-Clinic</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-semibold mt-0.5">Initial Consultation &amp; Diagnostics</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Dr. Melissa Aris, DVM evaluated mild acute gastritis symptoms.</p>
+</div>
+</div>
+<!-- Nov 5 Item -->
+<div class="flex items-start gap-space-sm relative z-10">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[15px]">medication</span>
+</div>
+<div class="flex flex-col min-w-0 bg-surface-container-low rounded-DEFAULT p-space-sm w-full">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold">Nov 5 • Day 2</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">At-Home</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-semibold mt-0.5">Supportive Therapy Begun</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Proviable-DC paste &amp; Bland diet (Royal Canin Gastrointestinal wet).</p>
+</div>
+</div>
+<!-- Nov 6 Item -->
+<div class="flex items-start gap-space-sm relative z-10">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[15px]">videocam</span>
+</div>
+<div class="flex flex-col min-w-0 bg-surface-container-low rounded-DEFAULT p-space-sm w-full">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold">Nov 6 • Day 3</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Virtual Check</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-semibold mt-0.5">48-Hr Tele-Checkin</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sora Tanaka, CVT confirmed negative SNAP fPL. Approved food reintroduction.</p>
+</div>
+</div>
+<!-- Nov 6-9 Item -->
+<div class="flex items-start gap-space-sm relative z-10">
+<div class="w-7 h-7 rounded-full bg-primary-fixed-dim text-on-primary-fixed flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[15px]">set_meal</span>
+</div>
+<div class="flex flex-col min-w-0 bg-surface-container-low rounded-DEFAULT p-space-sm w-full">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold">Nov 6–9 • Days 3–5</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Diet Phase</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-semibold mt-0.5">4-Day Gradual Food Transition</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">25% → 50% → 75% → 100% normal dry kibble. Zero emesis reported.</p>
+</div>
+</div>
+<!-- Nov 10 Item -->
+<div class="flex items-start gap-space-sm relative z-10">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 shadow-sm ring-4 ring-primary-fixed/40">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">emoji_events</span>
+</div>
+<div class="flex flex-col min-w-0 bg-surface-container rounded-DEFAULT p-space-sm w-full">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold">Nov 10 • Today</span>
+<span class="font-label-sm text-label-sm text-on-primary-fixed-variant bg-primary-fixed px-2 py-0.5 rounded-full font-bold">Milestone Reached</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-semibold mt-0.5">Full Recovery Benchmark</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Demeanor playful, water intake optimal, normal grooming resumed.</p>
+</div>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full bg-primary text-on-primary py-space-sm px-space-md rounded-full font-label-lg text-label-lg flex items-center justify-center gap-space-xs shadow-md hover:opacity-95 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined text-[18px]">download</span>
+        Download Discharge &amp; Care Summary (PDF)
+      </button>
+</div>
+</section>
+<!-- 5. Current Health & Wellness Status Cards (Interactive grid) -->
+<section class="px-gutter py-space-sm">
+<div class="flex items-center justify-between mb-space-xs">
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">Current Health Metrics</h3>
+<span class="font-label-sm text-label-sm text-primary font-semibold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+        Synchronized Today
+      </span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Card 1: Appetite -->
+<div class="bg-surface-container-lowest p-space-sm rounded-DEFAULT shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<div class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">restaurant</span>
+</div>
+<span class="font-label-sm text-label-sm bg-primary/10 text-primary px-2 py-0.5 rounded-full font-semibold">100% Normal</span>
+</div>
+<div class="mt-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Appetite &amp; Eating</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold block leading-tight">Eager</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">3 small kibble meals finished smoothly</p>
+</div>
+</div>
+<!-- Card 2: GI Tolerance -->
+<div class="bg-surface-container-lowest p-space-sm rounded-DEFAULT shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<div class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</div>
+<span class="font-label-sm text-label-sm bg-primary/10 text-primary px-2 py-0.5 rounded-full font-semibold">Stable</span>
+</div>
+<div class="mt-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">GI Tolerance</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold block leading-tight">0 Emesis</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">6 consecutive days vomit-free</p>
+</div>
+</div>
+<!-- Card 3: Hydration -->
+<div class="bg-surface-container-lowest p-space-sm rounded-DEFAULT shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<div class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">water_drop</span>
+</div>
+<span class="font-label-sm text-label-sm bg-primary/10 text-primary px-2 py-0.5 rounded-full font-semibold">Optimal</span>
+</div>
+<div class="mt-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Hydration</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold block leading-tight">Fountain</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Frequent calm visits observed</p>
+</div>
+</div>
+<!-- Card 4: Demeanor -->
+<div class="bg-surface-container-lowest p-space-sm rounded-DEFAULT shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<div class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">sentiment_very_satisfied</span>
+</div>
+<span class="font-label-sm text-label-sm bg-primary/10 text-primary px-2 py-0.5 rounded-full font-semibold">High Energy</span>
+</div>
+<div class="mt-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Demeanor</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold block leading-tight">Playful</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Lounging on cat tree, batting toy</p>
+</div>
+</div>
+</div>
+<!-- Weight Banner Metric -->
+<div class="mt-space-sm bg-surface-container-lowest p-space-sm rounded-DEFAULT shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-surface-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">scale</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Body Weight</span>
+<span class="font-title-lg text-title-lg text-on-surface font-bold">4.10 kg</span>
+</div>
+</div>
+<div class="flex items-center gap-1 text-primary font-label-md text-label-md font-semibold">
+<span class="material-symbols-outlined text-[16px]">horizontal_rule</span>
+<span>Stable baseline (target: 4.0–4.3 kg)</span>
+</div>
+</div>
+</section>
+<!-- 6. Daily Care & Ongoing Maintenance -->
+<section class="px-gutter py-space-sm">
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">Routine &amp; Upcoming Schedule</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Keeping Luna protected and thriving</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[24px]">event_repeat</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<!-- Item 1: Completed medicine -->
+<div class="flex items-center justify-between p-space-sm rounded-DEFAULT bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Proviable-DC Paste Course</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Completed Nov 9 (Full 5-day regimen)</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface-variant px-2 py-0.5 rounded-full">Finished</span>
+</div>
+<!-- Item 2: Scheduled Parasite Prevention -->
+<div class="flex items-center justify-between p-space-sm rounded-DEFAULT bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-[20px]">healing</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Revolution Plus Topical</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Monthly flea, tick, heartworm &amp; ear mites</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-tertiary-fixed text-on-tertiary-fixed px-2 py-0.5 rounded-full font-semibold">Nov 20</span>
+</div>
+<!-- Item 3: Annual Booster -->
+<div class="flex items-center justify-between p-space-sm rounded-DEFAULT bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">vaccines</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Annual Wellness &amp; Boosters</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">FVRCP &amp; Rabies Booster Examination</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-primary/10 text-primary px-2 py-0.5 rounded-full font-semibold">May 14, 2027</span>
+</div>
+</div>
+<!-- Quick Actions Grid -->
+<div class="pt-space-xs flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-bold">Quick Actions</span>
+<div class="grid grid-cols-2 gap-space-sm">
+<button class="bg-primary/10 text-primary p-space-sm rounded-DEFAULT flex items-center gap-space-xs font-label-md text-label-md font-bold text-left hover:bg-primary/15 transition-colors">
+<span class="material-symbols-outlined text-[20px]">edit_calendar</span>
+<span>Book Routine Checkup</span>
+</button>
+<button class="bg-primary/10 text-primary p-space-sm rounded-DEFAULT flex items-center gap-space-xs font-label-md text-label-md font-bold text-left hover:bg-primary/15 transition-colors">
+<span class="material-symbols-outlined text-[20px]">add_notes</span>
+<span>Log Daily Wellness</span>
+</button>
+<button class="bg-primary/10 text-primary p-space-sm rounded-DEFAULT flex items-center gap-space-xs font-label-md text-label-md font-bold text-left hover:bg-primary/15 transition-colors">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Message Care Team</span>
+</button>
+<button class="bg-primary/10 text-primary p-space-sm rounded-DEFAULT flex items-center gap-space-xs font-label-md text-label-md font-bold text-left hover:bg-primary/15 transition-colors">
+<span class="material-symbols-outlined text-[20px]">folder_special</span>
+<span>Medical Records Vault</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Emergency & Care Team Bridge -->
+<section class="px-gutter py-space-sm">
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md flex flex-col gap-space-md">
+<!-- Care Team Card -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-high shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A portrait of Dr. Melissa Aris, a warm friendly female veterinarian with stethoscope, bright clean veterinary hospital setting, trustworthy professional expression, teal medical scrubs." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAimtUk6RZ_wNkCIUIrffaEjdO6dM_Gt9sRELjkhTZ16aG7IdIk1N3mg-ULsOTG0qozWERiaHKZRLLTJQF9jzZRO6wQJr9tKKSPX7cHaU3QRfT0wsZHPiKKHP6IYNsB1AZeXBiQNdg52pwcb5BcDMLbqmHjN-j8qPovA4wFMBJkpDmbwT0ZlsCGmDRoTBpSOtckAw1qWYL2E_SsFtiVTbbzvlCG0g5EzGZaIKj33sg"/>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Dr. Melissa Aris, DVM</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Attending Vet • Pine Valley Sanctuary</span>
+<span class="font-label-sm text-label-sm text-primary">With Lead Tech Sora Tanaka, CVT</span>
+</div>
+</div>
+<button aria-label="Call clinic" class="w-10 h-10 rounded-full bg-surface-container text-primary flex items-center justify-center hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</button>
+</div>
+<!-- Feline Emergency Advisory Note -->
+<div class="bg-secondary-fixed/50 text-on-secondary-fixed-variant p-space-sm rounded-DEFAULT flex flex-col gap-1">
+<div class="flex items-center gap-1.5 text-secondary font-bold font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+<span>Emergency Support Notice</span>
+</div>
+<p class="font-body-sm text-body-sm leading-snug">
+          If Luna displays sudden lethargy, recurrent vomiting, or difficulty urinating, contact the Columbia Gorge 24/7 ER immediately.
+        </p>
+<div class="mt-1 flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm font-semibold">Columbia Gorge 24/7 Emergency</span>
+<a class="inline-flex items-center gap-1 text-secondary font-bold font-label-md text-label-md bg-surface-container-lowest px-2.5 py-1 rounded-full shadow-sm hover:opacity-90" href="tel:5415550911">
+<span class="material-symbols-outlined text-[16px]">phone_in_talk</span>
+            (541) 555-0911
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive JavaScript micro-interactions -->
+<script>
+    (function() {
+      const notifBtn = document.getElementById('notif-btn');
+      const notifTooltip = document.getElementById('notif-tooltip');
+
+      if (notifBtn && notifTooltip) {
+        notifBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          notifTooltip.classList.toggle('hidden');
+        });
+
+        document.addEventListener('click', (e) => {
+          if (!notifTooltip.contains(e.target) && !notifBtn.contains(e.target)) {
+            notifTooltip.classList.add('hidden');
+          }
+        });
+      }
+    })();
+  </script>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(12,28,50,0.06)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-20 px-space-xs max-w-lg mx-auto"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="care" href="#"><span class="material-symbols-outlined text-[24px]">medical_services</span><span class="font-label-sm text-label-sm mt-0.5">Care</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="meal-tracking-appetite-log" href="#"><span class="material-symbols-outlined text-[24px]">restaurant</span><span class="font-label-sm text-label-sm mt-0.5">Meals</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="records" href="#"><span class="material-symbols-outlined text-[24px]">description</span><span class="font-label-sm text-label-sm mt-0.5">Records</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined text-[24px]">pets</span><span class="font-label-sm text-label-sm mt-0.5">Profile</span></a></div></nav></body></html>

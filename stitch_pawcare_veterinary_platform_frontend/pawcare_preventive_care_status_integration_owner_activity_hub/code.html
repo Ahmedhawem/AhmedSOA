@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-dim": "#cbdbf9", "on-secondary-fixed-variant": "#8c1520", "on-primary-fixed": "#001f24", "error-container": "#ffdad6", "background": "#f9f9ff", "secondary-fixed-dim": "#ffb3b0", "on-secondary": "#ffffff", "on-surface": "#0c1c32", "inverse-on-surface": "#ebf1ff", "secondary": "#ae2f34", "on-tertiary": "#ffffff", "inverse-primary": "#79d4e2", "on-surface-variant": "#3e494a", "tertiary": "#765500", "surface-container-lowest": "#ffffff", "outline": "#6e797b", "surface-container": "#e7eeff", "tertiary-container": "#956c00", "on-background": "#0c1c32", "on-primary-container": "#effdff", "surface-tint": "#006874", "surface-container-highest": "#d5e3ff", "tertiary-fixed": "#ffdea4", "on-tertiary-fixed-variant": "#5d4200", "outline-variant": "#bdc9ca", "on-error": "#ffffff", "surface-container-high": "#dee8ff", "surface": "#f9f9ff", "tertiary-fixed-dim": "#f4be4e", "on-secondary-fixed": "#410006", "on-primary-fixed-variant": "#004f57", "on-tertiary-container": "#fff9f5", "secondary-fixed": "#ffdad8", "primary-fixed": "#95f1ff", "on-primary": "#ffffff", "inverse-surface": "#223148", "on-tertiary-fixed": "#261900", "surface-container-low": "#f0f3ff", "surface-bright": "#f9f9ff", "on-secondary-container": "#6d0010", "secondary-container": "#ff6b6b", "primary-container": "#087f8c", "surface-variant": "#d5e3ff", "primary-fixed-dim": "#79d4e2", "primary": "#00646f", "on-error-container": "#93000a", "error": "#ba1a1a" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "margin": "1.5rem", "space-xl": "2.5rem", "space-xs": "0.25rem", "gutter": "1.5rem", "space-md": "1rem", "space-sm": "0.5rem", "space-lg": "1.5rem" }, "fontFamily": { "headline-md": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"], "body-md": ["Manrope"], "body-lg": ["Manrope"], "body-sm": ["Manrope"], "label-sm": ["Manrope"], "title-lg": ["Plus Jakarta Sans"], "label-lg": ["Manrope"], "label-md": ["Manrope"], "display-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"] }, "fontSize": { "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }], "title-lg": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Modern, friendly, and trustworthy vector-style logo for 'PawCare', a digital veterinary and pet-care platform. Combine a stylized paw print with a heart or subtle veterinary medical cross inside the main pad. Use Vibrant Teal (#087F8C) as the primary mark color, Coral (#FF6B6B) for the heart accent, and Midnight Navy (#202F46) for clean, rounded geometric typography. Clean white background, flat vector aesthetic, high contrast, no clutter.. Design context: - Primary color: #087f8c - Font: plusJakartaSans - Mode: light - Roundness: rounded-full . The logo should be visually consistent with these brand tokens." class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrA-DqKZEBjt0hNyVGogixgG0bec8GJslC6Tc7C3k2A5t7nFkABfHc2KqWE36VT-78qewAlHeDlPgZF3iKnh_xpm0bUzBx0SYbdTyepV89Gxj4dozjht4TgN2DRAilAXm4G4X4mj1uBzemQAA9wXbdkcXirX7KVVsMo4Ay_x7DcWlBIi07ts7p4xx6fc-m2XYrLwceKHWHczkd0Ynhtq9NTMcb-nFB0N0vlsRKPQEfOF"/><span class="font-title-lg text-title-lg text-primary tracking-tight">PawCare</span><span class="font-body-md text-body-md text-outline-variant">|</span><h1 class="font-headline-sm text-headline-sm text-on-surface line-clamp-1">Care</h1></div><div class="flex items-center gap-space-xs"><button aria-label="Notifications" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full font-body-md text-on-surface">
+<!-- TOP PROTOTYPE CONTROLLER & SIMULATION BAR -->
+<div class="bg-surface-container-high px-space-md py-space-sm rounded-b-lg shadow-sm mb-space-md">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[20px] text-primary" style="font-variation-settings: 'FILL' 1;">science</span>
+<div>
+<p class="font-headline-sm text-[13px] leading-tight text-on-surface font-semibold flex items-center gap-1.5">
+            Interactive Test Hub
+            <span class="bg-primary/10 text-primary px-2 py-0.5 rounded-full text-[10px] font-bold tracking-wider uppercase">Demo Suite</span>
+</p>
+<p class="font-label-sm text-[10px] text-on-surface-variant">Pine Valley Feline Sanctuary • DEMO-CLINIC-005</p>
+</div>
+</div>
+<button class="flex items-center gap-1 px-3 py-1.5 bg-surface rounded-full text-primary font-label-md text-[11px] shadow-sm hover:bg-surface-container transition-all" id="btn-toggle-sim-menu">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span>Presets</span>
+</button>
+</div>
+<!-- Collapsible Preset Controls -->
+<div class="mt-space-sm pt-space-sm flex flex-col gap-space-xs" id="sim-drawer">
+<div class="flex items-center justify-between text-[11px] font-label-md text-on-surface-variant pb-1">
+<span>QUICK SCENARIO SELECTOR</span>
+<button class="text-secondary font-semibold hover:underline flex items-center gap-0.5" id="btn-reset-demo">
+<span class="material-symbols-outlined text-[13px]">refresh</span> Reset Demo
+        </button>
+</div>
+<div class="grid grid-cols-3 gap-1.5">
+<button class="flex flex-col items-center justify-center p-2 rounded-lg bg-surface hover:bg-surface-container text-center transition-all" id="scenario-a-btn">
+<span class="material-symbols-outlined text-[18px] text-[#35BFA3]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-[11px] font-bold text-on-surface mt-1">Scenario A</span>
+<span class="text-[9px] text-on-surface-variant leading-none">Applied (Mint)</span>
+</button>
+<button class="flex flex-col items-center justify-center p-2 rounded-lg bg-surface hover:bg-surface-container text-center transition-all" id="scenario-b-btn">
+<span class="material-symbols-outlined text-[18px] text-secondary" style="font-variation-settings: 'FILL' 1;">schedule</span>
+<span class="font-label-sm text-[11px] font-bold text-on-surface mt-1">Scenario B</span>
+<span class="text-[9px] text-on-surface-variant leading-none">Not Applied (Coral)</span>
+</button>
+<button class="flex flex-col items-center justify-center p-2 rounded-lg bg-surface hover:bg-surface-container text-center transition-all" id="scenario-c-btn">
+<span class="material-symbols-outlined text-[18px] text-[#FFC857]" style="font-variation-settings: 'FILL' 1;">help</span>
+<span class="font-label-sm text-[11px] font-bold text-on-surface mt-1">Scenario C</span>
+<span class="text-[9px] text-on-surface-variant leading-none">Not Sure (Amber)</span>
+</button>
+</div>
+</div>
+</div>
+<!-- PERSISTENT SEC-V3 GOVERNED DISCLAIMER CHIP -->
+<div class="mx-space-md mb-space-md p-space-sm rounded-lg bg-[#FFC857]/20 flex items-start gap-2 shadow-xs">
+<span class="material-symbols-outlined text-[#765500] text-[18px] shrink-0 mt-0.5">verified_user</span>
+<p class="font-body-sm text-[11px] leading-tight text-[#765500]">
+<strong class="font-bold">DEMO SIMULATION:</strong> All reminders, reports &amp; timeline changes are fictional prototype data. No real medication was administered. Simulated date: <span class="font-semibold underline">Nov 20, 2026</span>.
+    </p>
+</div>
+<!-- FOUR SCREEN SUB-NAVIGATOR (PILL SWITCHER) -->
+<div class="px-space-md mb-space-md">
+<div class="bg-surface-container p-1 rounded-full flex items-center justify-between shadow-inner">
+<button class="nav-screen-btn active-tab flex-1 py-1.5 rounded-full text-center font-label-md text-[11px] font-semibold transition-all bg-primary text-on-primary shadow-sm" data-screen="screen-care">
+        1. Care
+      </button>
+<button class="nav-screen-btn flex-1 py-1.5 rounded-full text-center font-label-md text-[11px] font-semibold text-on-surface-variant hover:text-on-surface transition-all" data-screen="screen-reminder">
+        2. Alert
+      </button>
+<button class="nav-screen-btn flex-1 py-1.5 rounded-full text-center font-label-md text-[11px] font-semibold text-on-surface-variant hover:text-on-surface transition-all" data-screen="screen-log">
+        3. Log Flow
+      </button>
+<button class="nav-screen-btn flex-1 py-1.5 rounded-full text-center font-label-md text-[11px] font-semibold text-on-surface-variant hover:text-on-surface transition-all" data-screen="screen-vault">
+        4. Records
+      </button>
+</div>
+</div>
+<!-- =============================================================== -->
+<!-- SCREEN 1: LUNA'S CARE & WELLNESS TAB -->
+<!-- =============================================================== -->
+<div class="screen-view px-space-md flex flex-col gap-space-md" id="screen-care">
+<!-- Pet Patient Profile Header Card -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm relative overflow-hidden">
+<div class="flex items-center gap-space-md">
+<div class="relative shrink-0">
+<img class="w-16 h-16 rounded-full object-cover shadow-sm ring-2 ring-primary/20" data-alt="A portrait photograph of Luna, an adorable domestic shorthair grey cat with striking green eyes sitting quietly on a cozy neutral blanket bathed in gentle natural window light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsSFXoW3sUX-hBd2GOEONFefiZQA2-AAs2oGtSuhT87XFr2q0O-iywI4yjMumGo03H4bupw2L-Rjqb1pkYc2B4OPMaLoBwaddyfS6pbrhaMuKE47aLql5HBqHw5rjM5dZkzQd3Ynh_A0NY0cxm1goI8apd2pQWNQPl0GBnbjT93ugHqu1OOo7-7WoqafUfrmJMj7yL2V3wwTc5amkcee_fnBkSM1n2eDu83n9M1ow"/>
+<div class="absolute -bottom-1 -right-1 bg-[#35BFA3] text-on-primary w-5 h-5 rounded-full flex items-center justify-center shadow-xs">
+<span class="material-symbols-outlined text-[13px]">pets</span>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-2">
+<h2 class="font-headline-sm text-title-lg text-on-surface truncate">Luna Jenkins</h2>
+<span class="px-2 py-0.5 rounded-full bg-[#35BFA3]/15 text-[#00646f] text-[10px] font-bold uppercase tracking-wider">Healthy</span>
+</div>
+<p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Domestic Shorthair • 4y 2m • 4.10 kg</p>
+<p class="font-body-sm text-[11px] text-outline mt-0.5 truncate">Pine Valley Sanctuary • ID #DEMO-005</p>
+</div>
+</div>
+</div>
+<!-- Daily Care Compliance Progress Card -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-3">
+<div>
+<h3 class="font-headline-sm text-body-lg font-bold text-on-surface">Daily Care Progress</h3>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Friday, November 20, 2026</p>
+</div>
+<div class="px-2.5 py-1 rounded-full bg-primary/10 text-primary font-label-md text-[12px] font-bold" id="care-progress-badge">
+          3 of 4 Completed
+        </div>
+</div>
+<!-- Linear / Circular Progress Display -->
+<div class="flex items-center gap-space-md bg-surface-container-low p-space-sm rounded-lg">
+<div class="relative w-12 h-12 shrink-0 flex items-center justify-center">
+<svg class="w-12 h-12 transform -rotate-90" viewbox="0 0 36 36">
+<path class="text-surface-variant" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3.5"></path>
+<path class="text-primary transition-all duration-500" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" id="care-progress-ring" stroke="currentColor" stroke-dasharray="75, 100" stroke-linecap="round" stroke-width="3.5"></path>
+</svg>
+<span class="absolute font-headline-sm text-[11px] font-bold text-on-surface" id="care-progress-text">75%</span>
+</div>
+<div class="flex-1 text-[12px]">
+<p class="font-label-md text-on-surface font-semibold" id="care-progress-summary">1 Preventive Action Pending</p>
+<p class="text-on-surface-variant text-[11px]">Revolution Plus Topical dose is scheduled for today.</p>
+</div>
+</div>
+</div>
+<!-- Medications & Preventive Care Section with DYNAMIC STATUS -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">vaccines</span>
+<h3 class="font-headline-sm text-body-lg font-bold text-on-surface">Preventive Care Tracker</h3>
+</div>
+<span class="font-label-sm text-[11px] text-primary hover:underline cursor-pointer">Protocol details</span>
+</div>
+<!-- REVOLUTION PLUS INTERACTIVE CARD -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col gap-space-sm transition-all duration-300" id="care-card-revolution">
+<div class="flex items-start justify-between gap-2">
+<div>
+<div class="flex items-center gap-2">
+<h4 class="font-headline-sm text-[15px] font-bold text-on-surface">Revolution Plus (Topical)</h4>
+</div>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Feline 2.8–5.5 kg • Selamectin &amp; Sarolaner</p>
+</div>
+<!-- Dynamic Status Badge -->
+<div id="status-badge-container">
+<span class="px-2.5 py-1 rounded-full bg-[#FFC857]/30 text-[#765500] font-label-md text-[11px] font-bold flex items-center gap-1" id="dynamic-status-badge">
+<span class="w-1.5 h-1.5 rounded-full bg-[#765500] animate-pulse"></span>
+              DUE TODAY
+            </span>
+</div>
+</div>
+<!-- Dynamic Context Info Box -->
+<div class="p-space-sm rounded-lg bg-surface text-[12px] flex flex-col gap-1" id="dynamic-context-box">
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">Scheduled Administration:</span>
+<span class="font-semibold text-on-surface" id="label-due-date">Friday, Nov 20, 2026</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">Assigned Guardian:</span>
+<span class="font-semibold text-on-surface">Sarah Jenkins</span>
+</div>
+<div class="hidden pt-1 mt-1 border-t border-surface-variant text-[11px]" id="dynamic-detail-row">
+<p class="text-on-surface" id="dynamic-detail-text"></p>
+</div>
+</div>
+<!-- Action Row -->
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-2 px-3 bg-primary text-on-primary rounded-full font-label-md text-[12px] font-bold shadow-sm hover:opacity-95 transition-all flex items-center justify-center gap-1.5" id="btn-care-to-reminder">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span id="btn-primary-action-text">View Reminder Alert</span>
+</button>
+<button class="py-2 px-3 bg-primary/10 text-primary rounded-full font-label-md text-[12px] font-bold hover:bg-primary/20 transition-all flex items-center gap-1" id="btn-care-to-log">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+<span>Quick Log</span>
+</button>
+</div>
+</div>
+<!-- Additional Static Wellness item for richness -->
+<div class="mt-space-sm pt-space-sm flex items-center justify-between text-[13px] opacity-75">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">scale</span>
+</div>
+<div>
+<p class="font-bold text-on-surface text-[13px]">Monthly Weight Log</p>
+<p class="text-[11px] text-on-surface-variant">Target: 4.10kg (Stable)</p>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-[#35BFA3]/15 text-[#00646f] text-[10px] font-bold">COMPLETED</span>
+</div>
+</div>
+<!-- Wellness Milestones Card -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm">
+<h3 class="font-headline-sm text-body-lg font-bold text-on-surface mb-2">Upcoming Wellness Milestones</h3>
+<div class="relative pl-6 space-y-4 before:content-[''] before:absolute before:left-2 before:top-2 before:bottom-2 before:w-0.5 before:bg-surface-container-high">
+<div class="relative">
+<div class="absolute -left-6 top-1 w-2.5 h-2.5 rounded-full bg-primary ring-4 ring-surface-container"></div>
+<p class="font-label-md text-[12px] font-bold text-on-surface">FVRCP Booster Consultation</p>
+<p class="font-body-sm text-[11px] text-on-surface-variant">Scheduled for Jan 14, 2027 • Dr. Melissa Aris</p>
+</div>
+<div class="relative">
+<div class="absolute -left-6 top-1 w-2.5 h-2.5 rounded-full bg-outline-variant ring-4 ring-surface-container"></div>
+<p class="font-label-md text-[12px] font-bold text-on-surface-variant">Annual Dental &amp; Renal Panel</p>
+<p class="font-body-sm text-[11px] text-on-surface-variant">Due April 2027 • Pine Valley Sanctuary</p>
+</div>
+</div>
+</div>
+</div>
+<!-- =============================================================== -->
+<!-- SCREEN 2: REVOLUTION PLUS IN-APP REMINDER TRIGGERED DETAIL -->
+<!-- =============================================================== -->
+<div class="screen-view px-space-md flex-col gap-space-md hidden" id="screen-reminder">
+<!-- Top Context Ribbon -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm">
+<div class="flex items-center gap-2 text-primary font-label-md text-[12px] mb-2">
+<span class="material-symbols-outlined text-[18px]">notifications_active</span>
+<span>Scheduled In-App Pet Alert</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Time for Luna's Preventive Dose</h2>
+<p class="font-body-sm text-[13px] text-on-surface-variant mt-1">
+        Monthly topical protection against fleas, ticks, ear mites, roundworms, hookworms, and heartworms.
+      </p>
+</div>
+<!-- Product Visual & Dose Information Card -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-20 h-20 rounded-lg overflow-hidden shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A clean product shot of a single green topical veterinary pipette applicator sitting on a pristine neutral clinic surface with subtle soft shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTBEnXbPnnc1Luf2-2VUSYr8WtnT6ttikBS8JbIVna37fDf7tJgHecE8MjQGNnWPzeXAouXhoz6SEy43hCRzGgmM6cl-bjGh79cob0wiWt9VDKR-HaCPHoMgihqGih_fWAYiUqJQLw6lhpehrEhR4QPm_Z8wV_4jXvI7IRbEL7L1PyCCq5qOXddHP2EXOUqJ-E6gs2aqjfsFMmUWAWZcRfE9QGYCymE27x3jW13MI"/>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary text-[10px] font-bold">MONTHLY RX</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface text-[10px] font-semibold">1 Pipette (0.5 mL)</span>
+</div>
+<h3 class="font-headline-sm text-title-lg text-on-surface font-bold mt-1">Revolution Plus</h3>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Topical solution for cats 5.6–11 lbs (2.8–5.5 kg)</p>
+<p class="font-label-md text-[11px] text-primary font-semibold mt-1">Prescribed by Dr. Melissa Aris, DVM</p>
+</div>
+</div>
+<!-- Application Protocol Callout -->
+<div class="bg-surface-container-low rounded-lg p-space-sm flex items-start gap-2 text-[12px] text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">info</span>
+<div>
+<strong class="font-bold">Administration Note:</strong> Part hair at base of Luna's skull until skin is visible. Empty entire contents directly onto skin in one spot. Do not massage.
+        </div>
+</div>
+<!-- Caution / Clinic Safety Guidance -->
+<div class="p-space-sm rounded-lg bg-[#FFC857]/15 flex items-start gap-2 text-[11px] text-[#765500]">
+<span class="material-symbols-outlined text-[#765500] text-[16px] shrink-0 mt-0.5">verified</span>
+<span>Before proceeding, confirm suitability and instructions with Luna's veterinarian if she is showing signs of lethargy or skin irritation.</span>
+</div>
+</div>
+<!-- Action Decision Controls -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm flex flex-col gap-2">
+<h4 class="font-label-md text-[12px] text-on-surface font-bold uppercase tracking-wider mb-1">Select Action</h4>
+<!-- Primary CTA: Go to Log Flow -->
+<button class="w-full py-3 px-4 bg-primary text-on-primary rounded-full font-headline-sm text-[14px] font-bold shadow-md hover:opacity-95 transition-all flex items-center justify-center gap-2" id="btn-reminder-to-log">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+<span>Log Application Now</span>
+</button>
+<!-- Secondary CTA: Not Applied Option -->
+<button class="w-full py-2.5 px-4 bg-surface-container hover:bg-surface-container-high text-secondary rounded-full font-label-md text-[12px] font-bold transition-all flex items-center justify-center gap-1.5" id="btn-reminder-not-applied">
+<span class="material-symbols-outlined text-[18px]">event_busy</span>
+<span>Cannot Apply Today (Reschedule)</span>
+</button>
+<!-- Tertiary CTA: Snooze -->
+<button class="w-full py-2 text-on-surface-variant hover:text-on-surface font-label-md text-[12px] transition-all flex items-center justify-center gap-1" id="btn-reminder-snooze">
+<span class="material-symbols-outlined text-[16px]">alarm</span>
+<span>Remind me in 4 hours</span>
+</button>
+</div>
+</div>
+<!-- =============================================================== -->
+<!-- SCREEN 3: MEDICATION APPLICATION LOGGING FLOW -->
+<!-- =============================================================== -->
+<div class="screen-view px-space-md flex-col gap-space-md hidden" id="screen-log">
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Record Care Activity</h2>
+<p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">
+        Self-report Luna's Revolution Plus application for clinic visibility and reminder tracking.
+      </p>
+</div>
+<!-- Interactive Status Selector Tiles -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm">
+<label class="block font-label-md text-[12px] font-bold uppercase tracking-wider text-on-surface mb-2">
+        Application Status
+      </label>
+<div class="grid grid-cols-1 gap-2.5">
+<!-- Option 1: Applied -->
+<div class="log-status-tile selected-log-tile cursor-pointer p-space-sm rounded-lg bg-surface-container-low transition-all flex items-center justify-between" data-status-val="applied">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-[#35BFA3]/20 text-[#00646f] flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<p class="font-headline-sm text-[14px] font-bold text-on-surface">Applied Successfully</p>
+<p class="font-body-sm text-[11px] text-on-surface-variant">Full dose administered at base of neck</p>
+</div>
+</div>
+<div class="radio-indicator w-5 h-5 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+</div>
+<!-- Option 2: Not Applied -->
+<div class="log-status-tile cursor-pointer p-space-sm rounded-lg bg-surface-container-low transition-all flex items-center justify-between" data-status-val="not-applied">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-secondary/15 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">calendar_clock</span>
+</div>
+<div>
+<p class="font-headline-sm text-[14px] font-bold text-on-surface">Not Applied Today</p>
+<p class="font-body-sm text-[11px] text-on-surface-variant">Out of product, cat agitated, or postponed</p>
+</div>
+</div>
+<div class="radio-indicator w-5 h-5 rounded-full bg-surface-variant flex items-center justify-center text-transparent">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+</div>
+<!-- Option 3: Not Sure / Consult -->
+<div class="log-status-tile cursor-pointer p-space-sm rounded-lg bg-surface-container-low transition-all flex items-center justify-between" data-status-val="not-sure">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-[#FFC857]/30 text-[#765500] flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">help_center</span>
+</div>
+<div>
+<p class="font-headline-sm text-[14px] font-bold text-on-surface">Not Sure / Question for Vet</p>
+<p class="font-body-sm text-[11px] text-on-surface-variant">Uncertain dosage or requested advice</p>
+</div>
+</div>
+<div class="radio-indicator w-5 h-5 rounded-full bg-surface-variant flex items-center justify-center text-transparent">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Conditional Log Details Panel -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm flex flex-col gap-space-sm" id="log-conditional-panel">
+<div class="flex flex-col gap-3" id="field-applied-group">
+<div class="grid grid-cols-2 gap-2">
+<div>
+<label class="block font-label-sm text-[11px] font-semibold text-on-surface-variant mb-1">Date</label>
+<div class="bg-surface-container-low px-3 py-2 rounded-lg text-[12px] font-bold text-on-surface flex items-center justify-between">
+<span>Nov 20, 2026</span>
+<span class="material-symbols-outlined text-[16px] text-outline">calendar_today</span>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-[11px] font-semibold text-on-surface-variant mb-1">Time</label>
+<div class="bg-surface-container-low px-3 py-2 rounded-lg text-[12px] font-bold text-on-surface flex items-center justify-between">
+<span>09:00 AM</span>
+<span class="material-symbols-outlined text-[16px] text-outline">schedule</span>
+</div>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-[11px] font-semibold text-on-surface-variant mb-1">Application Site Confirmed</label>
+<div class="p-2.5 rounded-lg bg-surface-container-low text-[12px] flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span>Direct skin contact at base of neck in front of shoulder blades.</span>
+</div>
+</div>
+</div>
+<!-- Conditional Not-Applied Reason (Hidden by default) -->
+<div class="hidden flex-col gap-2" id="field-not-applied-group">
+<label class="block font-label-sm text-[11px] font-semibold text-on-surface-variant">Reason for Postponement</label>
+<select class="w-full bg-surface-container-low p-2.5 rounded-lg text-[12px] font-semibold text-on-surface outline-none">
+<option>Dose not available / Out of stock at home</option>
+<option>Cat showing mild skin sensitivity / vet consult first</option>
+<option>Traveling / Rescheduling for Nov 23, 2026</option>
+<option>Luna stressed or hiding</option>
+</select>
+</div>
+<!-- Conditional Not-Sure Question (Hidden by default) -->
+<div class="hidden flex-col gap-2" id="field-not-sure-group">
+<label class="block font-label-sm text-[11px] font-semibold text-on-surface-variant">Question for Pine Valley Team</label>
+<textarea class="w-full bg-surface-container-low p-2.5 rounded-lg text-[12px] text-on-surface outline-none" placeholder="E.g., Luna rubbed her neck immediately after application, should I re-apply?" rows="2"></textarea>
+</div>
+<!-- Pet Parent Attestation Checkbox -->
+<div class="pt-2">
+<label class="flex items-start gap-2.5 cursor-pointer">
+<input checked="" class="mt-0.5 w-4 h-4 rounded text-primary accent-primary" id="attestation-checkbox" type="checkbox"/>
+<span class="text-[11px] text-on-surface-variant leading-snug">
+            I confirm that I am self-reporting this care event for <strong class="text-on-surface">Luna Jenkins</strong>. I understand this is an owner-logged entry and does not replace clinic records.
+          </span>
+</label>
+</div>
+<!-- Submit Button -->
+<button class="mt-2 w-full py-3 px-4 bg-primary text-on-primary rounded-full font-headline-sm text-[14px] font-bold shadow-md hover:opacity-95 transition-all flex items-center justify-center gap-2" id="btn-submit-log">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Review &amp; Record Entry</span>
+</button>
+</div>
+</div>
+<!-- =============================================================== -->
+<!-- SCREEN 4: PET PARENT MEDICAL RECORDS VAULT -->
+<!-- =============================================================== -->
+<div class="screen-view px-space-md flex-col gap-space-md hidden" id="screen-vault">
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Health &amp; Clinical Vault</h2>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Pine Valley Feline Sanctuary verified records</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[24px]">folder_shared</span>
+</div>
+</div>
+<!-- OWNER-REPORTED ACTIVITY SECTION (Dynamic Highlight) -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">history_edu</span>
+<h3 class="font-headline-sm text-body-lg font-bold text-on-surface">Owner-Reported Activity</h3>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-[10px] uppercase font-bold">Unverified</span>
+</div>
+<p class="font-body-sm text-[11px] text-on-surface-variant mb-space-sm">
+        Entries documented directly by pet parent Sarah Jenkins. Transparently separated from formal clinician records.
+      </p>
+<!-- Vault Dynamic Container -->
+<div class="flex flex-col gap-2" id="vault-dynamic-entries">
+<!-- Live entry injected or placeholder -->
+<div class="p-space-sm rounded-lg bg-surface-container-low text-center py-4" id="vault-pending-placeholder">
+<span class="material-symbols-outlined text-outline text-[24px]">pending_actions</span>
+<p class="font-label-md text-[12px] text-on-surface font-semibold mt-1">No self-reported activity for Nov 20, 2026</p>
+<p class="text-[11px] text-on-surface-variant">Log an application in Screen 3 to generate an entry here.</p>
+</div>
+<div class="hidden p-space-sm rounded-lg bg-surface-container-low border border-dashed border-primary/40 flex flex-col gap-1.5 transition-all" id="vault-active-entry">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded-full bg-[#35BFA3]/20 text-[#00646f] font-label-sm text-[10px] font-bold">
+              Self-Reported • Unverified Clinical Record
+            </span>
+<span class="text-[10px] font-semibold text-outline">Nov 20, 2026 • 9:00 AM</span>
+</div>
+<div class="flex items-start justify-between">
+<div>
+<p class="font-headline-sm text-[13px] font-bold text-on-surface">Revolution Plus Topical Administration</p>
+<p class="text-[11px] text-on-surface-variant">Reported by: Sarah Jenkins (Owner) • 1 Pipette</p>
+</div>
+<span class="material-symbols-outlined text-[#35BFA3] text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="text-[10px] text-on-surface-variant bg-surface px-2 py-1 rounded">
+            Next clinical milestone scheduled: <strong class="text-on-surface">Dec 20, 2026</strong>.
+          </div>
+</div>
+</div>
+</div>
+<!-- OFFICIAL CLINICAL RECORDS SECTION -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<h3 class="font-headline-sm text-body-lg font-bold text-on-surface">Official Clinical Records</h3>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-[10px] uppercase font-bold">Verified by Vet</span>
+</div>
+<div class="space-y-2.5">
+<!-- Clinical Record 1 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-start justify-between">
+<div class="flex items-start gap-2.5">
+<div class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">medical_services</span>
+</div>
+<div>
+<p class="font-headline-sm text-[13px] font-bold text-on-surface">Annual Comprehensive Exam &amp; Wellness</p>
+<p class="text-[11px] text-on-surface-variant">Dr. Melissa Aris, DVM • Pine Valley Sanctuary</p>
+<p class="text-[10px] text-outline mt-0.5">Date: Oct 12, 2026 • Vital Signs Normal</p>
+</div>
+</div>
+<button class="text-primary hover:underline text-[11px] font-bold shrink-0">View PDF</button>
+</div>
+<!-- Clinical Record 2 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-start justify-between">
+<div class="flex items-start gap-2.5">
+<div class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">biotech</span>
+</div>
+<div>
+<p class="font-headline-sm text-[13px] font-bold text-on-surface">Feline Leukemia / FIV Negative Panel</p>
+<p class="text-[11px] text-on-surface-variant">Sanctuary Diagnostic Core ID #LAB-9921</p>
+<p class="text-[10px] text-outline mt-0.5">Date: May 04, 2026 • Clear</p>
+</div>
+</div>
+<button class="text-primary hover:underline text-[11px] font-bold shrink-0">View PDF</button>
+</div>
+</div>
+</div>
+</div>
+<!-- FLOATING SUCCESS / TOAST NOTIFICATION -->
+<div class="fixed bottom-20 left-4 right-4 bg-inverse-surface text-inverse-on-surface p-space-sm rounded-lg shadow-xl flex items-center gap-2 transform translate-y-24 opacity-0 pointer-events-none transition-all duration-300 z-50" id="demo-toast">
+<span class="material-symbols-outlined text-[#35BFA3] text-[20px]" id="toast-icon">check_circle</span>
+<div class="flex-1 text-[12px] leading-tight">
+<p class="font-bold" id="toast-title">Status Updated</p>
+<p class="text-inverse-on-surface/80 text-[11px]" id="toast-desc">Luna's care state has been saved.</p>
+</div>
+</div>
+</div>
+<!-- INTERACTIVE FLOW LOGIC -->
+<script>
+  (function initPawCareFlow() {
+    // Current State Model
+    const state = {
+      currentScreen: 'screen-care',
+      scenario: 'default', // 'default', 'applied', 'not-applied', 'not-sure'
+      selectedLogType: 'applied'
+    };
+
+    // DOM Elements
+    const screenButtons = document.querySelectorAll('.nav-screen-btn');
+    const screenViews = document.querySelectorAll('.screen-view');
+    const simDrawer = document.getElementById('sim-drawer');
+    const btnToggleSim = document.getElementById('btn-toggle-sim-menu');
+    
+    // Status Badge & Context Elements in Care Tab
+    const badgeContainer = document.getElementById('status-badge-container');
+    const dynamicDetailRow = document.getElementById('dynamic-detail-row');
+    const dynamicDetailText = document.getElementById('dynamic-detail-text');
+    const labelDueDate = document.getElementById('label-due-date');
+    const careProgressBadge = document.getElementById('care-progress-badge');
+    const careProgressRing = document.getElementById('care-progress-ring');
+    const careProgressText = document.getElementById('care-progress-text');
+    const careProgressSummary = document.getElementById('care-progress-summary');
+    const btnPrimaryActionText = document.getElementById('btn-primary-action-text');
+
+    // Vault Elements
+    const vaultPendingPlaceholder = document.getElementById('vault-pending-placeholder');
+    const vaultActiveEntry = document.getElementById('vault-active-entry');
+
+    // Toast Elements
+    const toast = document.getElementById('demo-toast');
+    const toastTitle = document.getElementById('toast-title');
+    const toastDesc = document.getElementById('toast-desc');
+    const toastIcon = document.getElementById('toast-icon');
+
+    // Show Toast Helper
+    function showToast(title, desc, iconName = 'check_circle', iconColor = 'text-[#35BFA3]') {
+      toastTitle.textContent = title;
+      toastDesc.textContent = desc;
+      toastIcon.textContent = iconName;
+      toastIcon.className = `material-symbols-outlined text-[20px] ${iconColor}`;
+      toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+      setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+      }, 3200);
+    }
+
+    // Switch Screen Function
+    function switchScreen(screenId) {
+      state.currentScreen = screenId;
+      screenViews.forEach(v => {
+        if (v.id === screenId) {
+          v.classList.remove('hidden');
+          v.classList.add('flex');
+        } else {
+          v.classList.add('hidden');
+          v.classList.remove('flex');
+        }
+      });
+
+      screenButtons.forEach(btn => {
+        const isTarget = btn.getAttribute('data-screen') === screenId;
+        if (isTarget) {
+          btn.className = "nav-screen-btn flex-1 py-1.5 rounded-full text-center font-label-md text-[11px] font-semibold transition-all bg-primary text-on-primary shadow-sm";
+        } else {
+          btn.className = "nav-screen-btn flex-1 py-1.5 rounded-full text-center font-label-md text-[11px] font-semibold text-on-surface-variant hover:text-on-surface transition-all";
+        }
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Screen tab event listeners
+    screenButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-screen');
+        switchScreen(target);
+      });
+    });
+
+    // In-app transitions
+    document.getElementById('btn-care-to-reminder').addEventListener('click', () => switchScreen('screen-reminder'));
+    document.getElementById('btn-care-to-log').addEventListener('click', () => switchScreen('screen-log'));
+    document.getElementById('btn-reminder-to-log').addEventListener('click', () => switchScreen('screen-log'));
+    
+    document.getElementById('btn-reminder-not-applied').addEventListener('click', () => {
+      applyScenario('not-applied');
+      switchScreen('screen-care');
+    });
+
+    document.getElementById('btn-reminder-snooze').addEventListener('click', () => {
+      showToast('Reminder Snoozed', 'Next prompt scheduled in 4 hours.', 'alarm', 'text-[#FFC857]');
+      switchScreen('screen-care');
+    });
+
+    // Toggle Sim Controls Drawer
+    btnToggleSim.addEventListener('click', () => {
+      simDrawer.classList.toggle('hidden');
+    });
+
+    // Scenario Applicator
+    function applyScenario(scenarioType) {
+      state.scenario = scenarioType;
+
+      if (scenarioType === 'applied') {
+        badgeContainer.innerHTML = `
+          <span class="px-2.5 py-1 rounded-full bg-[#35BFA3]/20 text-[#00646f] font-label-md text-[11px] font-bold flex items-center gap-1">
+            <span class="material-symbols-outlined text-[14px]">check_circle</span>
+            OWNER-REPORTED — DEMO
+          </span>
+        `;
+        labelDueDate.textContent = 'Administered Today';
+        dynamicDetailRow.classList.remove('hidden');
+        dynamicDetailText.innerHTML = '<strong>Reported by Sarah Jenkins</strong> • Nov 20, 2026 at 9:00 AM<br><span class="text-primary font-semibold">Next scheduled dose: Dec 20, 2026</span>';
+        
+        careProgressBadge.textContent = '4 of 4 Completed';
+        careProgressBadge.className = 'px-2.5 py-1 rounded-full bg-[#35BFA3]/20 text-[#00646f] font-label-md text-[12px] font-bold';
+        careProgressRing.setAttribute('stroke-dasharray', '100, 100');
+        careProgressRing.classList.remove('text-primary');
+        careProgressRing.classList.add('text-[#35BFA3]');
+        careProgressText.textContent = '100%';
+        careProgressSummary.textContent = 'All Care Routines Completed!';
+        btnPrimaryActionText.textContent = 'View Activity Receipt';
+
+        // Update Vault
+        vaultPendingPlaceholder.classList.add('hidden');
+        vaultActiveEntry.classList.remove('hidden');
+
+        showToast('Application Logged', 'Marked as Owner-Reported. Scheduled for Dec 20.', 'check_circle', 'text-[#35BFA3]');
+      } 
+      else if (scenarioType === 'not-applied') {
+        badgeContainer.innerHTML = `
+          <span class="px-2.5 py-1 rounded-full bg-secondary-container/20 text-secondary font-label-md text-[11px] font-bold flex items-center gap-1">
+            <span class="material-symbols-outlined text-[14px]">error</span>
+            RESCHEDULED — DEMO
+          </span>
+        `;
+        labelDueDate.textContent = 'Rescheduled for Nov 23, 2026';
+        dynamicDetailRow.classList.remove('hidden');
+        dynamicDetailText.innerHTML = '<strong>Reason:</strong> Product unavailable • Clinic re-order notification prompted for Luna Jenkins.';
+
+        careProgressBadge.textContent = '3 of 4 Completed';
+        careProgressBadge.className = 'px-2.5 py-1 rounded-full bg-secondary/10 text-secondary font-label-md text-[12px] font-bold';
+        careProgressRing.setAttribute('stroke-dasharray', '75, 100');
+        careProgressRing.classList.remove('text-[#35BFA3]');
+        careProgressRing.classList.add('text-primary');
+        careProgressText.textContent = '75%';
+        careProgressSummary.textContent = 'Dose Postponed to Nov 23';
+        btnPrimaryActionText.textContent = 'View Reschedule Details';
+
+        // Vault remains pending
+        vaultPendingPlaceholder.classList.remove('hidden');
+        vaultActiveEntry.classList.add('hidden');
+
+        showToast('Application Rescheduled', 'Care team alerted to prepare prescription refill.', 'schedule', 'text-secondary');
+      } 
+      else if (scenarioType === 'not-sure') {
+        badgeContainer.innerHTML = `
+          <span class="px-2.5 py-1 rounded-full bg-[#FFC857]/30 text-[#765500] font-label-md text-[11px] font-bold flex items-center gap-1">
+            <span class="material-symbols-outlined text-[14px]">contact_support</span>
+            REVIEW REQUESTED — DEMO
+          </span>
+        `;
+        labelDueDate.textContent = 'Veterinary Query Pending';
+        dynamicDetailRow.classList.remove('hidden');
+        dynamicDetailText.innerHTML = '<strong>Status:</strong> Question submitted to Pine Valley Feline Sanctuary care triage team.';
+
+        careProgressBadge.textContent = 'Under Review';
+        careProgressBadge.className = 'px-2.5 py-1 rounded-full bg-[#FFC857]/20 text-[#765500] font-label-md text-[12px] font-bold';
+        careProgressRing.setAttribute('stroke-dasharray', '80, 100');
+        careProgressText.textContent = '80%';
+        careProgressSummary.textContent = 'Consultation Inquiry Submitted';
+        btnPrimaryActionText.textContent = 'View Vet Triage Thread';
+
+        vaultPendingPlaceholder.classList.remove('hidden');
+        vaultActiveEntry.classList.add('hidden');
+
+        showToast('Triage Question Sent', 'Dr. Melissa Aris’s team usually responds within 2h.', 'help_outline', 'text-[#765500]');
+      } 
+      else {
+        // Reset to Default Due Today
+        badgeContainer.innerHTML = `
+          <span id="dynamic-status-badge" class="px-2.5 py-1 rounded-full bg-[#FFC857]/30 text-[#765500] font-label-md text-[11px] font-bold flex items-center gap-1">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#765500] animate-pulse"></span>
+            DUE TODAY
+          </span>
+        `;
+        labelDueDate.textContent = 'Friday, Nov 20, 2026';
+        dynamicDetailRow.classList.add('hidden');
+
+        careProgressBadge.textContent = '3 of 4 Completed';
+        careProgressBadge.className = 'px-2.5 py-1 rounded-full bg-primary/10 text-primary font-label-md text-[12px] font-bold';
+        careProgressRing.setAttribute('stroke-dasharray', '75, 100');
+        careProgressRing.classList.remove('text-[#35BFA3]');
+        careProgressRing.classList.add('text-primary');
+        careProgressText.textContent = '75%';
+        careProgressSummary.textContent = '1 Preventive Action Pending';
+        btnPrimaryActionText.textContent = 'View Reminder Alert';
+
+        vaultPendingPlaceholder.classList.remove('hidden');
+        vaultActiveEntry.classList.add('hidden');
+
+        showToast('Demo State Reset', 'Reset to initial DUE TODAY status for Nov 20.', 'refresh', 'text-primary');
+      }
+    }
+
+    // Connect Simulation Buttons
+    document.getElementById('scenario-a-btn').addEventListener('click', () => applyScenario('applied'));
+    document.getElementById('scenario-b-btn').addEventListener('click', () => applyScenario('not-applied'));
+    document.getElementById('scenario-c-btn').addEventListener('click', () => applyScenario('not-sure'));
+    document.getElementById('btn-reset-demo').addEventListener('click', () => applyScenario('default'));
+
+    // Logging Screen Form Interactivity
+    const logTiles = document.querySelectorAll('.log-status-tile');
+    const fieldApplied = document.getElementById('field-applied-group');
+    const fieldNotApplied = document.getElementById('field-not-applied-group');
+    const fieldNotSure = document.getElementById('field-not-sure-group');
+
+    logTiles.forEach(tile => {
+      tile.addEventListener('click', () => {
+        const val = tile.getAttribute('data-status-val');
+        state.selectedLogType = val;
+
+        logTiles.forEach(t => {
+          t.classList.remove('ring-2', 'ring-primary');
+          const radio = t.querySelector('.radio-indicator');
+          radio.className = "radio-indicator w-5 h-5 rounded-full bg-surface-variant flex items-center justify-center text-transparent";
+        });
+
+        tile.classList.add('ring-2', 'ring-primary');
+        const activeRadio = tile.querySelector('.radio-indicator');
+        activeRadio.className = "radio-indicator w-5 h-5 rounded-full bg-primary flex items-center justify-center text-on-primary";
+
+        // Conditional forms
+        fieldApplied.classList.add('hidden');
+        fieldNotApplied.classList.add('hidden');
+        fieldNotSure.classList.add('hidden');
+
+        if (val === 'applied') {
+          fieldApplied.classList.remove('hidden');
+        } else if (val === 'not-applied') {
+          fieldNotApplied.classList.remove('hidden');
+        } else {
+          fieldNotSure.classList.remove('hidden');
+        }
+      });
+    });
+
+    // Submit Log Button
+    document.getElementById('btn-submit-log').addEventListener('click', () => {
+      applyScenario(state.selectedLogType);
+      switchScreen('screen-vault');
+    });
+
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/80 backdrop-blur-xl shadow-[0_-1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-label-md"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[22px]">home</span><span class="font-label-sm text-label-sm">Home</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs w-16 h-12 transition-colors text-primary font-label-md" data-path="care" href="#"><span class="material-symbols-outlined text-[22px]">medical_services</span><span class="font-label-sm text-label-sm">Care</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="meals" href="#"><span class="material-symbols-outlined text-[22px]">restaurant</span><span class="font-label-sm text-label-sm">Meals</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="records" href="#"><span class="material-symbols-outlined text-[22px]">folder_shared</span><span class="font-label-sm text-label-sm">Records</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined text-[22px]">account_circle</span><span class="font-label-sm text-label-sm">Profile</span></a></div></nav></body></html>

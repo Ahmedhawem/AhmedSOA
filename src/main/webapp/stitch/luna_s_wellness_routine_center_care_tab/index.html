@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+
+<html lang="en" data-pawcare-palette="deep"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link rel="stylesheet" href="../../assets/pawcare-tailwind.css"/><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shadow-[0_2px_6px_rgba(8,127,140,0.2)]"><span class="material-symbols-outlined text-[20px]">pets</span></div><div class="flex flex-col"><span class="font-title-lg text-title-lg text-on-surface leading-none tracking-tight">PawCare</span><span class="font-label-sm text-label-sm text-primary-container font-semibold">Care</span></div></div><div class="flex items-center gap-space-sm"><button class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container/60 transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full px-gutter pt-16 pb-24 bg-surface"><div class="flex flex-col w-full gap-space-lg">
+<!-- Persistent DEMO Governance Banner -->
+<section class="rounded-2xl bg-surface-container-high/70 p-space-md shadow-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</div>
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Demo Simulation</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">• SEC-V3 GOVERNED DEMO</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-tight">
+          All routines, medication schedules, preventive care dates and wellness information shown here are fictional. No real reminders, medication administration, or medical records are created.
+        </p>
+<span class="font-label-sm text-label-sm text-primary-container font-semibold mt-0.5">
+          Pine Valley Feline Sanctuary • DEMO-CLINIC-005
+        </span>
+</div>
+</div>
+</section>
+<!-- Care Tab Header & Pet Switcher -->
+<header class="flex flex-col gap-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary-container uppercase font-bold tracking-widest">Pet Parent • Sarah Jenkins</span>
+<h1 class="font-headline-md text-headline-md text-on-surface leading-tight">Luna's Care &amp; Wellness</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Little routines, lots of love.</p>
+</div>
+<div class="relative shrink-0">
+<div class="w-16 h-16 rounded-full overflow-hidden shadow-md ring-4 ring-primary-container/20">
+<img class="w-full h-full object-cover" data-alt="A portrait of Luna, an adorable domestic shorthair cat with glossy calico fur, curious green eyes, resting softly on a plush mint cushion bathed in warm daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7MY7GFtBobiFM0v93GgR8z8qmJlP5IvQ4PeqQ2Zy4viZgbN4iRCqrfvzkzZNCrHA7gCfBvxoM9gA1eqxXBIbNj5kr7345CCeptK05dqLvHgXSjcziBBjdNYTMaEXQyo3-E1o76PU-iARvBd5tZnZVS1iCC2eZz9dwH1jJOtrr6VouAVUSlLSsUsHB4Jm0QKzJMku89X-6LlPQfsgAa2tr4JrQxXbn4I5enCXEJuY"/>
+</div>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shadow">
+<span class="material-symbols-outlined text-[14px]">favorite</span>
+</div>
+</div>
+</div>
+<!-- Pet Meta Pill Banner -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between flex-wrap gap-2">
+<div class="flex items-center gap-space-sm">
+<div class="w-2.5 h-2.5 rounded-full bg-primary-container animate-pulse"></div>
+<span class="font-title-lg text-title-lg text-on-surface font-semibold">Luna</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Domestic Shorthair • 4y 2m • 4.10 kg</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Ref: DEMO-APT-2026-0042</span>
+</div>
+<div class="flex items-center justify-between flex-wrap gap-2 pt-1">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container text-primary font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>
+          Recovery Plan Completed — DEMO
+        </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Simulated: Tue, Nov 10, 2026</span>
+</div>
+</div>
+<!-- Date selector pill tabs -->
+<div class="flex items-center gap-2 p-1 rounded-full bg-surface-container-high/60">
+<button class="flex-1 py-2 px-3 rounded-full font-label-md text-label-md font-bold bg-primary-container text-on-primary-container shadow-sm transition-all text-center" id="tab-today">
+        Today (Nov 10)
+      </button>
+<button class="flex-1 py-2 px-3 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all text-center" id="tab-week">
+        This Week
+      </button>
+<button class="flex-1 py-2 px-3 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all text-center" id="tab-calendar">
+        Calendar
+      </button>
+</div>
+</header>
+<!-- Daily Care Overview — Hero Section -->
+<section class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary-container to-primary text-on-primary p-space-lg shadow-lg">
+<!-- Ambient organic backdrop accents -->
+<div class="absolute -right-12 -top-12 w-44 h-44 rounded-full bg-primary-fixed-dim/20 blur-2xl pointer-events-none"></div>
+<div class="absolute -left-8 -bottom-8 w-36 h-36 rounded-full bg-secondary-container/20 blur-xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col gap-space-md">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-on-primary/15 text-on-primary font-label-sm text-label-sm font-semibold mb-1 w-fit">
+<span class="material-symbols-outlined text-[14px]">eco</span>
+            Sample Demo Data
+          </div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-primary">Today's Care</h2>
+<p class="font-body-sm text-body-sm text-on-primary-container opacity-90">
+            You're doing a wonderful job caring for Luna!
+          </p>
+</div>
+<!-- Pulse Badge -->
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest/20 backdrop-blur-sm flex items-center justify-center text-on-primary shadow-sm shrink-0">
+<span class="material-symbols-outlined text-[22px] animate-bounce">pets</span>
+</div>
+</div>
+<!-- Radial Progress & Stats -->
+<div class="flex items-center gap-space-lg bg-surface-container-lowest/10 backdrop-blur-md rounded-2xl p-space-md">
+<!-- SVG Progress Ring -->
+<div class="relative w-24 h-24 shrink-0 flex items-center justify-center">
+<svg class="w-24 h-24 transform -rotate-90" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="transparent" r="40" stroke="rgba(255,255,255,0.2)" stroke-width="10"></circle>
+<circle class="transition-all duration-700 ease-out" cx="50" cy="50" fill="transparent" id="hero-progress-circle" r="40" stroke="#95f1ff" stroke-dasharray="251.2" stroke-dashoffset="62.8" stroke-linecap="round" stroke-width="10"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="font-title-lg text-title-lg font-bold text-on-primary leading-none" id="hero-percent-text">75%</span>
+<span class="font-label-sm text-label-sm text-on-primary-container text-[10px] mt-0.5">COMPLETED</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 min-w-0">
+<span class="font-headline-sm text-headline-sm font-bold text-on-primary" id="hero-routines-count">3 of 4</span>
+<span class="font-body-sm text-body-sm text-on-primary-container">routines completed today</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="w-2 h-2 rounded-full bg-primary-fixed"></span>
+<span class="font-label-sm text-label-sm text-primary-fixed-dim">1 pending: Evening Wellness</span>
+</div>
+</div>
+</div>
+<!-- Quick Interactive Actions -->
+<div class="flex items-center gap-2 pt-1 flex-wrap">
+<button class="flex-1 min-w-[130px] py-2 px-3 rounded-full bg-surface-container-lowest text-primary-container font-label-md text-label-md font-bold shadow-md hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center gap-1.5" id="btn-quick-complete-all">
+<span class="material-symbols-outlined text-[16px]">done_all</span>
+          Mark All Done
+        </button>
+<button class="py-2 px-4 rounded-full bg-on-primary/15 text-on-primary font-label-md text-label-md font-semibold hover:bg-on-primary/25 transition-all flex items-center justify-center gap-1" id="btn-quick-reset">
+<span class="material-symbols-outlined text-[16px]">refresh</span>
+          Reset Demo
+        </button>
+</div>
+</div>
+</section>
+<!-- Today's Care Routine Checklist -->
+<section class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">Daily Care Routine</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tap routine items to toggle status or view clinical notes</p>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container text-primary-container font-bold">
+        Tuesday Schedule
+      </span>
+</div>
+<div class="flex flex-col gap-space-sm" id="routines-container">
+<!-- Routine 1: Morning Check -->
+<div class="routine-card rounded-2xl bg-surface-container-lowest p-space-md shadow-sm transition-all" data-completed="true" data-id="1">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<button aria-label="Toggle Morning Check" class="status-toggle-btn w-9 h-9 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0 shadow-sm mt-0.5 transition-transform active:scale-90">
+<span class="material-symbols-outlined text-[20px] check-icon">check</span>
+</button>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container text-primary-container font-bold">8:30 AM</span>
+<h4 class="font-title-lg text-title-lg text-on-surface font-semibold routine-title">Morning Wellness Check</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Observe appetite • Check water availability • Observe energy &amp; demeanor
+              </p>
+</div>
+</div>
+<span class="status-pill font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container text-primary font-bold shrink-0">
+            Completed
+          </span>
+</div>
+<!-- Timestamp & Expandable Note -->
+<div class="mt-space-sm pt-space-sm flex items-center justify-between border-t border-outline-variant/10 text-on-surface-variant">
+<span class="font-label-sm text-label-sm flex items-center gap-1 text-primary-container font-semibold">
+<span class="material-symbols-outlined text-[14px]">schedule</span> Completed at 8:42 AM
+          </span>
+<button class="drawer-toggle font-label-sm text-label-sm text-primary hover:underline flex items-center gap-0.5">
+<span>Notes (1)</span>
+<span class="material-symbols-outlined text-[16px] transition-transform">expand_more</span>
+</button>
+</div>
+<div class="drawer-content hidden mt-2 p-2.5 rounded-xl bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm">
+          Luna was alert, purring, and immediately came for morning brushing. Hydration bowl clean and replenished with fresh filtered water.
+        </div>
+</div>
+<!-- Routine 2: Meal & Appetite Tracking -->
+<div class="routine-card rounded-2xl bg-surface-container-lowest p-space-md shadow-sm transition-all" data-completed="true" data-id="2">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<button aria-label="Toggle Meal Tracking" class="status-toggle-btn w-9 h-9 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0 shadow-sm mt-0.5 transition-transform active:scale-90">
+<span class="material-symbols-outlined text-[20px] check-icon">check</span>
+</button>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container text-primary-container font-bold">1:00 PM</span>
+<h4 class="font-title-lg text-title-lg text-on-surface font-semibold routine-title">Meal &amp; Appetite Tracking</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Review meal portion • Record food consumed • Observe appetite
+              </p>
+</div>
+</div>
+<span class="status-pill font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container text-primary font-bold shrink-0">
+            Completed
+          </span>
+</div>
+<div class="mt-space-sm pt-space-sm flex items-center justify-between border-t border-outline-variant/10 text-on-surface-variant">
+<button class="font-label-sm text-label-sm text-primary-container font-bold flex items-center gap-1 hover:underline" id="btn-open-meals-view">
+<span class="material-symbols-outlined text-[16px]">restaurant</span>
+            Open Meal Tracker
+          </button>
+<span class="font-label-sm text-label-sm text-outline">Logged 42g wet blend</span>
+</div>
+</div>
+<!-- Routine 3: Hydration & Comfort -->
+<div class="routine-card rounded-2xl bg-surface-container-lowest p-space-md shadow-sm transition-all" data-completed="true" data-id="3">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<button aria-label="Toggle Hydration Check" class="status-toggle-btn w-9 h-9 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0 shadow-sm mt-0.5 transition-transform active:scale-90">
+<span class="material-symbols-outlined text-[20px] check-icon">check</span>
+</button>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container text-primary-container font-bold">4:00 PM</span>
+<h4 class="font-title-lg text-title-lg text-on-surface font-semibold routine-title">Hydration &amp; Comfort</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Refresh water fountain • Observe litter-box behavior • Check comfort &amp; resting spot
+              </p>
+</div>
+</div>
+<span class="status-pill font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container text-primary font-bold shrink-0">
+            Completed
+          </span>
+</div>
+<div class="mt-space-sm pt-space-sm flex items-center justify-between border-t border-outline-variant/10 text-on-surface-variant">
+<span class="font-label-sm text-label-sm flex items-center gap-1 text-primary-container font-semibold">
+<span class="material-symbols-outlined text-[14px]">water_drop</span> Ceramic fountain refilled
+          </span>
+<button class="drawer-toggle font-label-sm text-label-sm text-primary hover:underline flex items-center gap-0.5">
+<span>Details</span>
+<span class="material-symbols-outlined text-[16px] transition-transform">expand_more</span>
+</button>
+</div>
+<div class="drawer-content hidden mt-2 p-2.5 rounded-xl bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm">
+          Normal stool verified in litter box. Luna was sleeping comfortably in her sunny window hammock.
+        </div>
+</div>
+<!-- Routine 4: Evening Wellness Check (Pending) -->
+<div class="routine-card rounded-2xl bg-surface-container-lowest p-space-md shadow-sm transition-all" data-completed="false" data-id="4">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<button aria-label="Toggle Evening Check" class="status-toggle-btn w-9 h-9 rounded-full bg-surface-container text-outline flex items-center justify-center shrink-0 shadow-sm mt-0.5 transition-transform active:scale-90">
+<span class="material-symbols-outlined text-[20px] check-icon">radio_button_unchecked</span>
+</button>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-bold">7:00 PM</span>
+<h4 class="font-title-lg text-title-lg text-on-surface font-semibold routine-title">Evening Wellness Check</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Review dinner intake • Record appetite • Observe unusual symptoms or retching
+              </p>
+</div>
+</div>
+<span class="status-pill font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-bold shrink-0">
+            Pending
+          </span>
+</div>
+<div class="mt-space-sm pt-space-sm flex items-center justify-between border-t border-outline-variant/10">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">alarm</span> Scheduled for tonight
+          </span>
+<button class="complete-btn-action font-label-sm text-label-sm px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-bold hover:shadow-md transition-all">
+            Complete Check
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Medication & Care Reminders -->
+<section class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">Medications &amp; Preventive Care</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Accurate timeline from Luna's official records</p>
+</div>
+<button class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-primary-container hover:bg-surface-container-high transition-colors" id="btn-open-reminder-modal-top" title="Add reminder">
+<span class="material-symbols-outlined text-[20px]">add_alert</span>
+</button>
+</div>
+<!-- Completed Course: Proviable-DC Paste -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-2xl bg-surface-container flex items-center justify-center text-primary-container shrink-0">
+<span class="material-symbols-outlined text-[22px]">medication</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<h4 class="font-title-lg text-title-lg text-on-surface font-bold">Proviable-DC Paste</h4>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container text-primary font-bold">
+                Course completed — DEMO
+              </span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Fictional course: Nov 5 – Nov 9, 2026 (5-day course)</span>
+</div>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant bg-surface-container-low p-2.5 rounded-xl">
+        Supportive synbiotic paste finished following recovery milestone. No active dosing needed. Luna's digestive balance has fully normalized.
+      </p>
+</div>
+<!-- Upcoming Preventive Care: Revolution Plus -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col gap-space-sm relative overflow-hidden">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-2xl bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed shrink-0">
+<span class="material-symbols-outlined text-[22px]">shield</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<h4 class="font-title-lg text-title-lg text-on-surface font-bold">Revolution Plus (Monthly Topical)</h4>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-bold">
+                Upcoming — DEMO
+              </span>
+</div>
+<span class="font-label-sm text-label-sm text-primary-container font-semibold">Target Date: November 20, 2026 (~10 days away)</span>
+</div>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Monthly preventative routine guarding against fleas, ticks, heartworm, and ear mites. Single tube topical application between shoulder blades.
+      </p>
+<div class="flex items-center gap-2 flex-wrap pt-1">
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container text-primary-container font-label-md text-label-md font-bold hover:bg-surface-container-high transition-colors" id="btn-view-reminder">
+          View Reminder
+        </button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md font-semibold hover:bg-surface-container transition-colors" id="btn-snooze-reminder">
+          Snooze (Sim)
+        </button>
+<button class="px-3.5 py-1.5 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold hover:shadow-md transition-all flex items-center gap-1" id="btn-custom-schedule">
+<span class="material-symbols-outlined text-[16px]">edit_calendar</span>
+          Simulate Schedule Modal
+        </button>
+</div>
+<!-- Small Veterinary Disclaimer -->
+<div class="flex items-center gap-1.5 text-outline pt-1">
+<span class="material-symbols-outlined text-[14px]">info</span>
+<span class="font-label-sm text-label-sm text-[11px] leading-tight">
+          Medication &amp; preventive care should only be administered per official veterinary direction.
+        </span>
+</div>
+</div>
+</section>
+<!-- Preventive Wellness Calendar & Milestones -->
+<section class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">Wellness Milestones</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Long-range health and clinical check-in roadmap</p>
+</div>
+<span class="font-label-sm text-label-sm text-primary-container font-bold">2026–2027</span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Milestone 1 -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-2xl bg-surface-container flex flex-col items-center justify-center text-primary-container shrink-0">
+<span class="font-label-sm text-label-sm font-bold uppercase leading-none">Nov</span>
+<span class="font-title-lg text-title-lg font-bold leading-tight">20</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-title-lg text-title-lg text-on-surface font-semibold">Revolution Plus Dose</h4>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Monthly Routine • Status: Upcoming — DEMO</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</div>
+<!-- Milestone 2: Annual Exam Card with illustration placeholder -->
+<div class="rounded-2xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col gap-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-12 h-12 rounded-2xl bg-surface-container-high flex flex-col items-center justify-center text-primary shrink-0">
+<span class="font-label-sm text-label-sm font-bold uppercase leading-none">May</span>
+<span class="font-title-lg text-title-lg font-bold leading-tight">14</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<h4 class="font-title-lg text-title-lg text-on-surface font-bold">Annual Wellness &amp; Booster Exam</h4>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container text-primary font-bold">
+                  Planned — DEMO
+                </span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">May 14, 2027 • FVRCP &amp; Rabies Review</span>
+</div>
+</div>
+</div>
+<!-- Mini Visual Banner -->
+<div class="relative h-28 rounded-xl overflow-hidden shadow-inner">
+<img class="w-full h-full object-cover" data-alt="A friendly, warm, brightly lit veterinary clinic examination table with modern pet care tools, stethoscope, clean teal towels, soft sunny window light, creating a comforting atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgvIjYVsDXIPXQebKp-r2rtNju3tNBYDCBNaFtWgyGufh0gkPLOvWybTs7BEV2ct_vJEKJ_gHjkmsc8I2e9f0ztD9WlUHYDAPtg7cKN_889ghpuujSAzm3kkCjMBIXslsg7mFr2lj1tlhUKfpBXKVuNQAXH-mWSgUD78Mx_F8ARgH6pR6CzmyGarBEcrv1Ib00jsnLTaAmksy1Db9dyZphfjeXbEuyMndl5gt4Ehc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-inverse-surface/30 to-transparent flex items-end p-3">
+<span class="font-label-sm text-label-sm text-inverse-on-surface font-semibold">
+              Pine Valley Sanctuary • Comprehensive Feline Evaluation
+            </span>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<div class="rounded-xl bg-surface-container-low p-2 text-center">
+<span class="material-symbols-outlined text-[18px] text-primary-container">vital_signs</span>
+<span class="font-label-sm text-label-sm block text-on-surface font-bold mt-0.5">Vitals</span>
+<span class="font-label-sm text-label-sm text-[10px] text-on-surface-variant">Weight &amp; Dental</span>
+</div>
+<div class="rounded-xl bg-surface-container-low p-2 text-center">
+<span class="material-symbols-outlined text-[18px] text-primary-container">vaccines</span>
+<span class="font-label-sm text-label-sm block text-on-surface font-bold mt-0.5">Boosters</span>
+<span class="font-label-sm text-label-sm text-[10px] text-on-surface-variant">FVRCP, Rabies</span>
+</div>
+<div class="rounded-xl bg-surface-container-low p-2 text-center">
+<span class="material-symbols-outlined text-[18px] text-primary-container">biotech</span>
+<span class="font-label-sm text-label-sm block text-on-surface font-bold mt-0.5">Screening</span>
+<span class="font-label-sm text-label-sm text-[10px] text-on-surface-variant">Adult Bloodwork</span>
+</div>
+</div>
+<div class="flex items-center gap-2 flex-wrap">
+<button class="flex-1 py-2 px-3 rounded-full bg-surface-container text-primary-container font-label-md text-label-md font-bold text-center hover:bg-surface-container-high transition-colors" id="btn-review-plan">
+            Review Plan
+          </button>
+<button class="flex-1 py-2 px-3 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold text-center hover:shadow-md transition-all flex items-center justify-center gap-1" id="btn-sim-booking">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+            Simulate Booking
+          </button>
+</div>
+<p class="font-label-sm text-label-sm text-[10px] text-outline text-center">
+          * Simulated prototype flow. No clinical appointment or slot reservation is made.
+        </p>
+</div>
+</div>
+</section>
+<!-- Wellness Categories & Quick Shortcuts -->
+<section class="flex flex-col gap-space-md">
+<div class="flex flex-col">
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">Quick Care Hub</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Shortcuts to meals, records, and veterinary assistance</p>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Nutrition -->
+<div class="cursor-pointer rounded-2xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between h-36" id="tile-nutrition">
+<div class="w-10 h-10 rounded-2xl bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[22px]">restaurant</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-title-lg text-title-lg text-on-surface font-bold">Nutrition</h4>
+<span class="font-label-sm text-label-sm text-primary-container font-semibold mt-0.5">Open Meals →</span>
+</div>
+</div>
+<!-- Medication -->
+<div class="cursor-pointer rounded-2xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between h-36" id="tile-medication">
+<div class="w-10 h-10 rounded-2xl bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[22px]">pill</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-title-lg text-title-lg text-on-surface font-bold">Medications</h4>
+<span class="font-label-sm text-label-sm text-primary-container font-semibold mt-0.5">View Reminders →</span>
+</div>
+</div>
+<!-- Preventative -->
+<div class="cursor-pointer rounded-2xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between h-36" id="tile-preventative">
+<div class="w-10 h-10 rounded-2xl bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[22px]">vaccines</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-title-lg text-title-lg text-on-surface font-bold">Preventative</h4>
+<span class="font-label-sm text-label-sm text-primary-container font-semibold mt-0.5">View Schedule →</span>
+</div>
+</div>
+<!-- Vet Connect -->
+<div class="cursor-pointer rounded-2xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between h-36" id="tile-vetconnect">
+<div class="w-10 h-10 rounded-2xl bg-secondary-container/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">emergency</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-title-lg text-title-lg text-on-surface font-bold">Vet Connect</h4>
+<span class="font-label-sm text-label-sm text-secondary font-semibold mt-0.5">Direct Clinic →</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Modal / Bottom Sheet: Custom Reminder Simulator -->
+<div class="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-inverse-surface/40 backdrop-blur-sm hidden" id="reminder-modal">
+<div class="w-full max-w-md bg-surface-container-lowest rounded-t-3xl sm:rounded-3xl p-space-lg shadow-2xl flex flex-col gap-space-md max-h-[795px] overflow-y-auto">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined text-[20px]">notification_add</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Simulate Care Reminder</h3>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors" id="modal-close-btn">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<div class="rounded-xl bg-surface-container-low p-2.5 text-on-surface-variant font-label-sm text-label-sm">
+        DEMO PROTOTYPE — Test how reminders appear in Luna's wellness schedule.
+      </div>
+<!-- Form Inputs -->
+<div class="flex flex-col gap-space-sm">
+<label class="font-label-md text-label-md text-on-surface font-semibold">Reminder Title</label>
+<input class="w-full px-4 py-2.5 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container" id="input-reminder-title" type="text" value="Revolution Plus Dose"/>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold">Target Date</label>
+<input class="w-full px-3 py-2.5 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container" id="input-reminder-date" type="date" value="2026-11-20"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold">Time</label>
+<input class="w-full px-3 py-2.5 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container" id="input-reminder-time" type="time" value="09:00"/>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<label class="font-label-md text-label-md text-on-surface font-semibold">Repeat Frequency</label>
+<select class="w-full px-4 py-2.5 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container" id="input-reminder-repeat">
+<option value="once">Once</option>
+<option value="daily">Daily</option>
+<option selected="" value="monthly">Monthly (Preventative)</option>
+<option value="yearly">Yearly</option>
+</select>
+</div>
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Simulated Push Notifications</span>
+<span class="font-label-sm text-label-sm text-outline">Simulate notification banner</span>
+</div>
+<input checked="" class="w-5 h-5 accent-primary-container rounded" id="input-push-toggle" type="checkbox"/>
+</div>
+<div class="flex items-center gap-space-sm pt-2">
+<button class="flex-1 py-3 px-4 rounded-full bg-surface-container text-on-surface font-label-md text-label-md font-bold" id="modal-cancel-btn">
+          Cancel
+        </button>
+<button class="flex-1 py-3 px-4 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold hover:shadow-lg transition-all" id="modal-save-btn">
+          Save Reminder
+        </button>
+</div>
+</div>
+</div>
+<!-- Interactive Modal: Vet Connect Details -->
+<div class="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-inverse-surface/40 backdrop-blur-sm hidden" id="vetconnect-modal">
+<div class="w-full max-w-md bg-surface-container-lowest rounded-t-3xl sm:rounded-3xl p-space-lg shadow-2xl flex flex-col gap-space-md max-h-[795px] overflow-y-auto">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">local_hospital</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Veterinary Contacts</h3>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors" id="vetconnect-close-btn">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Primary Clinic Card -->
+<div class="rounded-2xl bg-surface-container-low p-space-md flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-title-lg text-title-lg text-on-surface font-bold">Pine Valley Feline Sanctuary</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container text-primary font-bold">Primary</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Attending: Dr. Melissa Aris &amp; Sora Tanaka (RVT)</p>
+<div class="flex items-center gap-2 pt-2">
+<button class="toast-trigger-btn flex-1 py-2 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold text-center" data-toast="Connecting to simulated clinic line (555-0192)...">
+            Call Clinic
+          </button>
+<button class="toast-trigger-btn flex-1 py-2 rounded-full bg-surface-container text-primary-container font-label-md text-label-md font-bold text-center" data-toast="Opening telehealth message thread with Dr. Aris...">
+            Message Vet
+          </button>
+</div>
+</div>
+<!-- Emergency Hospital -->
+<div class="rounded-2xl bg-secondary-container/10 p-space-md flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-title-lg text-title-lg text-on-surface font-bold text-secondary">Columbia Gorge ER Hospital</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-bold">24/7 ER</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Emergency Veterinary Service • On-call triage team</p>
+<button class="toast-trigger-btn w-full mt-2 py-2 rounded-full bg-secondary text-on-secondary font-label-md text-label-md font-bold text-center" data-toast="Simulating emergency dispatch call (555-0911-PET)...">
+          Call 24/7 ER Hotline (Sim)
+        </button>
+</div>
+<button class="w-full py-2.5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md font-bold" id="vetconnect-dismiss-btn">
+        Close
+      </button>
+</div>
+</div>
+<!-- Prototype Toast Notification -->
+<div class="fixed bottom-20 left-4 right-4 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none" id="prototype-toast">
+<div class="mx-auto max-w-sm rounded-2xl bg-inverse-surface text-inverse-on-surface p-space-md shadow-2xl flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-primary-fixed">info</span>
+<span class="font-body-sm text-body-sm font-semibold flex-1" id="toast-text">Prototype Action</span>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    let completedCount = 3;
+    const totalRoutines = 4;
+    const circle = document.getElementById('hero-progress-circle');
+    const percentText = document.getElementById('hero-percent-text');
+    const countText = document.getElementById('hero-routines-count');
+    const toast = document.getElementById('prototype-toast');
+    const toastText = document.getElementById('toast-text');
+    let toastTimeout;
+
+    function showToast(msg) {
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastText.textContent = msg;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 3500);
+    }
+
+    function updateProgressUI() {
+      const pct = Math.round((completedCount / totalRoutines) * 100);
+      percentText.textContent = pct + '%';
+      countText.textContent = completedCount + ' of ' + totalRoutines;
+
+      // Circle circumf: 2 * pi * 40 ≈ 251.2
+      const offset = 251.2 - (251.2 * pct) / 100;
+      if (circle) {
+        circle.style.strokeDashoffset = offset;
+      }
+    }
+
+    // Toggle single routine state
+    function setRoutineState(card, completed) {
+      card.setAttribute('data-completed', completed ? 'true' : 'false');
+      const toggleBtn = card.querySelector('.status-toggle-btn');
+      const checkIcon = card.querySelector('.check-icon');
+      const statusPill = card.querySelector('.status-pill');
+      const completeActionBtn = card.querySelector('.complete-btn-action');
+
+      if (completed) {
+        toggleBtn.classList.remove('bg-surface-container', 'text-outline');
+        toggleBtn.classList.add('bg-primary-container', 'text-on-primary-container');
+        checkIcon.textContent = 'check';
+        statusPill.textContent = 'Completed';
+        statusPill.classList.remove('bg-tertiary-fixed', 'text-on-tertiary-fixed');
+        statusPill.classList.add('bg-surface-container', 'text-primary');
+        if (completeActionBtn) completeActionBtn.classList.add('hidden');
+      } else {
+        toggleBtn.classList.add('bg-surface-container', 'text-outline');
+        toggleBtn.classList.remove('bg-primary-container', 'text-on-primary-container');
+        checkIcon.textContent = 'radio_button_unchecked';
+        statusPill.textContent = 'Pending';
+        statusPill.classList.add('bg-tertiary-fixed', 'text-on-tertiary-fixed');
+        statusPill.classList.remove('bg-surface-container', 'text-primary');
+        if (completeActionBtn) completeActionBtn.classList.remove('hidden');
+      }
+    }
+
+    // Checklist toggles
+    document.querySelectorAll('.routine-card').forEach((card) => {
+      const toggleBtn = card.querySelector('.status-toggle-btn');
+      const completeActionBtn = card.querySelector('.complete-btn-action');
+
+      function toggleThis() {
+        const isCurrent = card.getAttribute('data-completed') === 'true';
+        const newState = !isCurrent;
+        setRoutineState(card, newState);
+        completedCount += newState ? 1 : -1;
+        if (completedCount < 0) completedCount = 0;
+        if (completedCount > totalRoutines) completedCount = totalRoutines;
+        updateProgressUI();
+        showToast(newState ? 'Marked routine as completed (Simulated)' : 'Routine reverted to pending (Simulated)');
+      }
+
+      if (toggleBtn) toggleBtn.addEventListener('click', toggleThis);
+      if (completeActionBtn) completeActionBtn.addEventListener('click', toggleThis);
+    });
+
+    // Drawer notes expansion
+    document.querySelectorAll('.drawer-toggle').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        const card = e.target.closest('.routine-card');
+        const drawer = card.querySelector('.drawer-content');
+        const icon = btn.querySelector('.material-symbols-outlined');
+        if (drawer) {
+          drawer.classList.toggle('hidden');
+          if (icon) {
+            icon.textContent = drawer.classList.contains('hidden') ? 'expand_more' : 'expand_less';
+          }
+        }
+      });
+    });
+
+    // Mark all done
+    const markAllBtn = document.getElementById('btn-quick-complete-all');
+    if (markAllBtn) {
+      markAllBtn.addEventListener('click', () => {
+        document.querySelectorAll('.routine-card').forEach((card) => {
+          setRoutineState(card, true);
+        });
+        completedCount = totalRoutines;
+        updateProgressUI();
+        showToast('All daily care routines marked completed for Luna!');
+      });
+    }
+
+    // Reset demo
+    const resetBtn = document.getElementById('btn-quick-reset');
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        document.querySelectorAll('.routine-card').forEach((card) => {
+          const id = card.getAttribute('data-id');
+          if (id === '4') {
+            setRoutineState(card, false);
+          } else {
+            setRoutineState(card, true);
+          }
+        });
+        completedCount = 3;
+        updateProgressUI();
+        showToast('Demo progress reset to default (3 of 4 completed)');
+      });
+    }
+
+    // Date Tabs
+    const tabs = [document.getElementById('tab-today'), document.getElementById('tab-week'), document.getElementById('tab-calendar')];
+    tabs.forEach((tab) => {
+      if (tab) {
+        tab.addEventListener('click', () => {
+          tabs.forEach((t) => {
+            t.classList.remove('bg-primary-container', 'text-on-primary-container', 'shadow-sm');
+            t.classList.add('text-on-surface-variant');
+          });
+          tab.classList.add('bg-primary-container', 'text-on-primary-container', 'shadow-sm');
+          tab.classList.remove('text-on-surface-variant');
+          showToast('Switched schedule filter view (' + tab.textContent.trim() + ')');
+        });
+      }
+    });
+
+    // Modals
+    const reminderModal = document.getElementById('reminder-modal');
+    const openModalBtn1 = document.getElementById('btn-open-reminder-modal-top');
+    const openModalBtn2 = document.getElementById('btn-custom-schedule');
+    const closeModalBtn = document.getElementById('modal-close-btn');
+    const cancelModalBtn = document.getElementById('modal-cancel-btn');
+    const saveModalBtn = document.getElementById('modal-save-btn');
+
+    function openReminderModal() {
+      if (reminderModal) reminderModal.classList.remove('hidden');
+    }
+    function closeReminderModal() {
+      if (reminderModal) reminderModal.classList.add('hidden');
+    }
+
+    if (openModalBtn1) openModalBtn1.addEventListener('click', openReminderModal);
+    if (openModalBtn2) openModalBtn2.addEventListener('click', openReminderModal);
+    if (closeModalBtn) closeModalBtn.addEventListener('click', closeReminderModal);
+    if (cancelModalBtn) cancelModalBtn.addEventListener('click', closeReminderModal);
+
+    if (saveModalBtn) {
+      saveModalBtn.addEventListener('click', () => {
+        closeReminderModal();
+        showToast('Reminder saved in this prototype. No real notification has been scheduled.');
+      });
+    }
+
+    // Vet Connect Modal
+    const vetModal = document.getElementById('vetconnect-modal');
+    const tileVet = document.getElementById('tile-vetconnect');
+    const closeVet = document.getElementById('vetconnect-close-btn');
+    const dismissVet = document.getElementById('vetconnect-dismiss-btn');
+
+    if (tileVet && vetModal) {
+      tileVet.addEventListener('click', () => vetModal.classList.remove('hidden'));
+    }
+    if (closeVet) closeVet.addEventListener('click', () => vetModal.classList.add('hidden'));
+    if (dismissVet) dismissVet.addEventListener('click', () => vetModal.classList.add('hidden'));
+
+    // Tile links
+    const tileNutrition = document.getElementById('tile-nutrition');
+    const btnOpenMeals = document.getElementById('btn-open-meals-view');
+    if (tileNutrition) tileNutrition.addEventListener('click', () => showToast('Opening Meal Tracker prototype view...'));
+    if (btnOpenMeals) btnOpenMeals.addEventListener('click', () => showToast('Opening Meal Tracker prototype view...'));
+
+    const tileMed = document.getElementById('tile-medication');
+    if (tileMed) tileMed.addEventListener('click', openReminderModal);
+
+    const tilePrev = document.getElementById('tile-preventative');
+    if (tilePrev) tilePrev.addEventListener('click', () => showToast('Showing Luna\'s preventative vaccine record.'));
+
+    const btnViewReminder = document.getElementById('btn-view-reminder');
+    if (btnViewReminder) btnViewReminder.addEventListener('click', () => showToast('Revolution Plus: Applied topically on the 20th of each month.'));
+
+    const btnSnoozeReminder = document.getElementById('btn-snooze-reminder');
+    if (btnSnoozeReminder) btnSnoozeReminder.addEventListener('click', () => showToast('Reminder snoozed for 24 hours (Simulated).'));
+
+    const btnReviewPlan = document.getElementById('btn-review-plan');
+    if (btnReviewPlan) btnReviewPlan.addEventListener('click', () => showToast('Annual Wellness Checklist: Vitals, FVRCP & Rabies Booster, Blood Chemistry.'));
+
+    const btnSimBooking = document.getElementById('btn-sim-booking');
+    if (btnSimBooking) btnSimBooking.addEventListener('click', () => showToast('Simulating appointment booking modal at Pine Valley Feline Sanctuary...'));
+
+    // Generic Toast Triggers
+    document.querySelectorAll('.toast-trigger-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const msg = btn.getAttribute('data-toast') || 'Action completed';
+        showToast(msg);
+      });
+    });
+
+    // Initial render
+    updateProgressUI();
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]" data-active-classes="text-primary-container"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center gap-1 w-14 h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[22px]">home</span><span class="font-label-sm text-label-sm">Home</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-1 w-14 h-12 transition-colors text-primary-container" data-path="care" href="#"><span class="material-symbols-outlined text-[22px]">medical_services</span><span class="font-label-sm text-label-sm font-bold">Care</span></a><a class="flex flex-col items-center justify-center gap-1 w-14 h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="meals" href="#"><span class="material-symbols-outlined text-[22px]">restaurant</span><span class="font-label-sm text-label-sm">Meals</span></a><a class="flex flex-col items-center justify-center gap-1 w-14 h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="records" href="#"><span class="material-symbols-outlined text-[22px]">description</span><span class="font-label-sm text-label-sm">Records</span></a><a class="flex flex-col items-center justify-center gap-1 w-14 h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined text-[22px]">person</span><span class="font-label-sm text-label-sm">Profile</span></a></div></nav></body></html>

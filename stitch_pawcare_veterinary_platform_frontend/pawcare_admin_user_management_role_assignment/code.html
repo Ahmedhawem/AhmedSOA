@@ -1,0 +1,1264 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><title>PawCare Workspace</title><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary-fixed-variant": "#004f57", "surface-container-highest": "#d5e3ff", "on-secondary-fixed-variant": "#8c1520", "surface-tint": "#006874", "surface-container": "#e7eeff", "on-error-container": "#93000a", "primary-fixed": "#95f1ff", "inverse-on-surface": "#ebf1ff", "on-secondary-fixed": "#410006", "surface": "#f9f9ff", "tertiary-container": "#956c00", "on-tertiary-fixed": "#261900", "on-primary": "#ffffff", "inverse-primary": "#79d4e2", "primary": "#00646f", "on-tertiary-fixed-variant": "#5d4200", "surface-bright": "#f9f9ff", "background": "#f9f9ff", "inverse-surface": "#223148", "secondary-fixed": "#ffdad8", "outline": "#6e797b", "outline-variant": "#bdc9ca", "surface-container-low": "#f0f3ff", "tertiary-fixed": "#ffdea4", "on-surface": "#0c1c32", "on-secondary": "#ffffff", "on-primary-container": "#effdff", "on-primary-fixed": "#001f24", "on-background": "#0c1c32", "tertiary": "#765500", "error-container": "#ffdad6", "surface-variant": "#d5e3ff", "error": "#ba1a1a", "surface-dim": "#cbdbf9", "surface-container-high": "#dee8ff", "secondary-container": "#ff6b6b", "on-tertiary-container": "#fff9f5", "surface-container-lowest": "#ffffff", "on-tertiary": "#ffffff", "secondary": "#ae2f34", "primary-container": "#087f8c", "secondary-fixed-dim": "#ffb3b0", "on-error": "#ffffff", "primary-fixed-dim": "#79d4e2", "tertiary-fixed-dim": "#f4be4e", "on-surface-variant": "#3e494a", "on-secondary-container": "#6d0010" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-lg": "1.5rem", "space-md": "1rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "margin": "1.5rem", "gutter": "1.5rem" }, "fontFamily": { "label-sm": ["Manrope"], "body-lg": ["Manrope"], "body-md": ["Manrope"], "display-lg-mobile": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-lg": ["Manrope"], "headline-lg": ["Plus Jakarta Sans"], "title-lg": ["Plus Jakarta Sans"], "body-sm": ["Manrope"], "headline-md": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "label-md": ["Manrope"] }, "fontSize": { "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "title-lg": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }] } } } }</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(32,47,70,0.06)]"><div class="flex flex-col"><div class="h-20 px-space-lg flex items-center gap-space-sm"><img alt="Modern, friendly, and trustworthy vector-style logo for 'PawCare', a digital veterinary and pet-care platform. Combine a stylized paw print with a heart or subtle veterinary medical cross inside the main pad. Use Vibrant Teal (#087F8C) as the primary mark color, Coral (#FF6B6B) for the heart accent, and Midnight Navy (#202F46) for clean, rounded geometric typography. Clean white background, flat vector aesthetic, high contrast, no clutter.. Design context: - Primary color: #087f8c - Font: plusJakartaSans - Mode: light - Roundness: rounded-full . The logo should be visually consistent with these brand tokens." class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrA-DqKZEBjt0hNyVGogixgG0bec8GJslC6Tc7C3k2A5t7nFkABfHc2KqWE36VT-78qewAlHeDlPgZF3iKnh_xpm0bUzBx0SYbdTyepV89Gxj4dozjht4TgN2DRAilAXm4G4X4mj1uBzemQAA9wXbdkcXirX7KVVsMo4Ay_x7DcWlBIi07ts7p4xx6fc-m2XYrLwceKHWHczkd0Ynhtq9NTMcb-nFB0N0vlsRKPQEfOF"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight leading-none">PawCare</span><span class="font-label-sm text-label-sm text-on-surface-variant">Clinical &amp; Operations</span></div></div><div class="px-space-md py-space-xs"><div class="px-space-sm pb-space-xs font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Navigation</div><nav class="space-y-space-xs" data-active-classes="bg-primary-container text-on-primary font-bold shadow-[0_2px_8px_rgba(8,127,140,0.15)]"><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="clinical-overview" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="font-label-lg text-label-lg">Overview</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="veterinary-appointments" href="#"><span class="material-symbols-outlined text-[20px]">calendar_month</span><span class="font-label-lg text-label-lg">Appointments</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="patient-records" href="#"><span class="material-symbols-outlined text-[20px]">pets</span><span class="font-label-lg text-label-lg">Patients</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="treatments-and-vaccines" href="#"><span class="material-symbols-outlined text-[20px]">vaccines</span><span class="font-label-lg text-label-lg">Treatments &amp; Vaccines</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="telehealth-consultations" href="#"><span class="material-symbols-outlined text-[20px]">videocam</span><span class="font-label-lg text-label-lg">Consultations</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="clinic-governance" href="#"><span class="material-symbols-outlined text-[20px]">verified</span><span class="font-label-lg text-label-lg">Clinic Governance</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full transition-all bg-primary-container text-on-primary font-bold shadow-[0_2px_8px_rgba(8,127,140,0.15)]" data-path="user-management" href="#"><span class="material-symbols-outlined text-[20px]">manage_accounts</span><span class="font-label-lg text-label-lg">User Management</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="reports-and-audits" href="#"><span class="material-symbols-outlined text-[20px]">analytics</span><span class="font-label-lg text-label-lg">Reports &amp; Audits</span></a><a class="flex items-center gap-space-sm px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="clinic-settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span class="font-label-lg text-label-lg">Settings</span></a></nav></div></div><div class="p-space-md"><div class="p-space-sm rounded-DEFAULT bg-surface-container-low flex items-center justify-between"><div class="flex items-center gap-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col"><span class="font-label-md text-label-md text-on-surface leading-tight">Dr. Sarah Chen</span><span class="font-body-sm text-body-sm text-on-surface-variant">Lead Practitioner</span></div></div><span class="material-symbols-outlined text-on-surface-variant text-[20px]">expand_more</span></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-20 bg-surface-container-lowest/80 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(32,47,70,0.04)] flex items-center justify-between px-space-xl"><div class="flex items-center gap-space-sm"><img alt="Modern, friendly, and trustworthy vector-style logo for 'PawCare', a digital veterinary and pet-care platform. Combine a stylized paw print with a heart or subtle veterinary medical cross inside the main pad. Use Vibrant Teal (#087F8C) as the primary mark color, Coral (#FF6B6B) for the heart accent, and Midnight Navy (#202F46) for clean, rounded geometric typography. Clean white background, flat vector aesthetic, high contrast, no clutter.. Design context: - Primary color: #087f8c - Font: plusJakartaSans - Mode: light - Roundness: rounded-full . The logo should be visually consistent with these brand tokens." class="h-8 w-auto object-contain sm:hidden" src="https://lh3.googleusercontent.com/aida/ALJJyrA-DqKZEBjt0hNyVGogixgG0bec8GJslC6Tc7C3k2A5t7nFkABfHc2KqWE36VT-78qewAlHeDlPgZF3iKnh_xpm0bUzBx0SYbdTyepV89Gxj4dozjht4TgN2DRAilAXm4G4X4mj1uBzemQAA9wXbdkcXirX7KVVsMo4Ay_x7DcWlBIi07ts7p4xx6fc-m2XYrLwceKHWHczkd0Ynhtq9NTMcb-nFB0N0vlsRKPQEfOF"><div class="relative w-80"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">search</span><input class="w-full h-10 pl-9 pr-4 rounded-full bg-surface text-on-surface placeholder:text-on-surface-variant font-body-sm text-body-sm outline-none focus:ring-2 focus:ring-primary" placeholder="Search pet records, microchips, appointments..." type="text"></div></div><div class="flex items-center gap-space-md"><button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[20px]">notifications</span></button><button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[20px]">help</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="w-full pt-20 px-space-xl pb-space-xl bg-background min-h-screen"><div class="flex flex-col w-full">
+<!-- Persistent Simulation Banner -->
+<div class="w-full bg-surface-container-high text-on-surface rounded-DEFAULT p-space-sm mb-space-lg flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0" style="font-variation-settings: 'FILL' 1;">shield</span>
+<p class="font-label-sm text-label-sm tracking-wide text-on-surface truncate">
+<span class="font-headline-sm text-label-sm text-secondary font-bold uppercase">DEMO SIMULATION • DEMO-CLINIC-005</span>
+        — Fictional Admin Governance &amp; Identity Management. No real IAM directories, LDAP, or authentication providers modified.
+      </p>
+</div>
+<div class="flex items-center gap-space-xs flex-shrink-0 pl-space-sm">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-surface-container-lowest text-primary">Mock Vault: ACTIVE</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">lock</span>
+</div>
+</div>
+<!-- Header & KPI Executive Metrics -->
+<section class="mb-space-xl">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md mb-space-lg">
+<div>
+<div class="flex items-center gap-space-xs mb-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Access Control • IAM Directory</span>
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Live Governance Sync</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">User Management &amp; Role Quorum</h1>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="flex items-center gap-space-xs px-space-md py-2.5 rounded-full bg-surface-container-low hover:bg-surface-container text-primary font-label-lg text-label-lg shadow-sm transition-all" id="btn-export-csv">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Export Directory CSV</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-md py-2.5 rounded-full bg-primary-container text-on-primary hover:opacity-95 font-label-lg text-label-lg shadow-md transition-all" id="btn-invite-user">
+<span class="material-symbols-outlined text-[18px]">person_add</span>
+<span>+ Invite User (Demo)</span>
+</button>
+</div>
+</div>
+<!-- 5 Bento Metric Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-space-md">
+<!-- Total Users -->
+<div class="bg-surface-container-lowest p-space-md rounded-DEFAULT shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Total Platform Users</span>
+<span class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">groups</span>
+</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-on-surface font-bold leading-none mb-1">1,428</div>
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+<span>+12% MoM growth</span>
+</div>
+</div>
+</div>
+<!-- Pet Parents -->
+<div class="bg-surface-container-lowest p-space-md rounded-DEFAULT shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Pet Parents</span>
+<span class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">pets</span>
+</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-on-surface font-bold leading-none mb-1">1,180</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">82.6% platform share</p>
+</div>
+</div>
+<!-- Licensed Veterinarians -->
+<div class="bg-surface-container-lowest p-space-md rounded-DEFAULT shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Licensed Vets</span>
+<span class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">medical_services</span>
+</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-on-surface font-bold leading-none mb-1">184</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Across 24 active clinics</p>
+</div>
+</div>
+<!-- System Administrators -->
+<div class="bg-surface-container-lowest p-space-md rounded-DEFAULT shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Administrators</span>
+<span class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">security</span>
+</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-on-surface font-bold leading-none mb-1">6</div>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Protected Quorum
+          </span>
+</div>
+</div>
+<!-- Pending Verification -->
+<div class="bg-surface-container-lowest p-space-md rounded-DEFAULT shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Pending Review</span>
+<span class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[18px]">pending_actions</span>
+</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-on-surface font-bold leading-none mb-1">58</div>
+<p class="font-body-sm text-body-sm text-tertiary font-medium">Credential validation queue</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Filter & Search Controls Bar -->
+<section class="bg-surface-container-lowest p-space-md rounded-DEFAULT shadow-sm mb-space-lg flex flex-col xl:flex-row items-stretch xl:items-center justify-between gap-space-md">
+<!-- Search Field -->
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full h-11 pl-11 pr-4 rounded-full bg-surface-container-low text-on-surface placeholder:text-on-surface-variant font-body-md text-body-md outline-none" id="user-search-input" placeholder="Search by user name, email, guardian ID, or clinic affiliation..." type="text">
+</div>
+<!-- Dropdown Filters -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<!-- Role Filter -->
+<div class="flex items-center gap-1 px-3 py-2 bg-surface-container-low rounded-full">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">badge</span>
+<label class="font-label-sm text-label-sm text-on-surface-variant sr-only" for="filter-role">Role</label>
+<select class="bg-transparent font-label-md text-label-md text-on-surface outline-none cursor-pointer pr-1" id="filter-role">
+<option value="ALL">Role: All Roles</option>
+<option value="PET_PARENT">Pet Parent</option>
+<option value="VETERINARIAN">Veterinarian</option>
+<option value="ADMIN">Administrator</option>
+</select>
+</div>
+<!-- Status Filter -->
+<div class="flex items-center gap-1 px-3 py-2 bg-surface-container-low rounded-full">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">check_circle</span>
+<label class="font-label-sm text-label-sm text-on-surface-variant sr-only" for="filter-status">Status</label>
+<select class="bg-transparent font-label-md text-label-md text-on-surface outline-none cursor-pointer pr-1" id="filter-status">
+<option value="ALL">Status: All Statuses</option>
+<option value="ACTIVE">Active</option>
+<option value="PENDING">Pending Review</option>
+<option value="SUSPENDED">Suspended</option>
+</select>
+</div>
+<!-- Clinic Affiliation Filter -->
+<div class="flex items-center gap-1 px-3 py-2 bg-surface-container-low rounded-full">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">location_on</span>
+<label class="font-label-sm text-label-sm text-on-surface-variant sr-only" for="filter-clinic">Clinic</label>
+<select class="bg-transparent font-label-md text-label-md text-on-surface outline-none cursor-pointer pr-1" id="filter-clinic">
+<option value="ALL">Clinic: All Affiliations</option>
+<option value="Pine Valley">Pine Valley Feline Sanctuary</option>
+<option value="Metropolitan">Metropolitan Canine Hospital</option>
+<option value="Harbor">Harbor View Exotic Wellness</option>
+</select>
+</div>
+<button class="p-2 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface-variant transition-colors" id="btn-reset-filters" title="Reset Filters">
+<span class="material-symbols-outlined text-[20px]">filter_alt_off</span>
+</button>
+</div>
+</section>
+<!-- Comprehensive User Directory Table -->
+<section class="bg-surface-container-lowest rounded-DEFAULT shadow-sm overflow-hidden mb-space-xl">
+<div class="p-space-md flex items-center justify-between">
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface font-bold">Identity &amp; Credential Directory</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Showing active demo principals and federated user tokens</p>
+</div>
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant">
+<span>Displaying</span>
+<span class="font-bold text-on-surface">6 of 1,428</span>
+<span>Directory Records</span>
+</div>
+</div>
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left font-body-md text-body-md">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-3 px-space-md">User Principal &amp; Identity</th>
+<th class="py-3 px-space-md">Contact &amp; Affiliation</th>
+<th class="py-3 px-space-md">Assigned Role</th>
+<th class="py-3 px-space-md">Status</th>
+<th class="py-3 px-space-md">Registered</th>
+<th class="py-3 px-space-md">Last Active</th>
+<th class="py-3 px-space-md text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-low" id="directory-table-body">
+<!-- Row 1: Dr. Melissa Aris -->
+<tr class="user-row hover:bg-surface transition-colors cursor-pointer" data-active="4 mins ago" data-avatar="https://images.unsplash.com/photo-1594824813589-3221376d4957?w=160&amp;auto=format&amp;fit=crop&amp;q=80" data-clinic="Pine Valley Feline Sanctuary" data-email="m.aris@pinevalleyvet.org" data-id="USR-0941" data-license="VET-CA-88219-L" data-name="Dr. Melissa Aris" data-patients="142" data-registered="Jan 14, 2023" data-role="VETERINARIAN" data-status="ACTIVE">
+<td class="py-3.5 px-space-md">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-full object-cover shadow-sm flex-shrink-0" data-alt="Close up professional portrait of Dr. Melissa Aris, a warm veterinarian wearing a clinical teal scrub top with a subtle stethoscope in a clean modern clinic setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvjYzYGMOZdIssQJnbx4ABXigmQrvN2IBgkzUqH6gTHDK_dvtsHqIBjsRwYiER_h6pLdjIWfwndTQtqTWjtT2hUD-kKuq9omP83hHCd6auLWs7S0IA1PftBs6UIaF004lPvXPEH7NT-6jb7K5c1jx4NkbddFTpLdOO6ldbH33ZXRBXDP2IwjvaURVP_vQTZErKE-4QvF1PHd8ez03R7G7izjlIku8RuAtPfuGO7v0">
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Dr. Melissa Aris</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">ID: USR-0941 • Lead Vet</p>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<p class="font-body-md text-body-md text-on-surface truncate">m.aris@pinevalleyvet.org</p>
+<p class="font-body-sm text-body-sm text-primary font-medium truncate">Pine Valley Feline Sanctuary</p>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-label-md text-label-md bg-surface-container text-primary font-semibold">
+<span class="material-symbols-outlined text-[16px]">stethoscope</span>
+                Veterinarian
+              </span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-surface-container-high text-primary font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                Active
+              </span>
+</td>
+<td class="py-3.5 px-space-md font-body-sm text-body-sm text-on-surface-variant">Jan 14, 2023</td>
+<td class="py-3.5 px-space-md">
+<span class="font-body-sm text-body-sm text-on-surface font-medium">4 mins ago</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Clinic Terminal #3</p>
+</td>
+<td class="py-3.5 px-space-md text-right">
+<div class="flex items-center justify-end gap-space-xs"><button class="open-inspector-btn px-3 py-1.5 rounded-full bg-surface-container-low hover:bg-surface-container text-primary font-label-sm text-label-sm font-semibold transition-colors flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">manage_accounts</span><span>Change Role</span></button></div>
+</td>
+</tr>
+<!-- Row 2: Sarah Jenkins -->
+<tr class="user-row hover:bg-surface transition-colors cursor-pointer" data-active="2 hours ago" data-clinic="Pine Valley Feline Sanctuary" data-email="s.jenkins@guardianmail.io" data-id="USR-1182" data-license="N/A (Pet Guardian)" data-name="Sarah Jenkins" data-patients="Luna (Domestic Shorthair)" data-registered="May 22, 2023" data-role="PET_PARENT" data-status="ACTIVE">
+<td class="py-3.5 px-space-md">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-full object-cover shadow-sm flex-shrink-0" data-alt="Portrait of Sarah Jenkins, a friendly pet parent with soft lighting, natural smile, Warm Cream background tone, and modern approachable aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXDTKmTqUVIMLB4XBfJ7rkfVS36UxRoUWis67xlq0com0yCBTGCJHUkE7zktbEqgDA98TWZv_0qhGc0VVnWkZH0UiwgrbPrhlTQv9IwHm1B48l8u63KDiwYUhZYmffOLlTKmqH4xlYLuldhte4tErocPIiS7T6XO_yLMzI4HrYkfw-WpwjuA2OiWsMtHZ7YcJP73bYO-xFE97xs6iklhNnRPiRhgLOv1E8w4bbLlk">
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Sarah Jenkins</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">ID: USR-1182 • Guardian</p>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<p class="font-body-md text-body-md text-on-surface truncate">s.jenkins@guardianmail.io</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Guardian of Luna (Cat)</p>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant font-semibold">
+<span class="material-symbols-outlined text-[16px]">pets</span>
+                Pet Parent
+              </span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-surface-container-high text-primary font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                Active
+              </span>
+</td>
+<td class="py-3.5 px-space-md font-body-sm text-body-sm text-on-surface-variant">May 22, 2023</td>
+<td class="py-3.5 px-space-md">
+<span class="font-body-sm text-body-sm text-on-surface font-medium">2 hours ago</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Mobile Telehealth</p>
+</td>
+<td class="py-3.5 px-space-md text-right">
+<div class="flex items-center justify-end gap-space-xs"><button class="open-inspector-btn px-3 py-1.5 rounded-full bg-surface-container-low hover:bg-surface-container text-primary font-label-sm text-label-sm font-semibold transition-colors flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">manage_accounts</span><span>Change Role</span></button></div>
+</td>
+</tr>
+<!-- Row 3: Elena Rostova (Admin) -->
+<tr class="user-row hover:bg-surface transition-colors cursor-pointer" data-active="Now" data-clinic="Central HQ &amp; Governance" data-email="e.rostova@pawcare-ops.net" data-id="USR-0004" data-license="IAM-SEC-LEVEL-3" data-name="Elena Rostova" data-patients="Platform-Wide IAM" data-registered="Nov 01, 2022" data-role="ADMIN" data-status="ACTIVE">
+<td class="py-3.5 px-space-md">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-full object-cover shadow-sm flex-shrink-0" data-alt="Portrait of Elena Rostova, a confident female cyber governance administrator with sharp glasses in front of a warm slate studio background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcxKjMiZpaAOuQs610TuhCD9bebO407BXdpX4otJ5U0DyhZlUxM75j1rySraKJh0qF8kJeS3dt-fDds6H0JWmIlsVGGaBfnVhSJdwVD-gHcEiHqz3a8FHilvY_xwx3Dt7qSJIgJkAdr4npz3Dn9v6jgfQIvTn1NsTyZMoXHgmIvLus0311--ob792CIybM30Egx2Jf-x_E89fr4vS2sTR9XLnd-AM7JwCzgReS9d8">
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Elena Rostova</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">ID: USR-0004 • Quorum Signer</p>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<p class="font-body-md text-body-md text-on-surface truncate">e.rostova@pawcare-ops.net</p>
+<p class="font-body-sm text-body-sm text-secondary font-medium truncate">HQ Governance Quorum</p>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-label-md text-label-md bg-secondary-fixed text-on-secondary-fixed-variant font-bold">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">shield_person</span>
+                Admin
+              </span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-surface-container-high text-primary font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                Active
+              </span>
+</td>
+<td class="py-3.5 px-space-md font-body-sm text-body-sm text-on-surface-variant">Nov 01, 2022</td>
+<td class="py-3.5 px-space-md">
+<span class="font-body-sm text-body-sm text-primary font-semibold">Active Now</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">IAM Console #1</p>
+</td>
+<td class="py-3.5 px-space-md text-right">
+<div class="flex items-center justify-end gap-space-xs"><button class="open-inspector-btn px-3 py-1.5 rounded-full bg-secondary-fixed hover:bg-secondary-fixed-dim text-secondary font-label-sm text-label-sm font-semibold transition-colors flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">security</span><span>Manage Role</span></button></div>
+</td>
+</tr>
+<!-- Row 4: Dr. Keith Lin -->
+<tr class="user-row hover:bg-surface transition-colors cursor-pointer" data-active="1 day ago" data-clinic="Metropolitan Canine Hospital" data-email="k.lin@metrocanine.org" data-id="USR-0883" data-license="VET-OR-44109-S" data-name="Dr. Keith Lin" data-patients="89" data-registered="Mar 11, 2023" data-role="VETERINARIAN" data-status="ACTIVE">
+<td class="py-3.5 px-space-md">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-full object-cover shadow-sm flex-shrink-0" data-alt="Portrait of Dr. Keith Lin, an Asian male veterinarian smiling warmly in modern scrubs with friendly clinic lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdKFcBRzTAaHpT7ZidBVX29D8hEqGaT4oRjzXwZ-wcU36c-iavclXw8oDowp1ExbIqzogo9DbMXiNyWC2ZM9mCcpC74B7FG4ME1gT0f15yToCYQQVcb9mY3dZtD0NyM7VgTcPcxzzVaybHUPpOxrdUiSpn2Qy_SCikPjxyqRQzDGuvHPeQxFnYW-aBt0sm0zsF3gt7DCJgrIJR2xU4mIp46v2E-uERq2pTvl6hJRQ">
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Dr. Keith Lin</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">ID: USR-0883 • Orthopedic</p>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<p class="font-body-md text-body-md text-on-surface truncate">k.lin@metrocanine.org</p>
+<p class="font-body-sm text-body-sm text-primary font-medium truncate">Metropolitan Canine Hospital</p>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-label-md text-label-md bg-surface-container text-primary font-semibold">
+<span class="material-symbols-outlined text-[16px]">stethoscope</span>
+                Veterinarian
+              </span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-surface-container-high text-primary font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                Active
+              </span>
+</td>
+<td class="py-3.5 px-space-md font-body-sm text-body-sm text-on-surface-variant">Mar 11, 2023</td>
+<td class="py-3.5 px-space-md">
+<span class="font-body-sm text-body-sm text-on-surface font-medium">1 day ago</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Surgery Sync Web</p>
+</td>
+<td class="py-3.5 px-space-md text-right">
+<div class="flex items-center justify-end gap-space-xs"><button class="open-inspector-btn px-3 py-1.5 rounded-full bg-surface-container-low hover:bg-surface-container text-primary font-label-sm text-label-sm font-semibold transition-colors flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">manage_accounts</span><span>Change Role</span></button></div>
+</td>
+</tr>
+<!-- Row 5: David Vance -->
+<tr class="user-row hover:bg-surface transition-colors cursor-pointer" data-active="3 days ago" data-clinic="Harbor View Exotic Wellness" data-email="d.vance@fosterpaws.org" data-id="USR-1302" data-license="N/A (Foster Network)" data-name="David Vance" data-patients="Barnaby (Golden Retriever), Pip (Parakeet)" data-registered="Aug 09, 2023" data-role="PET_PARENT" data-status="ACTIVE">
+<td class="py-3.5 px-space-md">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-full object-cover shadow-sm flex-shrink-0" data-alt="Portrait of David Vance, a thoughtful foster pet parent holding a soft blanket, warm natural smile and clean indoor background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5k9f-3bBWwrJnZ2JNvkO5FzcAZbf7VQAOHHUlK3z4xuDuQe0mVgJOcuiQ9GXAiY81s2JPszE1ESrHtH-38IdOZwFvIVTlentPYAM8UAZFdoqTxhEgUxVrhCThLco5ZLxK-TDeACwFMIlAouuMalrmsYDzJEeTfGscXHjy4-skVDMeDPI0vOykqd6I2ALuUemPLAiIQ9is1aJRozX5mXUUA5RZTW0XRqAjGuq9lSs">
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface font-semibold truncate">David Vance</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">ID: USR-1302 • Foster Parent</p>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<p class="font-body-md text-body-md text-on-surface truncate">d.vance@fosterpaws.org</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Foster Guardian (2 Pets)</p>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant font-semibold">
+<span class="material-symbols-outlined text-[16px]">pets</span>
+                Pet Parent
+              </span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-surface-container-high text-primary font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                Active
+              </span>
+</td>
+<td class="py-3.5 px-space-md font-body-sm text-body-sm text-on-surface-variant">Aug 09, 2023</td>
+<td class="py-3.5 px-space-md">
+<span class="font-body-sm text-body-sm text-on-surface font-medium">3 days ago</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Mobile iOS</p>
+</td>
+<td class="py-3.5 px-space-md text-right">
+<div class="flex items-center justify-end gap-space-xs"><button class="open-inspector-btn px-3 py-1.5 rounded-full bg-surface-container-low hover:bg-surface-container text-primary font-label-sm text-label-sm font-semibold transition-colors flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">manage_accounts</span><span>Change Role</span></button></div>
+</td>
+</tr>
+<!-- Row 6: Marcus Brody (Pending Approval) -->
+<tr class="user-row hover:bg-surface transition-colors cursor-pointer" data-active="Pending Onboarding" data-clinic="Pine Valley Feline Sanctuary" data-email="m.brody@freemail.co" data-id="USR-1428" data-license="Pending Identity Verif." data-name="Marcus Brody" data-patients="Pending Pet Registration" data-registered="Yesterday" data-role="PET_PARENT" data-status="PENDING">
+<td class="py-3.5 px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary font-bold font-headline-sm text-[16px] flex-shrink-0">
+                  MB
+                </div>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Marcus Brody</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">ID: USR-1428 • Registrant</p>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<p class="font-body-md text-body-md text-on-surface truncate">m.brody@freemail.co</p>
+<p class="font-body-sm text-body-sm text-tertiary font-medium truncate">Pine Valley (Requested)</p>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant font-semibold">
+<span class="material-symbols-outlined text-[16px]">pets</span>
+                Pet Parent
+              </span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-tertiary-fixed text-on-tertiary-fixed-variant font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+                Pending Approval
+              </span>
+</td>
+<td class="py-3.5 px-space-md font-body-sm text-body-sm text-on-surface-variant">Yesterday</td>
+<td class="py-3.5 px-space-md">
+<span class="font-body-sm text-body-sm text-tertiary font-medium">Unverified</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Invited via Portal</p>
+</td>
+<td class="py-3.5 px-space-md text-right">
+<div class="flex items-center justify-end gap-space-xs"><button class="open-inspector-btn px-3 py-1.5 rounded-full bg-tertiary-fixed hover:bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm font-semibold transition-colors flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">how_to_reg</span><span>Review &amp; Assign</span></button></div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Pagination Footer -->
+<div class="p-space-md bg-surface-container-low flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+        Audit log index synced with SHA-256 Ledger node #005
+      </span>
+<div class="flex items-center gap-space-xs">
+<button class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm disabled:opacity-50" disabled="">Previous</button>
+<span class="font-label-sm text-label-sm text-primary font-bold px-2">Page 1 of 238</span>
+<button class="px-3 py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm transition-colors">Next</button>
+</div>
+</div>
+</section>
+<!-- Slide-Out User Inspection & Role Assignment Drawer / Modal Backdrop -->
+<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-sm z-50 opacity-0 pointer-events-none transition-opacity duration-300 flex justify-end" id="inspector-overlay">
+<!-- Drawer Panel -->
+<div class="w-full max-w-xl h-full bg-surface-container-lowest shadow-2xl flex flex-col translate-x-full transition-transform duration-300 ease-out overflow-y-auto" id="inspector-panel">
+<!-- Drawer Header -->
+<div class="p-space-md bg-surface-container-low flex items-center justify-between sticky top-0 z-10">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">admin_panel_settings</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">User Security Dossier</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Identity Governance &amp; Role Privilege Matrix</p>
+</div>
+</div>
+<button class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" id="close-drawer-btn">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Drawer Content -->
+<div class="p-space-lg space-y-space-lg flex-1">
+<!-- User Snapshot Card -->
+<div class="p-space-md bg-surface rounded-DEFAULT flex items-start justify-between shadow-sm">
+<div class="flex items-start gap-space-md">
+<div class="w-14 h-14 rounded-full overflow-hidden shadow-sm flex-shrink-0 bg-surface-container flex items-center justify-center font-bold text-primary" id="drawer-avatar-wrap">
+<img class="w-full h-full object-cover" data-alt="Portrait of Sarah Jenkins, pet parent with warm approachable look and soft lighting." id="drawer-avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvVHzwNsJ0ztVtiCcteLAJxj7wvK4TrJCVFYxHatg9uH1qTkjmrSwzQz8dhrAfSBuOdHPFwFkOyIU9eL84TEckcmeKnWt-SmR0qsRjH7Ubm4xI7spuhCCWehNDYgwcqWrBoLaocWCIC9iKvZf80ezUb-MHB_Wc1Q8PIvTBRTHsbw4ldtqO1SoVHbuADpK5WoiCfVt4XVEPVd0zqXLe9PpasBfo8W7KyLhq5JVfoEE">
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<h4 class="font-title-lg text-title-lg text-on-surface font-bold" id="drawer-user-name">Sarah Jenkins</h4>
+<span class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-surface-container-high text-primary font-medium" id="drawer-badge-status">Active</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant" id="drawer-user-email">s.jenkins@guardianmail.io</p>
+<div class="mt-space-xs flex flex-wrap gap-x-space-md gap-y-1 font-label-sm text-label-sm text-on-surface-variant">
+<span>Principal: <strong class="text-on-surface" id="drawer-user-id">USR-1182</strong></span>
+<span>Affiliation: <strong class="text-on-surface" id="drawer-user-clinic">Pine Valley Feline Sanctuary</strong></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Role Change Simulator -->
+<div class="p-space-md bg-surface rounded-DEFAULT shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<h5 class="font-title-lg text-title-lg text-on-surface font-bold">Simulate Role Reassignment</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Select an IAM role to inspect resulting authorization scopes</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[20px]">sync_alt</span>
+</div>
+<!-- Radio Chips -->
+<div class="grid grid-cols-3 gap-space-xs mb-space-md">
+<label class="cursor-pointer">
+<input class="peer sr-only" name="simulated-role" type="radio" value="PET_PARENT">
+<div class="px-3 py-2.5 rounded-DEFAULT bg-surface-container-low text-center peer-checked:bg-primary-container peer-checked:text-on-primary transition-all">
+<span class="material-symbols-outlined text-[20px] block mb-0.5">pets</span>
+<span class="font-label-md text-label-md font-semibold">Pet Parent</span>
+</div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="simulated-role" type="radio" value="VETERINARIAN">
+<div class="px-3 py-2.5 rounded-DEFAULT bg-surface-container-low text-center peer-checked:bg-primary-container peer-checked:text-on-primary transition-all">
+<span class="material-symbols-outlined text-[20px] block mb-0.5">stethoscope</span>
+<span class="font-label-md text-label-md font-semibold">Veterinarian</span>
+</div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="simulated-role" type="radio" value="ADMIN">
+<div class="px-3 py-2.5 rounded-DEFAULT bg-surface-container-low text-center peer-checked:bg-primary-container peer-checked:text-on-primary transition-all">
+<span class="material-symbols-outlined text-[20px] block mb-0.5">shield_person</span>
+<span class="font-label-md text-label-md font-semibold">Admin</span>
+</div>
+</label>
+</div>
+<!-- Permissions & Access Impact Dynamic Breakdown -->
+<div class="p-space-sm rounded-DEFAULT bg-surface-container-low space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Permissions Scope</span>
+<span class="font-label-sm text-label-sm text-primary font-bold" id="perm-count">3 Grants Active</span>
+</div>
+<ul class="space-y-1.5 font-body-sm text-body-sm text-on-surface" id="perm-list">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[16px]">check_circle</span>
+<span>Personal pet vaccination cards and booking telehealth</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[16px]">check_circle</span>
+<span>Self-service billing receipt download</span>
+</li>
+<li class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[16px]">cancel</span>
+<span>Prescription ordering restricted (Requires DEA/State Vet license)</span>
+</li>
+</ul>
+</div>
+<!-- Admin Safeguards Warning Callout -->
+<div class="mt-space-md p-space-sm rounded-DEFAULT bg-error-container text-on-error-container flex items-start gap-space-xs" id="admin-guard-warning">
+<span class="material-symbols-outlined text-[20px] flex-shrink-0 text-error">gavel</span>
+<div class="font-body-sm text-body-sm">
+<strong class="font-semibold block text-error">Admin Quorum Safeguard Active:</strong>
+              Admin privileges grant clinical audit ledger modification and license credential issuance. Self-assignment is prohibited. Last active admin is permanently protected from deactivation.
+            </div>
+</div>
+</div>
+<!-- Account Status & Suspension Controls -->
+<div class="p-space-md bg-surface rounded-DEFAULT shadow-sm">
+<h5 class="font-title-lg text-title-lg text-on-surface font-bold mb-1">Account Lifecycle &amp; Governance State</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">Toggle user access across all clinic booking systems and APIs</p>
+<div class="flex items-center justify-between p-space-sm bg-surface-container-low rounded-DEFAULT">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]" id="lifecycle-icon">verified_user</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-bold" id="lifecycle-label">Account is Active</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">All session tokens valid; SSO authorized</p>
+</div>
+</div>
+<button class="px-space-md py-2 rounded-full bg-secondary-fixed hover:bg-secondary-fixed-dim text-secondary font-label-md text-label-md font-semibold transition-colors" id="btn-toggle-suspend">
+              Suspend Account
+            </button>
+</div>
+</div>
+<!-- Audit Ledger of Role Changes -->
+<div class="p-space-md bg-surface rounded-DEFAULT shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<h5 class="font-title-lg text-title-lg text-on-surface font-bold">Role Audit Ledger</h5>
+<span class="font-label-sm text-label-sm font-mono text-on-surface-variant">LEDGER-SH-256</span>
+</div>
+<div class="space-y-space-sm">
+<div class="p-space-sm bg-surface-container-low rounded-DEFAULT font-body-sm text-body-sm space-y-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-primary font-bold">Actor: Elena Rostova (Admin)</span>
+<span class="text-on-surface-variant">Oct 14, 2023 • 09:12 UTC</span>
+</div>
+<p class="text-on-surface">Action: Affiliation linked to Pine Valley Feline Sanctuary with verified guardian ID.</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant font-mono truncate">Hash: 8f92a1c0d48b7762...e291</p>
+</div>
+<div class="p-space-sm bg-surface-container-low rounded-DEFAULT font-body-sm text-body-sm space-y-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-primary font-bold">Actor: Automated ID-Gov Worker</span>
+<span class="text-on-surface-variant">May 22, 2023 • 14:00 UTC</span>
+</div>
+<p class="text-on-surface">Action: Initial Role Provisioning [PET_PARENT] granted via patient onboarding.</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant font-mono truncate">Hash: 4c311bf980aa2102...99ad</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Drawer Action Footer -->
+<div class="p-space-md bg-surface-container-low sticky bottom-0 z-10 flex items-center justify-between shadow-lg">
+<button class="px-space-md py-2.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg transition-colors" id="btn-cancel-drawer">
+          Dismiss
+        </button>
+<button class="px-space-md py-2.5 rounded-full bg-primary-container text-on-primary hover:opacity-95 font-label-lg text-label-lg shadow-md transition-all flex items-center gap-space-xs" id="btn-commit-role"><span class="material-symbols-outlined text-[18px]">verified_user</span><span>Review &amp; Commit Role Change</span></button>
+</div>
+</div>
+</div><div class="fixed inset-0 bg-inverse-surface/50 backdrop-blur-sm z-50 opacity-0 pointer-events-none transition-opacity duration-200 flex items-center justify-center p-space-md" id="role-confirm-modal">
+  <div class="w-full max-w-lg bg-surface-container-lowest rounded-xl shadow-2xl border border-surface-container overflow-hidden transform scale-95 transition-all duration-200" id="role-confirm-card">
+    <!-- Header -->
+    <div class="px-space-lg py-space-md bg-surface-container-low border-b border-surface-container flex items-center justify-between">
+      <div class="flex items-center gap-space-sm">
+        <div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center flex-shrink-0">
+          <span class="material-symbols-outlined text-[22px]">shield_person</span>
+        </div>
+        <div>
+          <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">Confirm Role Reassignment</h3>
+          <p class="font-label-sm text-label-sm text-on-surface-variant">Identity Governance &amp; Privilege Safeguards</p>
+        </div>
+      </div>
+      <button type="button" class="w-8 h-8 rounded-full bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" id="modal-close-btn">
+        <span class="material-symbols-outlined text-[18px]">close</span>
+      </button>
+    </div>
+
+    <div class="p-space-lg space-y-space-md">
+      <!-- User Profile Identity Banner -->
+      <div class="p-space-sm bg-surface-container-low rounded-DEFAULT flex items-center gap-space-md">
+        <div class="w-12 h-12 rounded-full overflow-hidden flex-shrink-0 bg-surface-container flex items-center justify-center font-bold text-primary text-headline-sm" id="modal-user-avatar-wrap">
+          <img class="w-full h-full object-cover" id="modal-user-avatar" src="" alt="User avatar">
+        </div>
+        <div class="min-w-0 flex-1">
+          <div class="flex items-center gap-space-xs">
+            <h4 class="font-title-lg text-title-lg text-on-surface font-bold truncate" id="modal-user-name">User Name</h4>
+            <span class="px-2 py-0.5 rounded-full font-mono text-label-sm text-on-surface-variant bg-surface-container" id="modal-user-id">USR-0000</span>
+          </div>
+          <p class="font-body-sm text-body-sm text-on-surface-variant truncate" id="modal-user-email">email@example.com</p>
+        </div>
+      </div>
+
+      <!-- Old vs New Role Comparison Badge Strip -->
+      <div class="flex items-center justify-between p-space-sm bg-surface rounded-DEFAULT border border-surface-container-high">
+        <div class="flex-1 text-center">
+          <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block mb-1">Current Role</span>
+          <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full font-label-md text-label-md font-semibold" id="modal-old-role-badge">
+            <span class="material-symbols-outlined text-[16px]" id="modal-old-role-icon">pets</span>
+            <span id="modal-old-role-text">Pet Parent</span>
+          </span>
+        </div>
+        <div class="px-space-xs text-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[24px]">arrow_forward</span>
+        </div>
+        <div class="flex-1 text-center">
+          <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block mb-1">Proposed Role</span>
+          <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full font-label-md text-label-md font-semibold" id="modal-new-role-badge">
+            <span class="material-symbols-outlined text-[16px]" id="modal-new-role-icon">stethoscope</span>
+            <span id="modal-new-role-text">Veterinarian</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Actor Context & Self-Privilege Info -->
+      <div class="flex items-center justify-between px-space-sm py-1.5 rounded-DEFAULT bg-surface-container-low text-label-sm text-on-surface-variant font-label-sm">
+        <span class="flex items-center gap-1">
+          <span class="material-symbols-outlined text-[16px] text-primary">account_circle</span>
+          <span>Auditor Context: <strong class="text-on-surface">Dr. Sarah Chen (Lead Practitioner)</strong></span>
+        </span>
+        <span class="text-primary font-mono text-[11px]">SESSION #GOV-9021</span>
+      </div>
+
+      <!-- Last-Admin Governance Error Block (Dynamic) -->
+      <div class="hidden p-space-md rounded-DEFAULT bg-error-container text-on-error-container border border-error/30" id="last-admin-barrier">
+        <div class="flex items-start gap-space-sm">
+          <span class="material-symbols-outlined text-error text-[24px] flex-shrink-0" style="font-variation-settings: 'FILL' 1;">block</span>
+          <div class="space-y-1 font-body-sm text-body-sm">
+            <p class="font-bold text-error text-label-lg">Action Prohibited: Last Administrator Quorum Lock</p>
+            <p>Cannot reassign or demote the last remaining active Administrator (<strong id="last-admin-target-name">Elena Rostova</strong>). Platform governance requires at least one active quorum signer at all times to maintain cryptographic custody.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Self-Demotion / Alteration Warning Block (Dynamic) -->
+      <div class="hidden p-space-md rounded-DEFAULT bg-error-container text-on-error-container border border-error/30" id="self-privilege-barrier">
+        <div class="flex items-start gap-space-sm">
+          <span class="material-symbols-outlined text-error text-[24px] flex-shrink-0">gavel</span>
+          <div class="space-y-1 font-body-sm text-body-sm">
+            <p class="font-bold text-error text-label-lg">Self-Privilege Prevention Safeguard</p>
+            <p>Admins cannot alter their own active administrative credentials or self-assign escalated roles without multi-party quorum signature.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Prominent Admin Privilege Warning (Dynamic) -->
+      <div class="hidden p-space-md rounded-DEFAULT bg-secondary-fixed/50 border border-secondary text-on-surface space-y-1" id="admin-elevation-warning">
+        <div class="flex items-center gap-1.5 text-secondary font-bold font-label-lg text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">warning</span>
+          <span>Elevated Governance Quorum Warning</span>
+        </div>
+        <p class="font-body-sm text-body-sm text-on-surface leading-snug">
+          This grants full access to clinic licensing approvals, audit ledgers, and credential revocation across all 24 partner clinics.
+        </p>
+      </div>
+
+      <!-- Permission Impact Summary -->
+      <div class="p-space-sm rounded-DEFAULT bg-surface-container-low space-y-2" id="modal-perm-impact-container">
+        <div class="flex items-center justify-between">
+          <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Authorization Impact Summary</span>
+          <span class="font-label-sm text-label-sm text-primary font-bold" id="modal-perm-summary-tag">Delta Analysis</span>
+        </div>
+        <ul class="space-y-1.5 font-body-sm text-body-sm" id="modal-perm-impact-list">
+          <!-- Dynamic list items inserted via script -->
+        </ul>
+      </div>
+    </div>
+
+    <!-- Modal Footer Actions -->
+    <div class="px-space-lg py-space-md bg-surface-container-low border-t border-surface-container flex items-center justify-end gap-space-sm">
+      <button type="button" class="px-space-md py-2.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg transition-colors" id="modal-cancel-btn">
+        Cancel
+      </button>
+      <button type="button" class="px-space-md py-2.5 rounded-full bg-primary-container text-on-primary hover:opacity-95 font-label-lg text-label-lg shadow-md transition-all flex items-center gap-space-xs" id="modal-confirm-btn">
+        <span class="material-symbols-outlined text-[18px]">verified</span>
+        <span id="modal-confirm-btn-text">Confirm Role Change</span>
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Notification Toast Container -->
+<!-- Role Change Governance Confirmation Modal -->
+<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-sm z-50 opacity-0 pointer-events-none transition-opacity duration-300 flex items-center justify-center p-space-md" id="role-gov-modal">
+  <div class="w-full max-w-lg bg-surface-container-lowest rounded-DEFAULT shadow-2xl overflow-hidden flex flex-col transition-all duration-300 transform scale-95" id="role-gov-modal-card">
+    <!-- Modal Header -->
+    <div class="p-space-md bg-surface-container-low flex items-center justify-between border-b border-surface-container">
+      <div class="flex items-center gap-space-xs">
+        <span class="material-symbols-outlined text-primary text-[22px]">policy</span>
+        <div>
+          <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">Governance Role Mutation Quorum</h3>
+          <p class="font-label-sm text-label-sm text-on-surface-variant">Cryptographic Policy Verification</p>
+        </div>
+      </div>
+      <button class="w-8 h-8 rounded-full bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant transition-colors" id="modal-close-btn">
+        <span class="material-symbols-outlined text-[18px]">close</span>
+      </button>
+    </div>
+    
+    <!-- Modal Body -->
+    <div class="p-space-md space-y-space-md overflow-y-auto max-h-[75vh]">
+      <!-- Target User Summary Banner -->
+      <div class="p-space-sm rounded-DEFAULT bg-surface-container-low flex items-center justify-between">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-label-lg text-label-lg font-bold text-on-surface" id="modal-target-name">Elena Rostova</span>
+            <span class="font-mono font-label-sm text-label-sm text-on-surface-variant" id="modal-target-id">USR-0004</span>
+          </div>
+          <p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Current: <span class="font-semibold text-on-surface" id="modal-curr-role">Admin</span> ➔ Proposed: <span class="font-bold text-primary" id="modal-prop-role">Pet Parent</span></p>
+        </div>
+        <span class="material-symbols-outlined text-on-surface-variant text-[24px]">swap_horiz</span>
+      </div>
+
+      <!-- Barrier 1: Last Active Admin Protected -->
+      <div class="p-space-sm rounded-DEFAULT bg-error-container text-on-error-container hidden flex items-start gap-space-xs" id="last-admin-barrier">
+        <span class="material-symbols-outlined text-error text-[22px] flex-shrink-0" style="font-variation-settings: 'FILL' 1;">gavel</span>
+        <div class="font-body-sm text-body-sm">
+          <strong class="font-bold block text-error font-headline-sm text-[14px]">Immutable Quorum Violation (Barrier #004):</strong>
+          <span id="last-admin-notice-text">Elena Rostova is registered as the Primary Root Quorum Signer for node #005. Demoting or deactivating the last active Admin breaks cryptographic governance integrity and is prohibited by policy.</span>
+        </div>
+      </div>
+
+      <!-- Barrier 2: Self-Privilege / Self-Elevation -->
+      <div class="p-space-sm rounded-DEFAULT bg-error-container text-on-error-container hidden flex items-start gap-space-xs" id="self-privilege-barrier">
+        <span class="material-symbols-outlined text-error text-[22px] flex-shrink-0" style="font-variation-settings: 'FILL' 1;">lock_person</span>
+        <div class="font-body-sm text-body-sm">
+          <strong class="font-bold block text-error font-headline-sm text-[14px]">Self-Privilege Alteration Prohibited:</strong>
+          <span>Actors cannot mutate or escalate their own security dossier (Dr. Sarah Chen). A separate peer administrator in the quorum must attest and execute this role migration.</span>
+        </div>
+      </div>
+
+      <!-- Barrier/Notice 3: Elevation to Admin Warning -->
+      <div class="p-space-sm rounded-DEFAULT bg-secondary-fixed text-on-secondary-fixed-variant hidden flex items-start gap-space-xs" id="admin-elevation-warning">
+        <span class="material-symbols-outlined text-secondary text-[22px] flex-shrink-0" style="font-variation-settings: 'FILL' 1;">security</span>
+        <div class="font-body-sm text-body-sm">
+          <strong class="font-bold block text-secondary font-headline-sm text-[14px]">Elevated Quorum Attestation:</strong>
+          <span>Granting Administrator clearance assigns full write access to clinical ledger records, node attestations, and security audits across all clinics.</span>
+        </div>
+      </div>
+
+      <!-- Permission Impact Differential -->
+      <div class="space-y-1.5">
+        <h4 class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Differential Permissions Scope</h4>
+        <ul class="p-space-sm rounded-DEFAULT bg-surface-container-low space-y-2 font-body-sm text-body-sm" id="modal-perm-impact-list">
+        </ul>
+      </div>
+    </div>
+
+    <!-- Modal Footer -->
+    <div class="p-space-md bg-surface-container-low flex items-center justify-end gap-space-sm border-t border-surface-container">
+      <button class="px-space-md py-2 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" id="modal-cancel-btn">
+        Cancel
+      </button>
+      <button class="px-space-md py-2 rounded-full bg-primary-container text-on-primary hover:opacity-95 font-label-md text-label-md font-bold shadow-md transition-all flex items-center gap-1.5 disabled:opacity-50 disabled:pointer-events-none" id="modal-confirm-btn">
+        <span class="material-symbols-outlined text-[16px]">verified</span>
+        <span>Attest &amp; Commit Change</span>
+      </button>
+    </div>
+  </div>
+</div><div class="fixed bottom-6 right-6 z-50 pointer-events-none transform translate-y-20 opacity-0 transition-all duration-300 flex items-center gap-space-sm px-space-md py-3 rounded-full bg-inverse-surface text-inverse-on-surface shadow-xl" id="toast-notification">
+<span class="material-symbols-outlined text-primary-fixed text-[20px]" id="toast-icon">check_circle</span>
+<span class="font-label-lg text-label-lg" id="toast-message">Role mutation committed to audit ledger.</span>
+</div>
+</div>
+<script>
+  (function initUserManagementConsole() {
+    // DOM elements
+    const tableBody = document.getElementById('directory-table-body');
+    const searchInput = document.getElementById('user-search-input');
+    const filterRole = document.getElementById('filter-role');
+    const filterStatus = document.getElementById('filter-status');
+    const filterClinic = document.getElementById('filter-clinic');
+    const btnResetFilters = document.getElementById('btn-reset-filters');
+    const inspectorOverlay = document.getElementById('inspector-overlay');
+    const inspectorPanel = document.getElementById('inspector-panel');
+    const closeDrawerBtn = document.getElementById('close-drawer-btn');
+    const btnCancelDrawer = document.getElementById('btn-cancel-drawer');
+    const btnCommitRole = document.getElementById('btn-commit-role');
+    const btnToggleSuspend = document.getElementById('btn-toggle-suspend');
+    const btnExportCSV = document.getElementById('btn-export-csv');
+    const btnInviteUser = document.getElementById('btn-invite-user');
+
+    // Drawer fields
+    const drawerUserName = document.getElementById('drawer-user-name');
+    const drawerUserEmail = document.getElementById('drawer-user-email');
+    const drawerUserId = document.getElementById('drawer-user-id');
+    const drawerUserClinic = document.getElementById('drawer-user-clinic');
+    const drawerBadgeStatus = document.getElementById('drawer-badge-status');
+    const lifecycleLabel = document.getElementById('lifecycle-label');
+    const lifecycleIcon = document.getElementById('lifecycle-icon');
+    const permCount = document.getElementById('perm-count');
+    const permList = document.getElementById('perm-list');
+    const radioRoles = document.querySelectorAll('input[name="simulated-role"]');
+    const toast = document.getElementById('toast-notification');
+    const toastMessage = document.getElementById('toast-message');
+
+    let currentSelectedRow = null;
+
+    // Toast helper
+    function showToast(msg) {
+      if (!toast) return;
+      toastMessage.textContent = msg;
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+      setTimeout(() => {
+        toast.classList.remove('translate-y-0', 'opacity-100');
+        toast.classList.add('translate-y-20', 'opacity-0');
+      }, 3400);
+    }
+
+    // Role definitions for simulator
+    const rolePermissions = {
+      PET_PARENT: {
+        count: '3 Grants Active',
+        items: [
+          { granted: true, text: 'Personal pet vaccination cards and telehealth scheduling' },
+          { granted: true, text: 'Self-service billing receipt and profile updates' },
+          { granted: false, text: 'Prescription ordering restricted (Requires DEA/State Vet license)' }
+        ]
+      },
+      VETERINARIAN: {
+        count: '11 Grants Active',
+        items: [
+          { granted: true, text: 'EHR full write access, vaccine administration & clinical notes' },
+          { granted: true, text: 'Rx digital signature & DEA scheduled compound ordering' },
+          { granted: true, text: 'Telehealth room triage host controls & real-time telemetry' },
+          { granted: false, text: 'Central IAM admin ledger alteration restricted' }
+        ]
+      },
+      ADMIN: {
+        count: '32 Grants (Full Quorum)',
+        items: [
+          { granted: true, text: 'Platform-wide IAM role provisioning & credential auditing' },
+          { granted: true, text: 'Cryptographic security ledger inspection & node attestation' },
+          { granted: true, text: 'Clinic franchise onboarding & billing routing oversight' },
+          { granted: true, text: 'Root security token revocation & session termination' }
+        ]
+      }
+    };
+
+    function updateSimulatorUI(roleKey) {
+      const config = rolePermissions[roleKey] || rolePermissions.PET_PARENT;
+      permCount.textContent = config.count;
+      permList.innerHTML = '';
+      config.items.forEach(item => {
+        const li = document.createElement('li');
+        li.className = 'flex items-center gap-2 ' + (item.granted ? 'text-on-surface' : 'text-on-surface-variant');
+        li.innerHTML = `
+          <span class="material-symbols-outlined ${item.granted ? 'text-primary' : 'text-secondary'} text-[16px]">
+            ${item.granted ? 'check_circle' : 'cancel'}
+          </span>
+          <span>${item.text}</span>
+        `;
+        permList.appendChild(li);
+      });
+    }
+
+    // Drawer open / close
+    function openDrawer(row) {
+      currentSelectedRow = row;
+      const name = row.getAttribute('data-name');
+      const email = row.getAttribute('data-email');
+      const id = row.getAttribute('data-id');
+      const clinic = row.getAttribute('data-clinic');
+      const role = row.getAttribute('data-role');
+      const status = row.getAttribute('data-status');
+
+      drawerUserName.textContent = name;
+      drawerUserEmail.textContent = email;
+      drawerUserId.textContent = id;
+      drawerUserClinic.textContent = clinic;
+      drawerBadgeStatus.textContent = status;
+
+      // Status styling
+      if (status === 'ACTIVE') {
+        drawerBadgeStatus.className = 'px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-surface-container-high text-primary font-medium';
+        lifecycleLabel.textContent = 'Account is Active';
+        lifecycleIcon.textContent = 'verified_user';
+        lifecycleIcon.className = 'material-symbols-outlined text-primary text-[22px]';
+        btnToggleSuspend.textContent = 'Suspend Account';
+        btnToggleSuspend.className = 'px-space-md py-2 rounded-full bg-secondary-fixed hover:bg-secondary-fixed-dim text-secondary font-label-md text-label-md font-semibold transition-colors';
+      } else {
+        drawerBadgeStatus.className = 'px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-tertiary-fixed text-on-tertiary-fixed-variant font-semibold';
+        lifecycleLabel.textContent = 'Account Suspended / Pending';
+        lifecycleIcon.textContent = 'error';
+        lifecycleIcon.className = 'material-symbols-outlined text-secondary text-[22px]';
+        btnToggleSuspend.textContent = 'Reactivate Account';
+        btnToggleSuspend.className = 'px-space-md py-2 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-primary font-label-md text-label-md font-semibold transition-colors';
+      }
+
+      // Check the simulated radio
+      radioRoles.forEach(r => {
+        r.checked = (r.value === role);
+      });
+      updateSimulatorUI(role);
+
+      // Show drawer
+      inspectorOverlay.classList.remove('pointer-events-none', 'opacity-0');
+      inspectorOverlay.classList.add('opacity-100');
+      inspectorPanel.classList.remove('translate-x-full');
+      inspectorPanel.classList.add('translate-x-0');
+    }
+
+    function closeDrawer() {
+      inspectorPanel.classList.remove('translate-x-0');
+      inspectorPanel.classList.add('translate-x-full');
+      inspectorOverlay.classList.remove('opacity-100');
+      inspectorOverlay.classList.add('opacity-0');
+      setTimeout(() => {
+        inspectorOverlay.classList.add('pointer-events-none');
+      }, 300);
+    }
+
+    // Attach row inspection handlers
+    document.querySelectorAll('.user-row').forEach(row => {
+      row.addEventListener('click', (e) => {
+        openDrawer(row);
+      });
+    });
+
+    closeDrawerBtn?.addEventListener('click', closeDrawer);
+    btnCancelDrawer?.addEventListener('click', closeDrawer);
+    inspectorOverlay?.addEventListener('click', (e) => {
+      if (e.target === inspectorOverlay) closeDrawer();
+    });
+
+    // Simulator role radio change
+    radioRoles.forEach(radio => {
+      radio.addEventListener('change', (e) => {
+        updateSimulatorUI(e.target.value);
+      });
+    });
+
+    // Commit Role Simulation
+    btnCommitRole?.addEventListener('click', () => {
+      const selectedRole = document.querySelector('input[name="simulated-role"]:checked')?.value || 'PET_PARENT';
+      if (currentSelectedRow) {
+        currentSelectedRow.setAttribute('data-role', selectedRole);
+        // Find role cell badge
+        const badgeCell = currentSelectedRow.querySelector('td:nth-child(3)');
+        if (badgeCell) {
+          if (selectedRole === 'ADMIN') {
+            badgeCell.innerHTML = `
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-label-md text-label-md bg-secondary-fixed text-on-secondary-fixed-variant font-bold">
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">shield_person</span>
+                Admin
+              </span>
+            `;
+          } else if (selectedRole === 'VETERINARIAN') {
+            badgeCell.innerHTML = `
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-label-md text-label-md bg-surface-container text-primary font-semibold">
+                <span class="material-symbols-outlined text-[16px]">stethoscope</span>
+                Veterinarian
+              </span>
+            `;
+          } else {
+            badgeCell.innerHTML = `
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant font-semibold">
+                <span class="material-symbols-outlined text-[16px]">pets</span>
+                Pet Parent
+              </span>
+            `;
+          }
+        }
+      }
+      closeDrawer();
+      showToast(`Role updated to ${selectedRole} & cryptographic ledger attested.`);
+    });
+
+    // Suspend Toggle
+    btnToggleSuspend?.addEventListener('click', () => {
+      if (!currentSelectedRow) return;
+      const currentStatus = currentSelectedRow.getAttribute('data-status');
+      const newStatus = (currentStatus === 'ACTIVE') ? 'SUSPENDED' : 'ACTIVE';
+      currentSelectedRow.setAttribute('data-status', newStatus);
+
+      const statusCell = currentSelectedRow.querySelector('td:nth-child(4)');
+      if (statusCell) {
+        if (newStatus === 'ACTIVE') {
+          statusCell.innerHTML = `
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-surface-container-high text-primary font-medium">
+              <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+              Active
+            </span>
+          `;
+        } else {
+          statusCell.innerHTML = `
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-secondary-fixed text-secondary font-medium">
+              <span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Suspended
+            </span>
+          `;
+        }
+      }
+      closeDrawer();
+      showToast(`User status modified to ${newStatus}. Access tokens refreshed.`);
+    });
+
+    // Search and Filter logic
+    function filterTable() {
+      const q = (searchInput?.value || '').toLowerCase().trim();
+      const roleFilterVal = filterRole?.value || 'ALL';
+      const statusFilterVal = filterStatus?.value || 'ALL';
+      const clinicFilterVal = filterClinic?.value || 'ALL';
+
+      const rows = document.querySelectorAll('.user-row');
+      rows.forEach(row => {
+        const name = (row.getAttribute('data-name') || '').toLowerCase();
+        const email = (row.getAttribute('data-email') || '').toLowerCase();
+        const id = (row.getAttribute('data-id') || '').toLowerCase();
+        const clinic = row.getAttribute('data-clinic') || '';
+        const role = row.getAttribute('data-role') || '';
+        const status = row.getAttribute('data-status') || '';
+
+        const matchesQuery = !q || name.includes(q) || email.includes(q) || id.includes(q) || clinic.toLowerCase().includes(q);
+        const matchesRole = (roleFilterVal === 'ALL') || (role === roleFilterVal);
+        const matchesStatus = (statusFilterVal === 'ALL') || (status === statusFilterVal);
+        const matchesClinic = (clinicFilterVal === 'ALL') || clinic.toLowerCase().includes(clinicFilterVal.toLowerCase());
+
+        if (matchesQuery && matchesRole && matchesStatus && matchesClinic) {
+          row.style.display = '';
+        } else {
+          row.style.display = 'none';
+        }
+      });
+    }
+
+    searchInput?.addEventListener('input', filterTable);
+    filterRole?.addEventListener('change', filterTable);
+    filterStatus?.addEventListener('change', filterTable);
+    filterClinic?.addEventListener('change', filterTable);
+
+    btnResetFilters?.addEventListener('click', () => {
+      if (searchInput) searchInput.value = '';
+      if (filterRole) filterRole.value = 'ALL';
+      if (filterStatus) filterStatus.value = 'ALL';
+      if (filterClinic) filterClinic.value = 'ALL';
+      filterTable();
+      showToast('Filters reset to default view.');
+    });
+
+    // Mock button actions
+    btnExportCSV?.addEventListener('click', () => {
+      showToast('Directory CSV exported with 1,428 demo tokens.');
+    });
+
+    btnInviteUser?.addEventListener('click', () => {
+      showToast('Demo invitation modal dispatched: User onboarding token generated.');
+    });
+  })();
+</script><script>
+  (function initRoleGovernanceModal() {
+    const modal = document.getElementById('role-gov-modal');
+    const modalCloseBtn = document.getElementById('modal-close-btn');
+    const modalCancelBtn = document.getElementById('modal-cancel-btn');
+    const modalConfirmBtn = document.getElementById('modal-confirm-btn');
+    const modalTargetName = document.getElementById('modal-target-name');
+    const modalTargetId = document.getElementById('modal-target-id');
+    const modalCurrRole = document.getElementById('modal-curr-role');
+    const modalPropRole = document.getElementById('modal-prop-role');
+    const lastAdminBarrier = document.getElementById('last-admin-barrier');
+    const selfPrivilegeBarrier = document.getElementById('self-privilege-barrier');
+    const adminElevationWarning = document.getElementById('admin-elevation-warning');
+    const permImpactList = document.getElementById('modal-perm-impact-list');
+    const btnCommitRole = document.getElementById('btn-commit-role');
+
+    let pendingRoleChange = null;
+
+    const permProfiles = {
+      PET_PARENT: {
+        label: 'Pet Parent',
+        grants: ['Personal pet vaccination cards & telehealth booking', 'Self-service billing receipt download'],
+        revocations: ['Direct EHR write access & patient medical charting', 'Prescription ordering (Requires DEA/State license)', 'Clinic administrative governance ledger attestation']
+      },
+      VETERINARIAN: {
+        label: 'Veterinarian',
+        grants: ['EHR full write access, vaccine administration & clinical notes', 'Rx digital signature & DEA scheduled compound ordering', 'Telehealth room triage host controls'],
+        revocations: ['Platform IAM master key attestation & root token revocations']
+      },
+      ADMIN: {
+        label: 'Admin',
+        grants: ['Clinic licensing approvals & state veterinary registry sync', 'Cryptographic clinical audit ledger attestation & quorum signing', 'Platform-wide IAM role provisioning & credential auditing', 'Franchise billing routing and root session controls'],
+        revocations: ['Direct prescription issuance without separate practitioner signature']
+      }
+    };
+
+    function closeModal() {
+      if (!modal) return;
+      modal.classList.add('opacity-0', 'pointer-events-none');
+      modal.classList.remove('opacity-100');
+      pendingRoleChange = null;
+    }
+
+    function openGovernanceModal(targetUser, proposedRole) {
+      pendingRoleChange = { targetUser, proposedRole };
+      const currRole = targetUser.role;
+      
+      modalTargetName.textContent = targetUser.name;
+      modalTargetId.textContent = targetUser.id;
+      modalCurrRole.textContent = currRole;
+      modalPropRole.textContent = proposedRole;
+
+      let isBlocked = false;
+
+      // 1. Last Active Admin Barrier Check
+      const isLastAdmin = (targetUser.id === 'USR-0004' || targetUser.name.toLowerCase().includes('elena rostova')) && proposedRole.toUpperCase() !== 'ADMIN';
+      if (isLastAdmin) {
+        lastAdminBarrier.classList.remove('hidden');
+        lastAdminBarrier.classList.add('flex');
+        isBlocked = true;
+      } else {
+        lastAdminBarrier.classList.add('hidden');
+        lastAdminBarrier.classList.remove('flex');
+      }
+
+      // 2. Self-Privilege Check (Logged in user Dr. Sarah Chen)
+      const isSelf = targetUser.name.toLowerCase().includes('sarah chen') || targetUser.id === 'USR-CURRENT';
+      if (isSelf) {
+        selfPrivilegeBarrier.classList.remove('hidden');
+        selfPrivilegeBarrier.classList.add('flex');
+        isBlocked = true;
+      } else {
+        selfPrivilegeBarrier.classList.add('hidden');
+        selfPrivilegeBarrier.classList.remove('flex');
+      }
+
+      // 3. Admin Elevation Notice
+      if (proposedRole.toUpperCase() === 'ADMIN' && currRole.toUpperCase() !== 'ADMIN') {
+        adminElevationWarning.classList.remove('hidden');
+        adminElevationWarning.classList.add('flex');
+      } else {
+        adminElevationWarning.classList.add('hidden');
+        adminElevationWarning.classList.remove('flex');
+      }
+
+      // Populate Permissions Impact List
+      permImpactList.innerHTML = '';
+      const propProfile = permProfiles[proposedRole.toUpperCase()] || permProfiles.PET_PARENT;
+      
+      (propProfile.grants || []).forEach(grant => {
+        const li = document.createElement('li');
+        li.className = 'flex items-center gap-2 text-on-surface';
+        li.innerHTML = `<span class="material-symbols-outlined text-primary text-[16px]">add_circle</span><span><strong>Granted:</strong> ${grant}</span>`;
+        permImpactList.appendChild(li);
+      });
+
+      (propProfile.revocations || []).forEach(rev => {
+        const li = document.createElement('li');
+        li.className = 'flex items-center gap-2 text-on-surface-variant';
+        li.innerHTML = `<span class="material-symbols-outlined text-secondary text-[16px]">do_not_disturb_on</span><span><strong>Revoked:</strong> ${rev}</span>`;
+        permImpactList.appendChild(li);
+      });
+
+      // Enable/Disable confirm button
+      modalConfirmBtn.disabled = isBlocked;
+
+      // Show modal
+      modal.classList.remove('opacity-0', 'pointer-events-none');
+      modal.classList.add('opacity-100');
+    }
+
+    // Intercept Commit button from drawer
+    if (btnCommitRole) {
+      btnCommitRole.addEventListener('click', (e) => {
+        e.stopImmediatePropagation();
+        const selectedRadio = document.querySelector('input[name="simulated-role"]:checked');
+        const proposedRole = selectedRadio ? selectedRadio.value : 'PET_PARENT';
+        
+        const drawerUserId = document.getElementById('drawer-user-id')?.textContent.trim() || '';
+        const drawerUserName = document.getElementById('drawer-user-name')?.textContent.trim() || '';
+        
+        // Find corresponding user row
+        let foundRow = null;
+        document.querySelectorAll('.user-row').forEach(r => {
+          if (r.getAttribute('data-id') === drawerUserId || r.getAttribute('data-name') === drawerUserName) {
+            foundRow = r;
+          }
+        });
+
+        const currentRole = foundRow ? foundRow.getAttribute('data-role') : 'PET_PARENT';
+        const userObj = {
+          id: drawerUserId,
+          name: drawerUserName,
+          role: currentRole,
+          row: foundRow
+        };
+
+        openGovernanceModal(userObj, proposedRole);
+      }, true);
+    }
+
+    // Confirm action on modal
+    modalConfirmBtn?.addEventListener('click', () => {
+      if (!pendingRoleChange || modalConfirmBtn.disabled) return;
+      const { targetUser, proposedRole } = pendingRoleChange;
+      
+      if (targetUser.row) {
+        targetUser.row.setAttribute('data-role', proposedRole);
+        const roleCell = targetUser.row.querySelector('td:nth-child(3)');
+        if (roleCell) {
+          if (proposedRole.toUpperCase() === 'ADMIN') {
+            roleCell.innerHTML = `
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-label-md text-label-md bg-secondary-fixed text-on-secondary-fixed-variant font-bold">
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">shield_person</span>
+                Admin
+              </span>
+            `;
+          } else if (proposedRole.toUpperCase() === 'VETERINARIAN') {
+            roleCell.innerHTML = `
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-label-md text-label-md bg-surface-container text-primary font-semibold">
+                <span class="material-symbols-outlined text-[16px]">stethoscope</span>
+                Veterinarian
+              </span>
+            `;
+          } else {
+            roleCell.innerHTML = `
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant font-semibold">
+                <span class="material-symbols-outlined text-[16px]">pets</span>
+                Pet Parent
+              </span>
+            `;
+          }
+        }
+      }
+
+      // Close drawer as well
+      const closeDrawerBtn = document.getElementById('close-drawer-btn');
+      closeDrawerBtn?.click();
+
+      closeModal();
+
+      // Trigger confirmation toast
+      const toast = document.getElementById('toast-notification');
+      const toastMessage = document.getElementById('toast-message');
+      if (toast && toastMessage) {
+        toastMessage.textContent = `Governance Quorum verified: ${targetUser.name} reassigned to ${proposedRole}.`;
+        toast.classList.remove('translate-y-20', 'opacity-0');
+        toast.classList.add('translate-y-0', 'opacity-100');
+        setTimeout(() => {
+          toast.classList.remove('translate-y-0', 'opacity-100');
+          toast.classList.add('translate-y-20', 'opacity-0');
+        }, 3500);
+      }
+    });
+
+    modalCloseBtn?.addEventListener('click', closeModal);
+    modalCancelBtn?.addEventListener('click', closeModal);
+    modal?.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+  })();
+</script></main></div>
+
+</body></html>

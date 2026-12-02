@@ -1,0 +1,31 @@
+﻿# Build outputs
+target/
+*.war
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Git nested old project
+PawCare/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+credentials.json
+secrets.*
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

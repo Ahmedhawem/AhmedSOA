@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"inverse-primary":"#79d4e2","on-tertiary-fixed":"#261900","surface-variant":"#d5e3ff","on-tertiary-container":"#fff9f5","on-error":"#ffffff","surface-tint":"#006874","surface-bright":"#f9f9ff","outline":"#6e797b","on-tertiary-fixed-variant":"#5d4200","tertiary-fixed":"#ffdea4","on-background":"#0c1c32","surface-container-low":"#f0f3ff","inverse-surface":"#223148","on-tertiary":"#ffffff","tertiary-fixed-dim":"#f4be4e","surface":"#f9f9ff","on-primary-container":"#effdff","primary-fixed":"#95f1ff","error-container":"#ffdad6","on-error-container":"#93000a","tertiary-container":"#956c00","surface-dim":"#cbdbf9","on-primary-fixed":"#001f24","on-surface":"#0c1c32","inverse-on-surface":"#ebf1ff","primary-fixed-dim":"#79d4e2","on-secondary-fixed-variant":"#8c1520","outline-variant":"#bdc9ca","on-primary-fixed-variant":"#004f57","secondary-container":"#ff6b6b","secondary":"#ae2f34","surface-container-lowest":"#ffffff","primary":"#00646f","secondary-fixed-dim":"#ffb3b0","on-surface-variant":"#3e494a","error":"#ba1a1a","primary-container":"#087f8c","tertiary":"#765500","on-secondary":"#ffffff","on-secondary-container":"#6d0010","surface-container":"#e7eeff","background":"#f9f9ff","secondary-fixed":"#ffdad8","on-secondary-fixed":"#410006","on-primary":"#ffffff","surface-container-highest":"#d5e3ff","surface-container-high":"#dee8ff"},"borderRadius":{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","margin":"1.5rem","space-xs":"0.25rem","space-md":"1rem","space-sm":"0.5rem","gutter":"1.5rem","space-xl":"2.5rem"},"fontFamily":{"label-lg":["Manrope"],"headline-sm":["Plus Jakarta Sans"],"body-md":["Manrope"],"label-sm":["Manrope"],"headline-lg":["Plus Jakarta Sans"],"body-lg":["Manrope"],"title-lg":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"display-lg-mobile":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"label-md":["Manrope"],"body-sm":["Manrope"]},"fontSize":{"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.03em","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"title-lg":["18px",{"lineHeight":"24px","fontWeight":"600"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"700"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}]}}}};</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="Modern, friendly, and trustworthy vector-style logo for 'PawCare', a digital veterinary and pet-care platform. Combine a stylized paw print with a heart or subtle veterinary medical cross inside the main pad. Use Vibrant Teal (#087F8C) as the primary mark color, Coral (#FF6B6B) for the heart accent, and Midnight Navy (#202F46) for clean, rounded geometric typography. Clean white background, flat vector aesthetic, high contrast, no clutter.. Design context: - Primary color: #087f8c
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-full
+. The logo should be visually consistent with these brand tokens." class="h-8 w-auto object-contain shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrB2pMeBjub2-EegfOdsnOS97Ue2UyewlWR5UYugMUcP98pI8dCzO-eLaNRnEemi5bUoiyuEdEGe-S56VXfBAIB17mPs2YwFkHsF8Rs-gRBX4aM_9i4Om7ZO2UHkndZbDMe0oIGZi3eAa7k-vaLOfVMyDIYb-VIf2-Z6hTqNr23qQ3AraCgZOEklaa3Qcakb938XqJkc4stlvu2yz8VyEaHhCukcw-v_itjUyg958aoo"/><span class="font-headline-sm text-headline-sm text-on-surface truncate">Adopt</span></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Search" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined">search</span></button><button aria-label="Notifications" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined">notifications</span></button><button aria-label="Menu" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined">menu</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-24 bg-surface"><div class="flex flex-col w-full gap-space-md">
+<!-- Sticky Search & Filter Bar -->
+<div class="sticky top-16 z-30 bg-surface/90 backdrop-blur-md py-space-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-sm w-full">
+<div class="relative flex-1 min-w-0">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full h-12 pl-11 pr-4 rounded-full bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant font-body-md text-body-md shadow-sm focus:outline-none" id="petSearchInput" placeholder="Search by name, breed, or location..." type="text"/>
+</div>
+<button aria-label="Toggle filters" class="w-12 h-12 shrink-0 rounded-full bg-surface-container-lowest text-primary shadow-sm flex items-center justify-center active:scale-95 transition-transform" id="filterToggleBtn" type="button">
+<span class="material-symbols-outlined">tune</span>
+</button>
+</div>
+<!-- Horizontal Scrollable Filter Chips -->
+<div class="flex items-center gap-space-sm overflow-x-auto pb-1" id="filterChipsContainer">
+<button class="filter-chip shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-primary-container text-on-primary-container shadow-sm transition-colors" data-filter="all" type="button">
+        All Pets
+      </button>
+<button class="filter-chip shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant shadow-sm transition-colors" data-filter="dog" type="button">
+        Dogs
+      </button>
+<button class="filter-chip shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant shadow-sm transition-colors" data-filter="cat" type="button">
+        Cats
+      </button>
+<button class="filter-chip shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant shadow-sm transition-colors" data-filter="bird" type="button">
+        Birds
+      </button>
+<button class="filter-chip shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant shadow-sm transition-colors" data-filter="vaccinated" type="button">
+        Vaccinated
+      </button>
+<button class="filter-chip shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant shadow-sm transition-colors" data-filter="young" type="button">
+        Puppy/Kitten
+      </button>
+</div>
+</div>
+<!-- Results Count & Sort Dropdown -->
+<div class="flex items-center justify-between gap-space-sm px-1">
+<p class="font-label-lg text-label-lg text-on-surface" id="resultsCount">
+      6 pets waiting for love
+    </p>
+<div class="relative">
+<select aria-label="Sort pets" class="appearance-none bg-surface-container-lowest text-on-surface font-label-md text-label-md pl-4 pr-9 py-2 rounded-full shadow-sm focus:outline-none cursor-pointer" id="sortSelect">
+<option value="newest">Newest First</option>
+<option value="youngest">Age: Youngest</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px] pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Animal Cards List -->
+<div class="flex flex-col gap-space-md w-full" id="petCardsGrid">
+<!-- Card 1: Barnaby -->
+<article class="pet-card w-full bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col gap-space-sm transition-transform" data-age-months="5" data-breed="golden retriever" data-location="maple creek" data-name="barnaby" data-order="1" data-species="dog" data-vaccinated="true" data-young="true">
+<div class="relative w-full h-52 rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A joyful 5-month-old Golden Retriever puppy named Barnaby sitting on a sunlit cream-colored woven rug in a cozy living room, wearing a soft teal collar, warm natural morning light, shallow depth of field, friendly and trustworthy pet photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwBLe0W9GoPj2YgkiWvK-rylSJyZEljlEtBZBSVDZvYPF9QpT8JCNVkuVulI5cH3tMBZE9hQ-rK7cVxk0nnJfEOxcfKmv_xkcaCXhqXGunC-ujnp1BoReyTzRNeJkTtAqAGqr-DkKsqE17aqDrBfT22Sz8u1ndLIc0NAJpkP606CcnVAPmq0-CeIz_8b-C1OomAZssVXDZVzebIgNAPYDRIEW93R2V_AABAqc6G1A"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-label-md shadow-sm">
+          Available
+        </span>
+<button aria-label="Favorite Barnaby" class="fav-btn absolute top-3 right-3 w-10 h-10 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface-variant shadow-sm flex items-center justify-center active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[22px]">favorite</span>
+</button>
+</div>
+<div class="flex items-start justify-between gap-space-sm pt-1">
+<div class="min-w-0">
+<h2 class="font-title-lg text-title-lg text-on-surface truncate">Barnaby</h2>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">Dog • Golden Retriever</p>
+</div>
+<span class="shrink-0 px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">
+          5 mos • Male
+        </span>
+</div>
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+<span>Maple Creek • 1.8 mi</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed/60 text-on-primary-fixed-variant font-label-sm text-label-sm">
+          Vaccinated
+        </span>
+</div>
+<button class="adopt-cta w-full mt-1 py-3 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-sm active:scale-[0.98] transition-transform" type="button">
+<span>View &amp; Adopt</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</article>
+<!-- Card 2: Mochi -->
+<article class="pet-card w-full bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col gap-space-sm transition-transform" data-age-months="4" data-breed="scottish fold" data-location="oakridge" data-name="mochi" data-order="2" data-species="cat" data-vaccinated="true" data-young="true">
+<div class="relative w-full h-52 rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A fluffy cream and ginger Scottish Fold kitten named Mochi peeking playfully over a soft linen cushion, bright curious amber eyes, warm indoor window light, clean minimal background, heartwarming editorial pet portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8KEVyoMCqsTj4A6q6ZiioprFfe6R2rmE2GsHAMH1i891Djf48crIeC0UdLwqB2cYGK8LYyt0ax8TetO_gsdSXOy_PMAfKm2qSjNZXZW8M3hQ-K7wuiVaf8vemxzBYLFqeovbjrjONAaxS8snTALKAuMAqh8_DPxtyXFH2fkP45vBnXpyjV-3u6uXFJe74xsm3PeP_3-CiMw-UYN7RbTP4cLVgFjIr2OwjhfI6D-k"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-label-md shadow-sm">
+          Available
+        </span>
+<button aria-label="Favorite Mochi" class="fav-btn absolute top-3 right-3 w-10 h-10 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface-variant shadow-sm flex items-center justify-center active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[22px]">favorite</span>
+</button>
+</div>
+<div class="flex items-start justify-between gap-space-sm pt-1">
+<div class="min-w-0">
+<h2 class="font-title-lg text-title-lg text-on-surface truncate">Mochi</h2>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">Cat • Scottish Fold</p>
+</div>
+<span class="shrink-0 px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">
+          4 mos • Female
+        </span>
+</div>
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+<span>Oakridge • 2.4 mi</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed/60 text-on-primary-fixed-variant font-label-sm text-label-sm">
+          Vaccinated
+        </span>
+</div>
+<button class="adopt-cta w-full mt-1 py-3 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-sm active:scale-[0.98] transition-transform" type="button">
+<span>View &amp; Adopt</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</article>
+<!-- Card 3: Kiwi -->
+<article class="pet-card w-full bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col gap-space-sm transition-transform" data-age-months="14" data-breed="sun conure" data-location="sunnyvale" data-name="kiwi" data-order="3" data-species="bird" data-vaccinated="false" data-young="false">
+<div class="relative w-full h-52 rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A vibrant Sun Conure parrot named Kiwi with bright yellow, orange, and teal-green plumage perched on a smooth natural wooden branch, soft warm cream background, crisp daylight, cheerful and friendly pet photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-ufpkgUKAvOZZtXVHYCGTbx8Gr_hSdd2T-7gCHHjqQxwMIDrPeX8g3lXQoQqrPoBvvCOOGTIfB_04hRDnjeYQ6O3xw4NqED1rCr_RXYwRhbwFIch_fVkAGdM3UxEpgnb2A7iOxbQQxjk4IupIpj7H-fFEjz7qMsVy3_w9yLQqTvJ1djpqc8VtpbE1vaDukT7ajP4aJolOwnnWtr38j-A4OG4IdvauMCPIgFxR1iA"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md shadow-sm">
+          Pending
+        </span>
+<button aria-label="Favorite Kiwi" class="fav-btn absolute top-3 right-3 w-10 h-10 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface-variant shadow-sm flex items-center justify-center active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[22px]">favorite</span>
+</button>
+</div>
+<div class="flex items-start justify-between gap-space-sm pt-1">
+<div class="min-w-0">
+<h2 class="font-title-lg text-title-lg text-on-surface truncate">Kiwi</h2>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">Bird • Sun Conure</p>
+</div>
+<span class="shrink-0 px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">
+          1 yr • Female
+        </span>
+</div>
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+<span>Sunnyvale • 3.1 mi</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+          Hand-tamed
+        </span>
+</div>
+<button class="adopt-cta w-full mt-1 py-3 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-sm active:scale-[0.98] transition-transform" type="button">
+<span>View &amp; Adopt</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</article>
+<!-- Card 4: Milo -->
+<article class="pet-card w-full bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col gap-space-sm transition-transform" data-age-months="24" data-breed="french bulldog" data-location="brookside" data-name="milo" data-order="4" data-species="dog" data-vaccinated="true" data-young="false">
+<div class="relative w-full h-52 rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A charming fawn French Bulldog named Milo with perky bat ears sitting outdoors on a sunlit patio, wearing a neat coral-accented harness, warm golden hour lighting, joyful expression, crisp editorial pet portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDT5DNw5daV20NIRsHDnUk3DbjtwUy8rGZ13kUXQwnMdAi3rodo_bQqV6SSWKmxyONuqXDwaqUEE9bs3X90Fe2zyWoePMKdFv9K59Cjo6jW50NbOyS0z2QhO6FCVHAfDf-IXCmg7xtqJOHVfe3bmXKJZloNPaj2YKFQr76wFdiMQb1IGiLq4Y4IiTWZ3uLXwTMYP_Vtzr8pEJAQ83ANSKfGqQIMSb7gSQHOVE4dtkA"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-label-md shadow-sm">
+          Available
+        </span>
+<button aria-label="Favorite Milo" class="fav-btn absolute top-3 right-3 w-10 h-10 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface-variant shadow-sm flex items-center justify-center active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[22px]">favorite</span>
+</button>
+</div>
+<div class="flex items-start justify-between gap-space-sm pt-1">
+<div class="min-w-0">
+<h2 class="font-title-lg text-title-lg text-on-surface truncate">Milo</h2>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">Dog • French Bulldog</p>
+</div>
+<span class="shrink-0 px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">
+          2 yrs • Male
+        </span>
+</div>
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+<span>Brookside • 4.0 mi</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed/60 text-on-primary-fixed-variant font-label-sm text-label-sm">
+          Vaccinated
+        </span>
+</div>
+<button class="adopt-cta w-full mt-1 py-3 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-sm active:scale-[0.98] transition-transform" type="button">
+<span>View &amp; Adopt</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</article>
+<!-- Card 5: Luna -->
+<article class="pet-card w-full bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col gap-space-sm transition-transform" data-age-months="18" data-breed="siamese mix" data-location="maple creek" data-name="luna" data-order="5" data-species="cat" data-vaccinated="true" data-young="false">
+<div class="relative w-full h-52 rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="An elegant Siamese mix cat named Luna with striking ice-blue eyes and soft cream and chocolate-point fur lounging on a cozy knitted blanket, soft natural daylight, calm and affectionate atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIsR6uyfZ98CgLBQKkoIcNBqa2cpWblPBOA0uh2k7PMB9UoNhWUKsj3D4InA-OwGdlgDNFtQN6fCqzxhxYO1sAJfOMANSwzUOI_gYzGyb_bMjWjBxab617FWmE4qPOYbEGdYt6osNjlGO9d4Z_HA3g1X2WnGwuV4ZxXkJzi1OTl63DgTsVO4Nd895nz-LDwnNumbUHJeuYXR7LG8Gj_34GVPe8wt8PNUuKhEXsDzk"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md shadow-sm">
+          Pending
+        </span>
+<button aria-label="Favorite Luna" class="fav-btn absolute top-3 right-3 w-10 h-10 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface-variant shadow-sm flex items-center justify-center active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[22px]">favorite</span>
+</button>
+</div>
+<div class="flex items-start justify-between gap-space-sm pt-1">
+<div class="min-w-0">
+<h2 class="font-title-lg text-title-lg text-on-surface truncate">Luna</h2>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">Cat • Siamese Mix</p>
+</div>
+<span class="shrink-0 px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">
+          1.5 yrs • Female
+        </span>
+</div>
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+<span>Maple Creek • 1.2 mi</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed/60 text-on-primary-fixed-variant font-label-sm text-label-sm">
+          Vaccinated
+        </span>
+</div>
+<button class="adopt-cta w-full mt-1 py-3 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-sm active:scale-[0.98] transition-transform" type="button">
+<span>View &amp; Adopt</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</article>
+<!-- Card 6: Pip -->
+<article class="pet-card w-full bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col gap-space-sm transition-transform" data-age-months="3" data-breed="corgi" data-location="oakridge" data-name="pip" data-order="6" data-species="dog" data-vaccinated="true" data-young="true">
+<div class="relative w-full h-52 rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="An adorable 3-month-old Pembroke Welsh Corgi puppy named Pip with fluffy ears and a big happy smile sitting on green grass, warm afternoon sunlight, playful and heartwarming pet photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj18SZV7ZA1cSsw4xk2reWTrLuPmlgW5sadVSx_J1FTKBC4MMkXnzmG0QaFGHItppT6czPXPcCVKM3S8ItKTpdfBbeqFyMO6eQWpCEyn64Yl9cA8Di4dcYjRVkYWPFGOX2eMFasULErvNA_krY8fe5zwBiWKbLGIZcAFvmm3skNvNDUNPkWotEHO75MJbS5jUPdkJEMCPTMFFXudLAMNzSWzmm8_DC7u7LVZspKH4"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-label-md shadow-sm">
+          Available
+        </span>
+<button aria-label="Favorite Pip" class="fav-btn absolute top-3 right-3 w-10 h-10 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface-variant shadow-sm flex items-center justify-center active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[22px]">favorite</span>
+</button>
+</div>
+<div class="flex items-start justify-between gap-space-sm pt-1">
+<div class="min-w-0">
+<h2 class="font-title-lg text-title-lg text-on-surface truncate">Pip</h2>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">Dog • Pembroke Corgi</p>
+</div>
+<span class="shrink-0 px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">
+          3 mos • Male
+        </span>
+</div>
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+<span>Oakridge • 2.9 mi</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed/60 text-on-primary-fixed-variant font-label-sm text-label-sm">
+          Vaccinated
+        </span>
+</div>
+<button class="adopt-cta w-full mt-1 py-3 px-4 rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-sm active:scale-[0.98] transition-transform" type="button">
+<span>View &amp; Adopt</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</article>
+</div>
+<!-- Interactive Empty State (Hidden by default) -->
+<div class="hidden flex-col items-center justify-center text-center bg-surface-container-lowest rounded-lg p-space-xl shadow-sm gap-space-sm my-space-md" id="emptyState">
+<div class="w-16 h-16 rounded-full bg-surface-container-low text-primary flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-[32px]">pets</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">No furry friends found</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+      Try adjusting your search or clearing the active filters to see all pets waiting for a home.
+    </p>
+<button class="mt-2 px-6 py-2.5 rounded-full bg-primary-container text-on-primary-container font-label-lg text-label-lg shadow-sm active:scale-95 transition-transform" id="resetFiltersBtn" type="button">
+      Reset All Filters
+    </button>
+</div>
+<!-- Quick-Reset Hint Footer -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-primary text-[22px] shrink-0">volunteer_activism</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+        Not sure who to pick? View all companions.
+      </p>
+</div>
+<button class="shrink-0 px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-primary font-label-md text-label-md shadow-sm active:scale-95 transition-transform" id="quickResetHintBtn" type="button">
+      Show All
+    </button>
+</div>
+<!-- Floating Action Button -->
+<button class="fixed bottom-24 right-margin z-40 px-5 py-3.5 rounded-full bg-primary-container text-on-primary-container font-label-lg text-label-lg shadow-lg flex items-center gap-2 active:scale-95 transition-transform" id="floatingRequestBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">assignment_add</span>
+<span>Submit Adoption Request</span>
+</button>
+<script>
+    (function () {
+      const searchInput = document.getElementById('petSearchInput');
+      const filterChips = document.querySelectorAll('.filter-chip');
+      const sortSelect = document.getElementById('sortSelect');
+      const petCardsGrid = document.getElementById('petCardsGrid');
+      const petCards = Array.from(document.querySelectorAll('.pet-card'));
+      const resultsCount = document.getElementById('resultsCount');
+      const emptyState = document.getElementById('emptyState');
+      const resetFiltersBtn = document.getElementById('resetFiltersBtn');
+      const quickResetHintBtn = document.getElementById('quickResetHintBtn');
+      const favButtons = document.querySelectorAll('.fav-btn');
+
+      let activeFilter = 'all';
+
+      function updateCatalog() {
+        const query = searchInput.value.trim().toLowerCase();
+        const sortBy = sortSelect.value;
+
+        let visibleCards = petCards.filter((card) => {
+          const name = card.dataset.name || '';
+          const breed = card.dataset.breed || '';
+          const location = card.dataset.location || '';
+          const species = card.dataset.species || '';
+          const isVaccinated = card.dataset.vaccinated === 'true';
+          const isYoung = card.dataset.young === 'true';
+
+          const matchesSearch =
+            !query ||
+            name.includes(query) ||
+            breed.includes(query) ||
+            location.includes(query);
+
+          let matchesChip = true;
+          if (activeFilter === 'dog' || activeFilter === 'cat' || activeFilter === 'bird') {
+            matchesChip = species === activeFilter;
+          } else if (activeFilter === 'vaccinated') {
+            matchesChip = isVaccinated;
+          } else if (activeFilter === 'young') {
+            matchesChip = isYoung;
+          }
+
+          return matchesSearch && matchesChip;
+        });
+
+        visibleCards.sort((a, b) => {
+          if (sortBy === 'youngest') {
+            return Number(a.dataset.ageMonths) - Number(b.dataset.ageMonths);
+          }
+          return Number(a.dataset.order) - Number(b.dataset.order);
+        });
+
+        petCards.forEach((card) => card.classList.add('hidden'));
+        visibleCards.forEach((card) => {
+          card.classList.remove('hidden');
+          petCardsGrid.appendChild(card);
+        });
+
+        const count = visibleCards.length;
+        resultsCount.textContent =
+          count === 1 ? '1 pet waiting for love' : `${count} pets waiting for love`;
+
+        if (count === 0) {
+          emptyState.classList.remove('hidden');
+          emptyState.classList.add('flex');
+        } else {
+          emptyState.classList.add('hidden');
+          emptyState.classList.remove('flex');
+        }
+      }
+
+      function setActiveChip(filterValue) {
+        activeFilter = filterValue;
+        filterChips.forEach((chip) => {
+          const isMatch = chip.dataset.filter === filterValue;
+          if (isMatch) {
+            chip.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+            chip.classList.add('bg-primary-container', 'text-on-primary-container');
+          } else {
+            chip.classList.remove('bg-primary-container', 'text-on-primary-container');
+            chip.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+          }
+        });
+        updateCatalog();
+      }
+
+      function resetAll() {
+        searchInput.value = '';
+        sortSelect.value = 'newest';
+        setActiveChip('all');
+      }
+
+      searchInput.addEventListener('input', updateCatalog);
+      sortSelect.addEventListener('change', updateCatalog);
+      filterChips.forEach((chip) => {
+        chip.addEventListener('click', () => setActiveChip(chip.dataset.filter));
+      });
+      resetFiltersBtn.addEventListener('click', resetAll);
+      quickResetHintBtn.addEventListener('click', resetAll);
+
+      favButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const icon = btn.querySelector('.material-symbols-outlined');
+          const isFav = btn.classList.toggle('text-secondary-container');
+          btn.classList.toggle('text-on-surface-variant', !isFav);
+          icon.style.fontVariationSettings = isFav ? "'FILL' 1" : "'FILL' 0";
+        });
+      });
+    })();
+  </script>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-20 px-space-sm"><a class="flex flex-col items-center justify-center gap-space-xs min-w-[64px] h-14 text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined">home</span><span class="font-label-sm text-label-sm">Home</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs min-w-[64px] h-14 transition-colors text-primary font-bold" data-path="adopt" href="#"><span class="material-symbols-outlined">pets</span><span class="font-label-sm text-label-sm">Adopt</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[64px] h-14 text-on-surface-variant hover:text-on-surface transition-colors" data-path="lost-and-found" href="#"><span class="material-symbols-outlined">campaign</span><span class="font-label-sm text-label-sm">Lost &amp; Found</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[64px] h-14 text-on-surface-variant hover:text-on-surface transition-colors" data-path="vet-care" href="#"><span class="material-symbols-outlined">medical_services</span><span class="font-label-sm text-label-sm">Vet Care</span></a></div></nav></body></html>

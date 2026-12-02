@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@100..900&amp;family=Plus+Jakarta+Sans:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-highest": "#d5e3ff", "secondary-fixed": "#ffdad8", "error": "#ba1a1a", "on-surface-variant": "#3e494a", "surface": "#f9f9ff", "on-secondary-fixed": "#410006", "on-primary-container": "#effdff", "inverse-surface": "#223148", "on-secondary": "#ffffff", "on-primary": "#ffffff", "surface-container-lowest": "#ffffff", "on-surface": "#0c1c32", "tertiary-fixed-dim": "#f4be4e", "on-secondary-fixed-variant": "#8c1520", "outline-variant": "#bdc9ca", "secondary-container": "#ff6b6b", "on-tertiary-container": "#fff9f5", "tertiary-fixed": "#ffdea4", "surface-container": "#e7eeff", "background": "#f9f9ff", "primary-fixed": "#95f1ff", "inverse-primary": "#79d4e2", "primary-fixed-dim": "#79d4e2", "error-container": "#ffdad6", "primary-container": "#087f8c", "on-primary-fixed-variant": "#004f57", "on-tertiary-fixed-variant": "#5d4200", "surface-dim": "#cbdbf9", "surface-bright": "#f9f9ff", "secondary": "#ae2f34", "surface-tint": "#006874", "primary": "#00646f", "surface-container-low": "#f0f3ff", "on-primary-fixed": "#001f24", "on-error-container": "#93000a", "surface-container-high": "#dee8ff", "on-tertiary": "#ffffff", "on-tertiary-fixed": "#261900", "on-secondary-container": "#6d0010", "on-background": "#0c1c32", "on-error": "#ffffff", "tertiary-container": "#956c00", "outline": "#6e797b", "inverse-on-surface": "#ebf1ff", "surface-variant": "#d5e3ff", "tertiary": "#765500", "secondary-fixed-dim": "#ffb3b0" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "space-md": "1rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "margin": "1.5rem", "gutter": "1.5rem" }, "fontFamily": { "headline-md": ["Plus Jakarta Sans"], "label-md": ["Manrope"], "body-sm": ["Manrope"], "label-lg": ["Manrope"], "headline-sm": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "body-md": ["Manrope"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Manrope"], "display-lg-mobile": ["Plus Jakarta Sans"], "title-lg": ["Plus Jakarta Sans"], "label-sm": ["Manrope"] }, "fontSize": { "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}], "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}], "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}], "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}], "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}], "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}], "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}], "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}], "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "title-lg": ["18px", {"lineHeight": "24px", "fontWeight": "600"}], "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600"}] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between py-6 px-4"><div class="flex flex-col gap-6"><div class="px-3 flex items-center gap-3"><img alt="Modern, friendly, and trustworthy vector-style logo for 'PawCare', a digital veterinary and pet-care platform. Combine a stylized paw print with a heart or subtle veterinary medical cross inside the main pad. Use Vibrant Teal (#087F8C) as the primary mark color, Coral (#FF6B6B) for the heart accent, and Midnight Navy (#202F46) for clean, rounded geometric typography. Clean white background, flat vector aesthetic, high contrast, no clutter.. Design context: - Primary color: #087f8c
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-full
+. The logo should be visually consistent with these brand tokens." class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrB2pMeBjub2-EegfOdsnOS97Ue2UyewlWR5UYugMUcP98pI8dCzO-eLaNRnEemi5bUoiyuEdEGe-S56VXfBAIB17mPs2YwFkHsF8Rs-gRBX4aM_9i4Om7ZO2UHkndZbDMe0oIGZi3eAa7k-vaLOfVMyDIYb-VIf2-Z6hTqNr23qQ3AraCgZOEklaa3Qcakb938XqJkc4stlvu2yz8VyEaHhCukcw-v_itjUyg958aoo"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary leading-tight font-bold tracking-tight">PawCare</span><span class="font-label-sm text-label-sm text-on-surface-variant font-semibold tracking-wider uppercase">Trust &amp; Governance</span></div></div><div class="px-3 py-2 bg-surface-container-low rounded-xl flex items-center justify-between"><div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface font-medium">HIPAA Audit Mode</span></div><span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container-highest text-primary font-bold">SEC-V3</span></div><nav class="flex flex-col gap-1.5" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-sm"><a class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="governance-overview-and-kpi-dashboard" href="#"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-[20px]">stacked_line_chart</span><span class="font-label-lg text-label-lg">Overview &amp; KPIs</span></div></a><a class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="clinic-partner-approvals" href="#"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-[20px]">local_hospital</span><span class="font-label-lg text-label-lg">Clinic Partner Approvals</span></div><span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-bold">4</span></a><a class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="veterinarian-license-verification" href="#"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-[20px]">verified</span><span class="font-label-lg text-label-lg">License Verification</span></div><span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-bold">6</span></a><a class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="community-moderation" href="#"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-[20px]">pets</span><span class="font-label-lg text-label-lg">Community Moderation</span></div><span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-semibold">Queues</span></a><a class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="regulatory-audit-trail-and-security-logs" href="#"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-[20px]">policy</span><span class="font-label-lg text-label-lg">Audit Trail &amp; Logs</span></div></a><a class="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="platform-settings-and-permissions" href="#"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-[20px]">admin_panel_settings</span><span class="font-label-lg text-label-lg">Settings &amp; Access</span></div></a></nav></div><div class="flex flex-col gap-3 pt-4 border-t border-outline-variant/30"><div class="p-3 bg-surface-container rounded-xl flex items-center gap-3"><div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col min-w-0"><span class="font-label-md text-label-md text-on-surface truncate font-semibold">Elena Rostova</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Chief Trust Officer</span></div></div><div class="flex items-center justify-between px-2 text-on-surface-variant"><span class="font-label-sm text-label-sm">Console Node: US-WEST-02</span><span class="material-symbols-outlined text-[16px] text-primary">lock</span></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-6"><div class="flex items-center gap-4 min-w-0"><div class="flex items-center gap-2"><img alt="Modern, friendly, and trustworthy vector-style logo for 'PawCare', a digital veterinary and pet-care platform. Combine a stylized paw print with a heart or subtle veterinary medical cross inside the main pad. Use Vibrant Teal (#087F8C) as the primary mark color, Coral (#FF6B6B) for the heart accent, and Midnight Navy (#202F46) for clean, rounded geometric typography. Clean white background, flat vector aesthetic, high contrast, no clutter.. Design context: - Primary color: #087f8c
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-full
+. The logo should be visually consistent with these brand tokens." class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrB2pMeBjub2-EegfOdsnOS97Ue2UyewlWR5UYugMUcP98pI8dCzO-eLaNRnEemi5bUoiyuEdEGe-S56VXfBAIB17mPs2YwFkHsF8Rs-gRBX4aM_9i4Om7ZO2UHkndZbDMe0oIGZi3eAa7k-vaLOfVMyDIYb-VIf2-Z6hTqNr23qQ3AraCgZOEklaa3Qcakb938XqJkc4stlvu2yz8VyEaHhCukcw-v_itjUyg958aoo"/><span class="font-title-lg text-title-lg text-on-surface truncate font-bold">PawCare Clinical Governance &amp; Trust Console</span></div><div class="hidden xl:flex items-center gap-2 px-3 py-1 bg-surface-container rounded-full text-on-surface"><span class="material-symbols-outlined text-primary text-[18px]">hub</span><span class="font-label-md text-label-md font-medium">Global Network • NA Western Region</span><span class="material-symbols-outlined text-[16px] text-on-surface-variant">arrow_drop_down</span></div></div><div class="flex items-center gap-3 shrink-0"><div class="relative hidden md:block"><span class="material-symbols-outlined absolute left-3 top-2.5 text-on-surface-variant text-[18px]">search</span><input class="w-64 pl-9 pr-4 py-1.5 bg-surface-container-lowest rounded-full font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" placeholder="Search clinician, NPI, or record ID..." type="text"/></div><div class="hidden 2xl:flex items-center gap-2 px-3 py-1 bg-surface-container-lowest rounded-full shadow-sm"><span class="w-2 h-2 rounded-full bg-primary"></span><span class="font-label-sm text-label-sm text-on-surface font-semibold">System Operational</span></div><button class="relative p-2 rounded-full hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-secondary-container"></span></button><div class="flex items-center gap-2.5 pl-2"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden lg:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Elena Rostova</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">SuperAdmin</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full relative">
+<!-- Underlying Screen Context: Clinic Application Review View (Simulated background) -->
+<div class="w-full px-8 py-6 opacity-40 select-none pointer-events-none filter blur-[1px]">
+<!-- Breadcrumb & Top Bar of underlay -->
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-primary font-semibold">Clinic Partner Approvals</span>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Oregon State Clinical Registry</span>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Pine Valley Feline Sanctuary</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold">DEFICIENCIES FLAGGED</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">Docket ID #PV-2025-088</span>
+</div>
+</div>
+<!-- Underlying Mock Cards -->
+<div class="grid grid-cols-12 gap-6">
+<div class="col-span-8 space-y-6">
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-16 h-16 rounded-2xl bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[32px]">pets</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md font-bold text-on-surface">Pine Valley Feline Sanctuary</div>
+<div class="font-body-md text-body-md text-on-surface-variant">1044 Whispering Pines Way, Hood River, OR 97031 • Feline Specialized Surgical Tier II</div>
+</div>
+</div>
+<div class="grid grid-cols-4 gap-4 pt-4 border-t border-outline-variant/20">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">NPI Primary</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">1992837401</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Lead Clinician</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Dr. Melissa Aris, DVM</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">DEA Licensure</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">BA9182370 (Active)</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Surgical Beds</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">6 Acute / 18 Recovery</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm">
+<div class="font-title-lg text-title-lg font-bold text-on-surface mb-3">Facility Inspection Summary</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Initial compliance audit completed October 21, 2025. Surgical suite, controlled substance dual-lock safe, HEPA micro-filtration positive pressure rooms, and sterile prep stations strictly compliant with AAHA feline specialized standards.
+          </p>
+</div>
+</div>
+<div class="col-span-4 space-y-6">
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm">
+<div class="font-title-lg text-title-lg font-bold text-on-surface mb-4">Governance Gate Status</div>
+<div class="p-4 rounded-xl bg-surface-container-low mb-4">
+<span class="font-label-sm text-label-sm text-tertiary font-bold uppercase tracking-wider">Review Stage</span>
+<div class="font-headline-sm text-headline-sm font-bold text-on-surface mt-1">Tier-2 Institutional Gate</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Dimmed & Frosted Modal Backdrop Overlay -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/60 backdrop-blur-md flex items-center justify-center p-4 sm:p-6 lg:p-8 overflow-y-auto">
+<!-- Center Modal Dialog Container -->
+<div class="relative w-full max-w-4xl bg-surface-container-lowest rounded-2xl shadow-2xl flex flex-col my-auto max-h-[942px] overflow-hidden animate-in fade-in zoom-in-95 duration-200">
+<!-- Top Compliance Ticker / Security Ribbon -->
+<div class="px-6 py-2.5 bg-surface-container-low flex flex-wrap items-center justify-between gap-3 border-b border-outline-variant/20">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold tracking-wide">
+<span class="material-symbols-outlined text-[14px]">contact_support</span>
+            REQUEST FOR INFORMATION (RFI)
+          </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-highest text-primary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+            DEMO SIMULATION
+          </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[13px]">verified_user</span>
+            SEC-V3 AUDIT GATE
+          </span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm font-medium">
+<span class="material-symbols-outlined text-[15px] text-primary">gavel</span>
+<span>Oregon Veterinary Medical Examining Board (OVMEB) Standard</span>
+</div>
+</div>
+<!-- MODAL HEADER -->
+<div class="px-6 pt-5 pb-4 bg-surface-container-lowest relative flex items-start justify-between">
+<div class="flex flex-col gap-1 pr-10">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">assignment_add</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">Request Additional Documents</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant pl-10.5">
+            Specify the outstanding evidence required before this clinic application can proceed to a final governance decision.
+          </p>
+</div>
+<!-- Close Button -->
+<button aria-label="Close dialog" class="w-9 h-9 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface-variant hover:text-on-surface flex items-center justify-center transition-colors focus:outline-none shrink-0" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- ENTITY SUMMARY STRIP -->
+<div class="mx-6 p-3.5 bg-surface-container-low rounded-xl flex flex-wrap items-center justify-between gap-4">
+<div class="flex items-center gap-3.5 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[22px]">domain</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-title-lg text-title-lg font-bold text-on-surface truncate">Pine Valley Feline Sanctuary</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container text-on-surface font-label-sm text-label-sm font-mono font-medium">DEMO-CLINIC-005</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Specialized Feline Hospital &amp; Cat Rescue Sanctuary • Hood River, OR</span>
+</div>
+</div>
+<div class="flex items-center gap-4 shrink-0">
+<div class="flex flex-col text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold">Reviewer Lead</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">Elena Rostova (CTO)</span>
+</div>
+<div class="h-8 w-[1px] bg-outline-variant/30 hidden sm:block"></div>
+<div class="flex flex-col text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold">Current State</span>
+<span class="inline-flex items-center justify-end gap-1.5 font-label-md text-label-md font-bold text-tertiary">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim animate-pulse"></span>
+              PENDING REVIEW
+            </span>
+</div>
+</div>
+</div>
+<!-- SCROLLABLE BODY CONTENT -->
+<div class="px-6 py-5 overflow-y-auto space-y-6 max-h-[calc(92vh-220px)]">
+<!-- SECTION 1: REQUIRED DOCUMENTS (DEFICIENCIES) -->
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-title-lg text-title-lg font-bold text-on-surface">Identified Document Deficiencies</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold">2 Action Items</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Both items flagged during preliminary credential audit</span>
+</div>
+<!-- Card A: Radiation Safety & Dosimetry -->
+<div class="p-5 rounded-2xl bg-surface-container-low shadow-sm space-y-4">
+<div class="flex flex-wrap items-start justify-between gap-2">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-lg bg-secondary-container/20 text-secondary flex items-center justify-center font-bold font-label-md text-label-md">
+                  1
+                </div>
+<div>
+<h4 class="font-title-lg text-title-lg font-bold text-on-surface leading-snug">Radiation Safety &amp; Dental / Full-Body X-Ray Dosimetry</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">Target: Surgical Suite Radiographic Tube &amp; Dental Unit #XRAY-OR-091</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-[15px]">emergency</span>
+                CRITICAL DEFICIENCY
+              </span>
+</div>
+<!-- Findings Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-3 p-3.5 bg-surface-container-lowest rounded-xl">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-semibold">Missing Credential Item</span>
+<span class="font-body-sm text-body-sm text-on-surface font-semibold block mt-0.5">Annual Tube Output Calibration &amp; Inspection Sign-Off</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-semibold">Required Issuer / Certifier</span>
+<span class="font-body-sm text-body-sm text-on-surface block mt-0.5">Qualified Health Physicist (QHP) / Certified Medical Physicist</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-semibold">Statutory Reason / Audit Note</span>
+<span class="font-body-sm text-body-sm text-error font-medium block mt-0.5">Prior tube test lapsed August 2025 (OHA Rule 333-106)</span>
+</div>
+</div>
+<!-- Applicant Instruction Field -->
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm font-bold text-on-surface flex items-center justify-between">
+<span>Applicant Instructions &amp; Compliance Specification</span>
+<span class="text-primary font-normal">Displayed directly in Clinic Portal</span>
+</label>
+<textarea class="w-full px-3.5 py-2.5 rounded-xl bg-surface-container-lowest font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary shadow-sm resize-none" rows="2">Upload the current signed report from an accredited medical physicist and supporting inspection documentation confirming radiation tube scatter test passing limits.</textarea>
+</div>
+<!-- Checkbox Option -->
+<div class="flex items-center justify-between pt-1">
+<label class="flex items-center gap-2.5 cursor-pointer">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-not-allowed" disabled="" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Mandatory for Licensure Approval</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(Pre-requisite for Board Vote)</span>
+</label>
+<span class="material-symbols-outlined text-outline text-[18px]">lock</span>
+</div>
+</div>
+<!-- Card B: Professional Liability Insurance Endorsement -->
+<div class="p-5 rounded-2xl bg-surface-container-low shadow-sm space-y-4">
+<div class="flex flex-wrap items-start justify-between gap-2">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center font-bold font-label-md text-label-md">
+                  2
+                </div>
+<div>
+<h4 class="font-title-lg text-title-lg font-bold text-on-surface leading-snug">Professional Liability Certificate of Insurance (COI)</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">Current Policy: Travelers Casualty &amp; Surety #TRV-99381 ($1M/$3M)</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-[15px]">priority_high</span>
+                HIGH PRIORITY
+              </span>
+</div>
+<!-- Findings Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-3 p-3.5 bg-surface-container-lowest rounded-xl">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-semibold">Missing Endorsement Schedule</span>
+<span class="font-body-sm text-body-sm text-on-surface font-semibold block mt-0.5">PawCare Network Additional Insured Endorsement</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-semibold">Existing Carrier / Policy</span>
+<span class="font-body-sm text-body-sm text-on-surface block mt-0.5">Travelers Casualty and Surety Company • Exp: May 2026</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-semibold">Audit Finding</span>
+<span class="font-body-sm text-body-sm text-tertiary font-medium block mt-0.5">General coverage active, but designated certificate holder clause missing</span>
+</div>
+</div>
+<!-- Applicant Instruction Field -->
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm font-bold text-on-surface flex items-center justify-between">
+<span>Applicant Instructions &amp; Compliance Specification</span>
+<span class="text-primary font-normal">Displayed directly in Clinic Portal</span>
+</label>
+<textarea class="w-full px-3.5 py-2.5 rounded-xl bg-surface-container-lowest font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary shadow-sm resize-none" rows="2">Request revised COI from Travelers underwriter showing 'PawCare Trust &amp; Clinical Governance Network, 100 Main St, Suite 400' as designated certificate holder.</textarea>
+</div>
+<!-- Checkbox Option -->
+<div class="flex items-center justify-between pt-1">
+<label class="flex items-center gap-2.5 cursor-pointer">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Mandatory for Licensure Approval</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(Required by Bylaws Section 4.2)</span>
+</label>
+<span class="px-2 py-0.5 rounded-md bg-surface-container text-on-surface font-label-sm text-label-sm">Editable</span>
+</div>
+</div>
+<!-- Add Document Action Button -->
+<button class="w-full py-3 px-4 rounded-xl border-2 border-dashed border-outline-variant/60 hover:border-primary text-primary hover:bg-primary-fixed/20 transition-all duration-150 flex items-center justify-center gap-2 font-label-lg text-label-lg font-bold group" type="button">
+<span class="material-symbols-outlined text-[20px] group-hover:scale-110 transition-transform">add_circle</span>
+<span>+ Add Another Document Request to this Notice</span>
+</button>
+</div>
+<!-- SECTION 2: REQUEST CONFIGURATION & TIMELINE -->
+<div class="p-5 rounded-2xl bg-surface-container-low shadow-sm space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">tune</span>
+<h4 class="font-title-lg text-title-lg font-bold text-on-surface">Timeline &amp; Governance Remarks</h4>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Standard 14-Day Cure Period</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+<!-- Deadline Dropdown -->
+<div class="md:col-span-5 space-y-1.5">
+<label class="font-label-sm text-label-sm font-bold text-on-surface block">
+                Submission Deadline Window
+              </label>
+<div class="relative">
+<select class="w-full pl-3.5 pr-10 py-2.5 rounded-xl bg-surface-container-lowest font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-sm appearance-none" id="deadlineSelect">
+<option value="7">7 Calendar Days (Oct 31, 2025)</option>
+<option selected="" value="14">14 Calendar Days (Nov 7, 2025)</option>
+<option value="21">21 Calendar Days (Nov 14, 2025)</option>
+<option value="30">30 Calendar Days (Statutory Max)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-2.5 text-on-surface-variant pointer-events-none text-[20px]">expand_more</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug pt-1">
+<span class="font-semibold text-on-surface">Statutory Notice:</span> If requested evidence is not submitted within the specified window, this application automatically transitions to <span class="text-error font-medium">Administrative Inactivity Hold</span>.
+              </p>
+</div>
+<!-- Reviewer Governance Remarks -->
+<div class="md:col-span-7 space-y-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-sm text-label-sm font-bold text-on-surface">
+                  Reviewer Governance Remarks &amp; Context
+                </label>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-surface-container-highest text-primary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[13px]">visibility</span>
+<span>Shared with Applicant</span>
+</div>
+</div>
+<div class="relative">
+<textarea class="w-full px-3.5 py-2.5 rounded-xl bg-surface-container-lowest font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary shadow-sm resize-none" id="governanceRemarks" placeholder="Provide administrative context for the clinic applicant..." rows="4">Pine Valley Feline Sanctuary facility inspection and clinician credentials meet all physical feline welfare benchmarks. However, credentialing cannot be formalized until a current radiation tube output survey signed by a certified physicist is on file, and Travelers COI endorses PawCare Trust. Expedited re-review within 24 hours of document receipt.</textarea>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant pt-0.5">
+<span>Formal administrative record • Recorded to SEC-V3 audit ledger</span>
+<span id="charCounter">349 / 600 chars</span>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION 3: APPLICANT FORMAL NOTICE PREVIEW -->
+<div class="space-y-2">
+<div class="flex items-center justify-between px-1">
+<span class="font-title-lg text-title-lg font-bold text-on-surface">Applicant Formal Notice Preview</span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">preview</span>
+              PREVIEW ONLY — NO EMAIL DISPATCHED
+            </span>
+</div>
+<div class="rounded-2xl bg-surface-container-low shadow-sm overflow-hidden">
+<!-- Email Header Meta -->
+<div class="px-5 py-3 bg-surface-container flex flex-wrap items-center justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">outgoing_mail</span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">
+                  Recipient Dispatch: <span class="font-normal font-mono text-on-surface-variant">director@pinevalleycats.com, dr.aris@pinevalleycats.com</span>
+</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">TLS 1.3 Encrypted Portal Mailer</span>
+</div>
+<!-- Subject Line -->
+<div class="px-5 py-2.5 bg-surface-container-lowest/80">
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold">Subject</div>
+<div class="font-title-lg text-title-lg font-bold text-on-surface mt-0.5">
+                Action Required: Additional Documentation Requested for Pine Valley Feline Sanctuary (DEMO-CLINIC-005)
+              </div>
+</div>
+<!-- Email Body Content Preview -->
+<div class="p-5 bg-surface-container-lowest space-y-3 font-body-sm text-body-sm text-on-surface">
+<p>Dear Dr. Melissa Aris and Pine Valley Administration,</p>
+<p class="leading-relaxed">
+                Thank you for submitting your clinic onboarding application to the PawCare Clinical Governance Network. Chief Trust Officer Elena Rostova has completed the preliminary review of your facility accreditation file.
+              </p>
+<div class="p-3.5 rounded-xl bg-surface-container-low space-y-2">
+<span class="font-label-sm text-label-sm font-bold text-on-surface block uppercase tracking-wide">
+                  Outstanding Items Required to Proceed:
+                </span>
+<div class="flex items-start gap-2">
+<span class="px-1.5 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold shrink-0">CRITICAL</span>
+<span><strong>Current Radiation Safety &amp; Dosimetry Inspection Sign-Off:</strong> Current annual radiographic tube output survey signed by an accredited medical physicist (Ref Equipment #XRAY-OR-091).</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="px-1.5 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold shrink-0">HIGH</span>
+<span><strong>Travelers COI Endorsement:</strong> Endorsement naming PawCare Trust &amp; Clinical Governance Network as designated Certificate Holder.</span>
+</div>
+</div>
+<div class="p-3 rounded-xl bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">schedule</span>
+<span class="font-label-md text-label-md text-on-surface">
+                    Deadline for submission: <strong class="text-on-surface" id="previewDeadlineText">November 7, 2025 at 23:59 UTC</strong>
+</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-bold uppercase">Status: PENDING REVIEW</span>
+</div>
+<p class="text-on-surface-variant font-label-sm text-label-sm pt-2">
+                All records should be uploaded directly via your verified PawCare Partner Console. For regulatory inquiries, reply directly to this ticket.
+              </p>
+</div>
+</div>
+</div>
+</div>
+<!-- MODAL FOOTER & ACTION CONTROLS -->
+<div class="px-6 py-4 bg-surface-container-lowest flex flex-wrap items-center justify-between gap-4">
+<!-- Left Side Actions -->
+<div class="flex items-center gap-2.5">
+<button class="px-4 py-2.5 rounded-full font-label-lg text-label-lg font-semibold text-on-surface hover:bg-surface-container transition-colors" type="button">
+            Cancel
+          </button>
+<button class="px-4 py-2.5 rounded-full bg-primary/10 hover:bg-primary/20 text-primary font-label-lg text-label-lg font-semibold transition-colors flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Save RFI Draft</span>
+</button>
+</div>
+<!-- Right Side Safety State & CTA -->
+<div class="flex items-center gap-4">
+<div class="hidden sm:flex items-center gap-1.5 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-tertiary text-[17px]">warning</span>
+<span>Requires applicant resolution prior to Board vote</span>
+</div>
+<button class="px-6 py-2.5 rounded-full bg-primary-container text-on-primary-container hover:bg-primary font-label-lg text-label-lg font-bold shadow-md hover:shadow-lg transition-all flex items-center gap-2" type="button">
+<span>Issue Document Request</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+</div>
+<!-- Compliance Micro-caption -->
+<div class="px-6 py-2 bg-surface-container-high text-center">
+<p class="font-label-sm text-label-sm text-on-surface-variant">
+          PROTOTYPE DEMONSTRATION WORKFLOW — All regulatory notices, clinical entities, and emails are simulated demo data.
+        </p>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple client-side micro-interactions for character counter and deadline live-update
+  (function() {
+    const textarea = document.getElementById('governanceRemarks');
+    const counter = document.getElementById('charCounter');
+    const deadlineSelect = document.getElementById('deadlineSelect');
+    const previewDeadline = document.getElementById('previewDeadlineText');
+
+    if (textarea && counter) {
+      textarea.addEventListener('input', function() {
+        const length = this.value.length;
+        counter.textContent = `${length} / 600 chars`;
+      });
+    }
+
+    if (deadlineSelect && previewDeadline) {
+      deadlineSelect.addEventListener('change', function() {
+        const val = this.value;
+        if (val === '7') {
+          previewDeadline.textContent = 'October 31, 2025 at 23:59 UTC';
+        } else if (val === '14') {
+          previewDeadline.textContent = 'November 7, 2025 at 23:59 UTC';
+        } else if (val === '21') {
+          previewDeadline.textContent = 'November 14, 2025 at 23:59 UTC';
+        } else if (val === '30') {
+          previewDeadline.textContent = 'November 23, 2025 at 23:59 UTC';
+        }
+      });
+    }
+  })();
+</script></main></div></body></html>

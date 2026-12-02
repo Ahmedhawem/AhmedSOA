@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-highest": "#d5e3ff", "surface-container": "#e7eeff", "secondary-fixed-dim": "#ffb3b0", "error-container": "#ffdad6", "surface-dim": "#cbdbf9", "on-primary": "#ffffff", "tertiary-container": "#956c00", "primary-fixed-dim": "#79d4e2", "inverse-primary": "#79d4e2", "secondary-fixed": "#ffdad8", "outline": "#6e797b", "surface-container-lowest": "#ffffff", "inverse-surface": "#223148", "surface-container-high": "#dee8ff", "primary": "#00646f", "secondary": "#ae2f34", "on-secondary": "#ffffff", "on-secondary-container": "#6d0010", "outline-variant": "#bdc9ca", "primary-fixed": "#95f1ff", "on-primary-container": "#effdff", "on-tertiary-fixed": "#261900", "surface-variant": "#d5e3ff", "on-tertiary": "#ffffff", "surface": "#f9f9ff", "primary-container": "#087f8c", "tertiary": "#765500", "secondary-container": "#ff6b6b", "on-secondary-fixed-variant": "#8c1520", "background": "#f9f9ff", "on-tertiary-container": "#fff9f5", "on-tertiary-fixed-variant": "#5d4200", "on-secondary-fixed": "#410006", "error": "#ba1a1a", "inverse-on-surface": "#ebf1ff", "on-surface-variant": "#3e494a", "tertiary-fixed-dim": "#f4be4e", "on-error": "#ffffff", "surface-tint": "#006874", "on-error-container": "#93000a", "on-background": "#0c1c32", "tertiary-fixed": "#ffdea4", "surface-bright": "#f9f9ff", "on-primary-fixed": "#001f24", "on-surface": "#0c1c32", "surface-container-low": "#f0f3ff", "on-primary-fixed-variant": "#004f57" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "space-lg": "1.5rem", "margin": "1.5rem", "space-md": "1rem", "space-xl": "2.5rem", "gutter": "1.5rem", "space-sm": "0.5rem" }, "fontFamily": { "headline-md": ["Plus Jakarta Sans"], "body-lg": ["Manrope"], "body-md": ["Manrope"], "label-md": ["Manrope"], "title-lg": ["Plus Jakarta Sans"], "body-sm": ["Manrope"], "headline-sm": ["Plus Jakarta Sans"], "label-lg": ["Manrope"], "display-lg-mobile": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "label-sm": ["Manrope"] }, "fontSize": { "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "title-lg": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }] } } } }</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest shadow-[0_1px_8px_rgba(32,47,70,0.06)] z-50 flex flex-col justify-between py-6"><div class="flex flex-col gap-6"><div class="px-6 flex items-center gap-3"><img alt="Modern, friendly, and trustworthy vector-style logo for 'PawCare', a digital veterinary and pet-care platform. Combine a stylized paw print with a heart or subtle veterinary medical cross inside the main pad. Use Vibrant Teal (#087F8C) as the primary mark color, Coral (#FF6B6B) for the heart accent, and Midnight Navy (#202F46) for clean, rounded geometric typography. Clean white background, flat vector aesthetic, high contrast, no clutter.. Design context: - Primary color: #087f8c
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-full
+. The logo should be visually consistent with these brand tokens." class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrA-DqKZEBjt0hNyVGogixgG0bec8GJslC6Tc7C3k2A5t7nFkABfHc2KqWE36VT-78qewAlHeDlPgZF3iKnh_xpm0bUzBx0SYbdTyepV89Gxj4dozjht4TgN2DRAilAXm4G4X4mj1uBzemQAA9wXbdkcXirX7KVVsMo4Ay_x7DcWlBIi07ts7p4xx6fc-m2XYrLwceKHWHczkd0Ynhtq9NTMcb-nFB0N0vlsRKPQEfOF"/><div class="flex flex-col"><span class="font-title-lg text-title-lg text-on-surface tracking-tight leading-none">PawCare</span><span class="font-label-sm text-label-sm text-primary tracking-wide uppercase font-semibold mt-1">Clinical Care</span></div></div><div class="px-4"><div class="bg-surface-container-low p-space-sm rounded-DEFAULT flex flex-col gap-1"><div class="flex items-center gap-1.5 text-primary"><span class="material-symbols-outlined text-[16px]">verified</span><span class="font-label-md text-label-md truncate font-semibold">Pine Valley Sanctuary</span></div><span class="font-label-sm text-label-sm text-on-surface-variant font-mono">DEMO-CLINIC-005</span></div></div><nav class="flex flex-col gap-1 px-4" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><a class="flex items-center gap-3 px-4 py-2.5 rounded-DEFAULT text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container hover:text-on-surface transition-all" data-path="overview" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span>Overview</span></a><a class="flex items-center gap-3 px-4 py-2.5 rounded-DEFAULT text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container hover:text-on-surface transition-all" data-path="appointments" href="#"><span class="material-symbols-outlined text-[20px]">calendar_today</span><span>Appointments</span></a><a class="flex items-center gap-3 px-4 py-2.5 rounded-DEFAULT text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container hover:text-on-surface transition-all" data-path="patients" href="#"><span class="material-symbols-outlined text-[20px]">pets</span><span>Patients</span></a><a aria-current="page" class="flex items-center gap-3 px-4 py-2.5 rounded-DEFAULT transition-all bg-primary-container text-on-primary-container font-semibold shadow-[0_1px_8px_rgba(0,0,0,0.04)]" data-path="treatments-and-vaccines" href="#"><span class="material-symbols-outlined text-[20px]">vaccines</span><span>Treatments &amp; Vaccines</span></a><a class="flex items-center gap-3 px-4 py-2.5 rounded-DEFAULT text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container hover:text-on-surface transition-all" data-path="consultations" href="#"><span class="material-symbols-outlined text-[20px]">video_camera_front</span><span>Consultations</span></a><a class="flex items-center gap-3 px-4 py-2.5 rounded-DEFAULT text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container hover:text-on-surface transition-all" data-path="clinic-settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Clinic Settings</span></a></nav></div><div class="px-4 flex flex-col gap-2"><div class="bg-surface-container-high/60 rounded-DEFAULT p-space-sm flex items-center justify-between"><div class="flex items-center gap-2"><span class="h-2.5 w-2.5 rounded-full bg-primary animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface">Triage Mode Active</span></div><span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">24/7</span></div><div class="flex items-center gap-3 px-3 py-2 text-on-surface-variant"><span class="material-symbols-outlined text-[18px]">help_outline</span><span class="font-body-sm text-body-sm">Clinical Protocol v4.2</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(32,47,70,0.06)] z-40 flex items-center justify-between px-8"><div class="flex items-center gap-4 flex-1 max-w-lg"><div class="relative w-full"><span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span><input class="w-full bg-surface-container-lowest font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant pl-10 pr-4 py-2 rounded-full shadow-[0_1px_4px_rgba(32,47,70,0.04)] focus:outline-none focus:ring-2 focus:ring-primary-container" placeholder="Search feline patient, microchip ID, or owner..." type="text"/></div></div><div class="flex items-center gap-5"><button aria-label="Notifications" class="relative p-2 rounded-full hover:bg-surface-container text-on-surface-variant transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-secondary-container"></span></button><div class="h-6 w-px bg-outline-variant/30"></div><div class="flex items-center gap-3"><div class="flex flex-col text-right"><span class="font-label-lg text-label-lg text-on-surface font-semibold leading-tight">Dr. Melissa Aris</span><span class="font-label-sm text-label-sm text-primary font-medium">Head Feline Specialist</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative w-full pt-16 bg-surface px-8 pb-12"><div class="flex flex-col w-full">
+<!-- Demo Simulation Alert Banner -->
+<div class="w-full bg-surface-container-high text-on-surface py-2.5 px-6 rounded-DEFAULT mb-6 flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-3">
+<span class="flex h-2.5 w-2.5 rounded-full bg-secondary-container animate-pulse"></span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-primary font-bold">Demo Simulation</span>
+<span class="text-outline-variant font-body-sm text-body-sm">•</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">DEMO-CLINIC-005</span>
+<span class="text-outline-variant font-body-sm text-body-sm">—</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Fictional treatments &amp; immunization ledger for Pine Valley Feline Sanctuary.</span>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container-lowest text-primary px-3 py-1 rounded-full font-semibold">Audit Mode Active</span>
+</div>
+<!-- Header Action Zone -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-8">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md tracking-wider uppercase font-semibold">
+<span class="material-symbols-outlined text-[18px]">medical_services</span>
+<span>Veterinary Health Records</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Treatments, Vaccines &amp; Preventive Immunization</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+        Centralized clinical immunoprophylaxis tracking, batch lot traceability, and feline revaccination scheduling.
+      </p>
+</div>
+<div class="flex items-center flex-wrap gap-3">
+<button class="px-4 py-2.5 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-primary font-label-lg text-label-lg transition-all flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">forward_to_inbox</span>
+<span>Batch Due Reminders</span>
+</button>
+<button class="px-4 py-2.5 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-lg text-label-lg shadow-sm transition-all flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">prescriptions</span>
+<span>+ Record Treatment / Rx</span>
+</button>
+<button class="px-5 py-2.5 rounded-full bg-primary-container hover:bg-primary text-on-primary-container font-label-lg text-label-lg shadow-md hover:shadow-lg transition-all flex items-center gap-2" id="open-modal-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">vaccines</span>
+<span>+ Log Vaccination</span>
+</button>
+</div>
+</div>
+<!-- Key Clinical Overview Metrics (Bento-style Grid) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
+<!-- Stat 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-DEFAULT shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-lg text-label-lg text-on-surface-variant font-medium">Vaccines This Month</span>
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">vaccines</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-on-surface">48</span>
+<span class="font-label-md text-label-md text-primary font-semibold flex items-center">
+<span class="material-symbols-outlined text-[14px]">trending_up</span> +14%
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Triennial &amp; annual boosters logged</p>
+</div>
+<!-- Tiny Accent Sparkline Visual -->
+<div class="w-full h-1 bg-surface-container rounded-full mt-4 overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 78%"></div>
+</div>
+</div>
+<!-- Stat 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-DEFAULT shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-lg text-label-lg text-on-surface-variant font-medium">Scheduled Doses</span>
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">event_repeat</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-on-surface">32</span>
+<span class="font-label-md text-label-md text-on-surface-variant font-semibold">next 30d</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Confirmed client clinic slots</p>
+</div>
+<div class="w-full h-1 bg-surface-container rounded-full mt-4 overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 55%"></div>
+</div>
+</div>
+<!-- Stat 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-DEFAULT shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-lg text-label-lg text-on-surface-variant font-medium">Overdue Immunizations</span>
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">warning</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-secondary">3</span>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed px-2 py-0.5 rounded-full font-semibold">Immediate Action</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Booster window lapsed &gt;14 days</p>
+</div>
+<div class="w-full h-1 bg-surface-container rounded-full mt-4 overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 25%"></div>
+</div>
+</div>
+<!-- Stat 4 -->
+<div class="bg-surface-container-lowest p-6 rounded-DEFAULT shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-lg text-label-lg text-on-surface-variant font-medium">Sanctuary Compliance</span>
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-on-surface">98.2%</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Core AAFP</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Adherence to AAFP feline protocol</p>
+</div>
+<div class="w-full h-1 bg-surface-container rounded-full mt-4 overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 98.2%"></div>
+</div>
+</div>
+</div>
+<!-- Main Functional Section (Ledger & Filter Bar) -->
+<div class="bg-surface-container-lowest rounded-DEFAULT shadow-sm p-6 mb-8">
+<!-- Tab Controls & Filter Bar -->
+<div class="flex flex-col md:flex-row md:items-center justify-between pb-6 gap-4">
+<div class="flex items-center gap-2 bg-surface-container-low p-1 rounded-full">
+<button class="px-5 py-2 rounded-full bg-surface-container-lowest font-label-lg text-label-lg text-on-surface font-semibold shadow-sm flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">shield</span>
+<span>Vaccination Ledger</span>
+<span class="bg-primary/10 text-primary px-2 py-0.5 rounded-full font-label-sm text-label-sm font-bold">4 active</span>
+</button>
+<button class="px-5 py-2 rounded-full text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-all flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">medication</span>
+<span>Deworming &amp; Antiparasitic</span>
+</button>
+<button class="px-5 py-2 rounded-full text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-all flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">analytics</span>
+<span>Titer Blood Tests</span>
+</button>
+</div>
+<!-- Quick Search & Filter Chips -->
+<div class="flex items-center gap-3">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">filter_list</span>
+<select class="bg-surface-container-low font-body-sm text-body-sm text-on-surface pl-9 pr-8 py-2 rounded-full focus:outline-none appearance-none cursor-pointer">
+<option>All Feline Patients</option>
+<option>Verified Core Only</option>
+<option>Overdue First</option>
+<option>Foster Ward A</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none text-[18px]">arrow_drop_down</span>
+</div>
+<button class="p-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" title="Export Ledger CSV" type="button">
+<span class="material-symbols-outlined text-[20px]">download</span>
+</button>
+</div>
+</div>
+<!-- Responsive Vaccination Ledger Table -->
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low/70 text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-3.5 px-4 rounded-l-DEFAULT">Patient &amp; Signalment</th>
+<th class="py-3.5 px-4">Immunization Agent</th>
+<th class="py-3.5 px-4">Administered Date</th>
+<th class="py-3.5 px-4">Next Revaccination</th>
+<th class="py-3.5 px-4">Lot # &amp; Manufacturer</th>
+<th class="py-3.5 px-4">Attending Clinician</th>
+<th class="py-3.5 px-4">Status &amp; Verification</th>
+<th class="py-3.5 px-4 text-right rounded-r-DEFAULT">Action</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface">
+<!-- Row 1: Luna Jenkins (FVRCP Core Triennial) -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-4 px-4">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="A portrait of Luna, a calm 4-year-old Domestic Longhair cat with sleek calico fur, sitting alertly against a clean warm medical backdrop, captured in soft clinical studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeNWwWsTs1t-Qt1fGzZ4UdJmemgaTW8JplEqZUN8oTkKKyBZiUSzgv5NmgNW_efUXpbay1V0LtVY52jQL_R0IXK-mlBhSE7qxMnOR78pVk8vohq4DOBYxi_KWY5ilnxokirvM-zqIsvOy4MpQetPqTaAqBZhJfocC2Hfr50HNmHyT9uqrqAyFqGfQ-8_OFTaXRrWZGoMTFs4_H9ELqSm-mtEzvC2CZWsSMRrQDMEU"/>
+<div class="flex flex-col min-w-0">
+<span class="font-title-lg text-title-lg text-on-surface leading-tight font-semibold">Luna Jenkins</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Feline • 4y 2m • #0042</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-4">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">FVRCP Core Triennial</span>
+<span class="font-body-sm text-body-sm text-primary">Rhinotracheitis, Calici, Panleukopenia</span>
+</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="font-body-md text-body-md font-medium text-on-surface">Nov 04, 2026</span>
+<span class="font-label-sm text-label-sm block text-on-surface-variant">10:15 AM</span>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">event</span>
+<span class="font-label-lg text-label-lg font-semibold">Nov 2029</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">36-Month Interval</span>
+</td>
+<td class="py-4 px-4">
+<span class="font-label-md text-label-md font-mono bg-surface-container px-2 py-0.5 rounded text-on-surface">FVR-9921B</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-0.5">Boehringer Ingelheim</span>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Dr. Melissa Aris</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">DVM, Head Specialist</span>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Verified</span>
+</span>
+</td>
+<td class="py-4 px-4 text-right whitespace-nowrap">
+<button class="p-2 rounded-full hover:bg-surface-container text-on-surface-variant transition-colors" title="View Certificate" type="button">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</button>
+</td>
+</tr>
+<!-- Row 2: Luna Jenkins (Rabies 1-Year) -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-4 px-4">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="A portrait of Luna, a calm 4-year-old Domestic Longhair cat with sleek calico fur, sitting alertly against a clean warm medical backdrop, captured in soft clinical studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgb-Mwk881hfPNuznGdZKQpVJnrnP_TdgWeHInZB_FOW81xs90mFo7iJCgmzPl3OL_REd--xltFbBoDXSOw-i-uJqHdEyANyS9jf_ZbAn3g55_irSwJI9Amr3GtYHmqScMcL7zNWQVwQxgTQldrUlwi-iG7Q0_fm3rk3ij53Dzf4xSFt1jqr93TWmpWZgYj9iLiNxB5W7Hx2aDN47V56E_IVata20VP_8PR1kORoU"/>
+<div class="flex flex-col min-w-0">
+<span class="font-title-lg text-title-lg text-on-surface leading-tight font-semibold">Luna Jenkins</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Feline • 4y 2m • #0042</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-4">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Rabies 1-Year (PureVax)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Non-adjuvanted canarypox vector</span>
+</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="font-body-md text-body-md font-medium text-on-surface">Jan 14, 2026</span>
+<span class="font-label-sm text-label-sm block text-on-surface-variant">09:30 AM</span>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<div class="flex items-center gap-1.5 text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-tertiary">alarm</span>
+<span class="font-label-lg text-label-lg font-semibold">Jan 14, 2027</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-medium">Due in ~2 months</span>
+</td>
+<td class="py-4 px-4">
+<span class="font-label-md text-label-md font-mono bg-surface-container px-2 py-0.5 rounded text-on-surface">RAB-4412</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-0.5">Merial PureVax</span>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Dr. Melissa Aris</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">DVM, Head Specialist</span>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Verified</span>
+</span>
+</td>
+<td class="py-4 px-4 text-right whitespace-nowrap">
+<button class="p-2 rounded-full hover:bg-surface-container text-on-surface-variant transition-colors" title="View Certificate" type="button">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</button>
+</td>
+</tr>
+<!-- Row 3: Barnaby (FeLV Recombinant) -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-4 px-4">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="A charming young ginger tabby cat named Barnaby, 2 years old, with deep green eyes looking curiously at the camera on a neutral, soft teal veterinary examination surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvWs2sGZealBQBXaUkHNXQZU_MwDQI54_kc2O8cg7i15O_wI8kbUr2HUkYnWNnT0JjD7vNw05Nh23j_wz08Ez9gPEz4wxtmiZNqL6-fbK70pu0JocZovFDa4Td_rwe-chFhe2qH5dVoRQh0zRQYGURDV7SQbux17E-JdmE8CZtlcRJuZ5sGMpy5edayKQkzHskrEoN894MF6UYYGS3WTko572NJ5duKkkcfED1uS4"/>
+<div class="flex flex-col min-w-0">
+<span class="font-title-lg text-title-lg text-on-surface leading-tight font-semibold">Barnaby</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Feline • 2y 0m • #0108</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-4">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">FeLV Recombinant</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Feline Leukemia Virus booster</span>
+</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="font-body-md text-body-md font-medium text-on-surface">Oct 12, 2026</span>
+<span class="font-label-sm text-label-sm block text-on-surface-variant">02:40 PM</span>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">event</span>
+<span class="font-label-lg text-label-lg font-semibold">Oct 2027</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Annual Booster</span>
+</td>
+<td class="py-4 px-4">
+<span class="font-label-md text-label-md font-mono bg-surface-container px-2 py-0.5 rounded text-on-surface">FELV-8830</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-0.5">Zoetis Felocell</span>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Dr. Keith Lin</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Associate Vet Surg.</span>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Verified</span>
+</span>
+</td>
+<td class="py-4 px-4 text-right whitespace-nowrap">
+<button class="p-2 rounded-full hover:bg-surface-container text-on-surface-variant transition-colors" title="View Certificate" type="button">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</button>
+</td>
+</tr>
+<!-- Row 4: Oliver (Overdue Booster) -->
+<tr class="bg-secondary-fixed/20 hover:bg-secondary-fixed/30 transition-colors">
+<td class="py-4 px-4">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="An older silver-gray Russian Blue cat named Oliver, 7 years old, lying comfortably in a plush sanctuary basket with soft ambient lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvxPFUEgFBTgERElJy0smvGgKrJOmWGFZ0-QaXC8E5fCRQYndsGueZ_1ZNI9V6n8ae9JbR3KfKhvGnXPADJfbgilpMC6ZnOfTtIVraKIIuLk5Idu9bxWyQa9PqYEZNpYxUwUkLcJFQhIjAdaXN-A0PFNMNSIqGLrD69CNBURjGvI_deJfnh13NyjIgtXb6ERjNMeDb7ryIlU8ofb38F9JWzoeOaQirsJvknx-j_iU"/>
+<div class="flex flex-col min-w-0">
+<span class="font-title-lg text-title-lg text-on-surface leading-tight font-semibold">Oliver</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Feline • 7y 1m • #0019</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-4">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">FVRCP Booster</span>
+<span class="font-body-sm text-body-sm text-secondary font-medium">Core Protection Lapsed</span>
+</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="font-body-md text-body-md text-on-surface-variant italic">Nov 01, 2023 (Last)</span>
+<span class="font-label-sm text-label-sm block text-secondary font-semibold">36m Elapsed</span>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[16px]">error</span>
+<span class="font-label-lg text-label-lg font-bold">Nov 01, 2026</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Overdue by 19 days</span>
+</td>
+<td class="py-4 px-4">
+<span class="font-label-md text-label-md font-mono bg-surface-container px-2 py-0.5 rounded text-on-surface">Awaiting Batch</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-0.5">Elanco UltraNasal</span>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="font-label-lg text-label-lg text-on-surface-variant">Unassigned</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Triage Queue</span>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-[14px]">notification_important</span>
+<span>Overdue</span>
+</span>
+</td>
+<td class="py-4 px-4 text-right whitespace-nowrap">
+<button class="px-3 py-1.5 rounded-full bg-secondary text-on-secondary hover:bg-secondary-container hover:text-on-secondary-container transition-all font-label-sm text-label-sm font-semibold flex items-center gap-1 ml-auto" type="button">
+<span class="material-symbols-outlined text-[16px]">edit_calendar</span>
+<span>Schedule Shot</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination & Summary Footer -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 mt-4">
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+        Showing 4 verified feline immunization records of 48 total this quarter.
+      </span>
+<div class="flex items-center gap-2">
+<button class="px-3 py-1.5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md disabled:opacity-50" disabled="" type="button">Previous</button>
+<span class="px-3 py-1 font-label-md text-label-md text-primary font-bold">Page 1</span>
+<button class="px-3 py-1.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md" type="button">Next</button>
+</div>
+</div>
+</div>
+<!-- Bottom Regulatory Distinction Callout Note -->
+<div class="w-full bg-surface-container-low rounded-DEFAULT p-5 flex items-start gap-4 shadow-sm mb-6">
+<div class="w-9 h-9 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">gavel</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold">Clinical vs. Home Preventive Verification Standard</span>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        The Clinical Immunization Ledger displayed above is strictly authenticated by attending DVMs adhering to AAFP feline protocols with verified manufacturer lot tracking and cold-chain assurances. This formally distinguishes sanctuary clinical administrations from unverified owner-reported home oral preventives or OTC flea/tick topicals.
+      </p>
+</div>
+</div>
+<!-- Slide-out / Modal: + Log New Vaccination Form -->
+<div class="fixed inset-0 z-50 flex items-center justify-end bg-inverse-surface/40 backdrop-blur-sm transition-opacity hidden" id="vaccination-modal">
+<div class="w-full max-w-xl h-full bg-surface-container-lowest shadow-2xl p-8 flex flex-col justify-between overflow-y-auto transform transition-transform">
+<!-- Modal Header -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between pb-4">
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md font-semibold tracking-wider uppercase">
+<span class="material-symbols-outlined text-[20px]">vaccines</span>
+<span>Clinician Intake Form</span>
+</div>
+<button aria-label="Close modal" class="p-2 rounded-full hover:bg-surface-container text-on-surface-variant transition-colors" id="close-modal-btn" type="button">
+<span class="material-symbols-outlined text-[22px]">close</span>
+</button>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">Log New Vaccination</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Complete mandatory cold-chain dose tracing and anatomical site logging for feline health ledger verification.
+        </p>
+</div>
+<!-- Form Fields -->
+<form class="flex flex-col gap-5 my-6 flex-1">
+<!-- Patient Selector -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg font-semibold text-on-surface">Select Feline Patient *</label>
+<div class="relative">
+<select class="w-full bg-surface-container-low font-body-md text-body-md text-on-surface px-4 py-2.5 rounded-DEFAULT focus:outline-none focus:ring-2 focus:ring-primary appearance-none cursor-pointer">
+<option selected="">Luna Jenkins (#0042) — Calico, 4y 2m</option>
+<option>Barnaby (#0108) — Orange Tabby, 2y</option>
+<option>Oliver (#0019) — Russian Blue, 7y 1m (Overdue)</option>
+<option>Mochi (#0221) — Seal Point Siamese, 1y 4m</option>
+</select>
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Vaccine Type -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg font-semibold text-on-surface">Immunization Product Type *</label>
+<div class="relative">
+<select class="w-full bg-surface-container-low font-body-md text-body-md text-on-surface px-4 py-2.5 rounded-DEFAULT focus:outline-none focus:ring-2 focus:ring-primary appearance-none cursor-pointer">
+<option>FVRCP Core Booster (Feline Rhinotracheitis-Calici-Panleukopenia)</option>
+<option>Rabies 1-Year (PureVax Recombinant Canarypox)</option>
+<option>Rabies 3-Year (Standard Killed Inactivated)</option>
+<option>FeLV (Feline Leukemia Virus Recombinant)</option>
+<option>Bordetella Bronchiseptica (Intranasal)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Manufacturer & Batch Lot -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg font-semibold text-on-surface">Manufacturer *</label>
+<input class="bg-surface-container-low font-body-md text-body-md text-on-surface px-4 py-2.5 rounded-DEFAULT focus:outline-none focus:ring-2 focus:ring-primary" type="text" value="Boehringer Ingelheim Vetmedica"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg font-semibold text-on-surface">Batch Lot Number *</label>
+<input class="bg-surface-container-low font-body-md text-body-md text-on-surface font-mono px-4 py-2.5 rounded-DEFAULT focus:outline-none focus:ring-2 focus:ring-primary" placeholder="e.g. FVR-9921B" type="text" value="FVR-9921B"/>
+</div>
+</div>
+<!-- Route & Dose -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg font-semibold text-on-surface">Anatomical Route *</label>
+<div class="relative">
+<select class="w-full bg-surface-container-low font-body-md text-body-md text-on-surface px-4 py-2.5 rounded-DEFAULT focus:outline-none focus:ring-2 focus:ring-primary appearance-none cursor-pointer">
+<option>SQ Right Front Shoulder (FVRCP)</option>
+<option>SQ Right Hind Leg (Rabies standard)</option>
+<option>SQ Left Hind Leg (FeLV)</option>
+<option>Intranasal (IN drop application)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg font-semibold text-on-surface">Dose Volume (mL) *</label>
+<input class="bg-surface-container-low font-body-md text-body-md text-on-surface px-4 py-2.5 rounded-DEFAULT focus:outline-none focus:ring-2 focus:ring-primary" type="text" value="1.0 mL"/>
+</div>
+</div>
+<!-- Clinician & Timestamp -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg font-semibold text-on-surface">Administering Clinician *</label>
+<input class="bg-surface-container-low font-body-md text-body-md text-on-surface px-4 py-2.5 rounded-DEFAULT focus:outline-none focus:ring-2 focus:ring-primary" type="text" value="Dr. Melissa Aris, DVM"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg font-semibold text-on-surface">Date &amp; Time Administered *</label>
+<input class="bg-surface-container-low font-body-md text-body-md text-on-surface px-4 py-2.5 rounded-DEFAULT focus:outline-none focus:ring-2 focus:ring-primary" type="text" value="Nov 20, 2026, 10:00 AM"/>
+</div>
+</div>
+<!-- Adverse Reaction Observation -->
+<div class="flex flex-col gap-2 pt-1">
+<label class="font-label-lg text-label-lg font-semibold text-on-surface">15-Min Post-Injection Observation</label>
+<div class="grid grid-cols-3 gap-3">
+<label class="flex items-center gap-2 p-3 bg-surface-container-low rounded-DEFAULT cursor-pointer hover:bg-surface-container transition-colors">
+<input checked="" class="accent-primary w-4 h-4" name="reaction" type="radio"/>
+<span class="font-label-md text-label-md text-on-surface font-medium">None observed</span>
+</label>
+<label class="flex items-center gap-2 p-3 bg-surface-container-low rounded-DEFAULT cursor-pointer hover:bg-surface-container transition-colors">
+<input class="accent-primary w-4 h-4" name="reaction" type="radio"/>
+<span class="font-label-md text-label-md text-on-surface font-medium">Mild lethargy</span>
+</label>
+<label class="flex items-center gap-2 p-3 bg-surface-container-low rounded-DEFAULT cursor-pointer hover:bg-surface-container transition-colors">
+<input class="accent-secondary w-4 h-4" name="reaction" type="radio"/>
+<span class="font-label-md text-label-md text-secondary font-medium">Severe / Anaphylaxis</span>
+</label>
+</div>
+</div>
+</form>
+<!-- Modal Footer CTA -->
+<div class="flex items-center justify-end gap-3 pt-6">
+<button class="px-5 py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label-lg text-label-lg transition-colors" id="cancel-modal-btn" type="button">
+          Cancel
+        </button>
+<button class="px-6 py-2.5 rounded-full bg-primary-container hover:bg-primary text-on-primary-container font-label-lg text-label-lg font-semibold shadow-md flex items-center gap-2 transition-all" id="save-modal-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+<span>Save &amp; Sign Immunization Record</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+    // Micro-interactions for Modal Visibility
+    const openBtn = document.getElementById('open-modal-btn');
+    const closeBtn = document.getElementById('close-modal-btn');
+    const cancelBtn = document.getElementById('cancel-modal-btn');
+    const saveBtn = document.getElementById('save-modal-btn');
+    const modal = document.getElementById('vaccination-modal');
+
+    function showModal() {
+      modal.classList.remove('hidden');
+    }
+
+    function hideModal() {
+      modal.classList.add('hidden');
+    }
+
+    if (openBtn) openBtn.addEventListener('click', showModal);
+    if (closeBtn) closeBtn.addEventListener('click', hideModal);
+    if (cancelBtn) cancelBtn.addEventListener('click', hideModal);
+    if (saveBtn) {
+      saveBtn.addEventListener('click', () => {
+        saveBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span><span>Signing Record...</span>';
+        setTimeout(() => {
+          hideModal();
+          saveBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">verified_user</span><span>Save &amp; Sign Immunization Record</span>';
+        }, 600);
+      });
+    }
+
+    // Backdrop click dismiss
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) hideModal();
+    });
+  </script>
+</div></main></div></body></html>

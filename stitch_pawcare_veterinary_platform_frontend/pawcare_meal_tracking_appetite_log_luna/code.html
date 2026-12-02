@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "error": "#ba1a1a", "outline": "#6e797b", "surface-variant": "#d5e3ff", "surface-dim": "#cbdbf9", "on-secondary": "#ffffff", "on-secondary-container": "#6d0010", "tertiary-fixed-dim": "#f4be4e", "outline-variant": "#bdc9ca", "on-error": "#ffffff", "on-surface-variant": "#3e494a", "on-error-container": "#93000a", "surface": "#f9f9ff", "secondary-container": "#ff6b6b", "primary-fixed": "#95f1ff", "surface-container": "#e7eeff", "on-secondary-fixed-variant": "#8c1520", "background": "#f9f9ff", "secondary": "#ae2f34", "primary-container": "#087f8c", "on-tertiary": "#ffffff", "surface-bright": "#f9f9ff", "surface-container-highest": "#d5e3ff", "on-primary-fixed-variant": "#004f57", "on-primary": "#ffffff", "surface-container-low": "#f0f3ff", "secondary-fixed": "#ffdad8", "on-background": "#0c1c32", "on-primary-container": "#effdff", "on-tertiary-fixed-variant": "#5d4200", "on-primary-fixed": "#001f24", "primary-fixed-dim": "#79d4e2", "surface-container-high": "#dee8ff", "error-container": "#ffdad6", "tertiary-container": "#956c00", "on-secondary-fixed": "#410006", "tertiary": "#765500", "on-surface": "#0c1c32", "on-tertiary-container": "#fff9f5", "on-tertiary-fixed": "#261900", "primary": "#00646f", "surface-container-lowest": "#ffffff", "secondary-fixed-dim": "#ffb3b0", "inverse-primary": "#79d4e2", "inverse-surface": "#223148", "inverse-on-surface": "#ebf1ff", "tertiary-fixed": "#ffdea4", "surface-tint": "#006874" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "margin": "1.5rem", "space-md": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "gutter": "1.5rem", "space-lg": "1.5rem", "space-xl": "2.5rem" }, fontFamily: { "title-lg": ["Plus Jakarta Sans"], "body-lg": ["Manrope"], "body-md": ["Manrope"], "display-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-lg": ["Manrope"], "headline-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-sm": ["Manrope"], "label-md": ["Manrope"], "body-sm": ["Manrope"], "display-lg-mobile": ["Plus Jakarta Sans"] }, fontSize: { "title-lg": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><img alt="Modern, friendly, and trustworthy vector-style logo for 'PawCare', a digital veterinary and pet-care platform. Combine a stylized paw print with a heart or subtle veterinary medical cross inside the main pad. Use Vibrant Teal (#087F8C) as the primary mark color, Coral (#FF6B6B) for the heart accent, and Midnight Navy (#202F46) for clean, rounded geometric typography. Clean white background, flat vector aesthetic, high contrast, no clutter.. Design context: - Primary color: #087f8c
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-full
+. The logo should be visually consistent with these brand tokens." class="h-8 w-auto object-contain shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrA-DqKZEBjt0hNyVGogixgG0bec8GJslC6Tc7C3k2A5t7nFkABfHc2KqWE36VT-78qewAlHeDlPgZF3iKnh_xpm0bUzBx0SYbdTyepV89Gxj4dozjht4TgN2DRAilAXm4G4X4mj1uBzemQAA9wXbdkcXirX7KVVsMo4Ay_x7DcWlBIi07ts7p4xx6fc-m2XYrLwceKHWHczkd0Ynhtq9NTMcb-nFB0N0vlsRKPQEfOF"/><div class="flex flex-col min-w-0"><span class="font-label-sm text-label-sm text-primary uppercase tracking-wider leading-none">PawCare</span><h1 class="font-title-lg text-title-lg text-on-surface truncate leading-tight">Meal Tracking &amp; Appetite Log</h1></div></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Notifications" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full pb-10">
+<!-- 1. DEMO SANDBOX BANNER -->
+<div class="px-gutter pt-3 pb-2">
+<div class="bg-surface-container-high/70 backdrop-blur-sm rounded-lg p-space-md shadow-sm">
+<div class="flex items-center gap-space-xs flex-wrap mb-1.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-semibold tracking-wide uppercase">
+<span class="material-symbols-outlined text-[14px]">verified_user</span>
+          SEC-V3 GOVERNED DEMO
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]">local_hospital</span>
+          Pine Valley Feline Sanctuary • DEMO-CLINIC-005
+        </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+<strong class="font-semibold text-on-surface">DEMO SIMULATION:</strong> Fictional pet-care tracking interface. All meal entries, appetite observations, feeding schedules and patient information are illustrative. No real medical records or notifications are created.
+      </p>
+</div>
+</div>
+<!-- 2. LUNA'S PATIENT HEADER -->
+<div class="px-gutter py-2">
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-sm">
+<div class="flex items-start gap-space-md">
+<!-- Luna Avatar -->
+<div class="relative shrink-0">
+<img class="w-16 h-16 rounded-full object-cover shadow-sm" data-alt="A charming domestic shorthair cat with soft silver-grey fur and vibrant amber eyes resting serenely on a soft cream fleece blanket in a cozy sunlit room, gentle veterinary aesthetic, warm teal accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcf0uRbbVFD4AF8WmNAJuMiX1iTNrWVtQs90tsP2C3MZPM_YRPnK4Mt8AvG50r6_mGei684NSNP5HLA68Cj7SCpRRCT6e3T4bXXONMJFfrbf_jWt80bN0LGiWhPwcrziWj8dWTuRB79ZDMIojJg4Di7Jxnu-gO669Q8CJj38pKCm66LxjFcf_a2Ls7NZxTPH081FeYo3w45NLWWZOEA9hNvyQxLWJ81ZnRMKVfKP4"/>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center text-[12px] shadow">
+<span class="material-symbols-outlined text-[14px]">pets</span>
+</div>
+</div>
+<!-- Luna Details -->
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface truncate">Luna</h2>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-[12px]">vital_signs</span>
+              Recovery Monitoring
+            </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Spayed Female • Domestic Shorthair • 4y 2m • 4.10 kg
+          </p>
+<p class="font-label-sm text-label-sm text-outline mt-0.5">
+            Owner: Sarah Jenkins • Ref: DEMO-APT-2026-0042
+          </p>
+</div>
+</div>
+<!-- Transition Progress Indicator -->
+<div class="mt-space-md pt-space-sm bg-surface-container-low rounded-lg p-space-md">
+<div class="flex items-center justify-between text-on-surface mb-1.5">
+<span class="font-label-md text-label-md font-semibold flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">pace</span>
+            Day 1 of 4 — Gradual Food Transition
+          </span>
+<span class="font-label-sm text-label-sm font-bold text-primary">25%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2.5 rounded-full overflow-hidden flex">
+<div class="bg-primary-container h-full rounded-full transition-all duration-500" style="width: 25%"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic mt-2 text-center">
+          “Every little meal is another moment of care.”
+        </p>
+</div>
+</div>
+</div>
+<!-- 3. FOOD TRANSITION PROGRESS (4-DAY PLAN) -->
+<div class="px-gutter py-2">
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-sm">
+<div class="flex items-center justify-between gap-2 mb-2">
+<div class="flex items-center gap-2">
+<span class="w-8 h-8 rounded-full bg-primary-container/10 text-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">nutrition</span>
+</span>
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface leading-tight">Dietary Reintroduction Plan</h3>
+<span class="font-label-sm text-label-sm text-outline">Dr. Aris Protocol • Pine Valley Care</span>
+</div>
+</div>
+</div>
+<!-- Day Selector Chips -->
+<div class="grid grid-cols-4 gap-1.5 mt-3 mb-3" id="day-selector-group">
+<button class="day-chip active flex flex-col items-center p-2 rounded-xl bg-primary text-on-primary transition-all text-center shadow-sm" onclick="selectDay(1)">
+<span class="font-label-sm text-label-sm opacity-90 uppercase">Day 1</span>
+<span class="font-label-md text-label-md font-bold mt-0.5">75 / 25</span>
+<span class="font-label-sm text-[10px] mt-0.5 opacity-80">Today</span>
+</button>
+<button class="day-chip flex flex-col items-center p-2 rounded-xl bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-all text-center" onclick="selectDay(2)">
+<span class="font-label-sm text-label-sm opacity-90 uppercase">Day 2</span>
+<span class="font-label-md text-label-md font-bold mt-0.5">50 / 50</span>
+<span class="font-label-sm text-[10px] mt-0.5 text-outline">Sat</span>
+</button>
+<button class="day-chip flex flex-col items-center p-2 rounded-xl bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-all text-center" onclick="selectDay(3)">
+<span class="font-label-sm text-label-sm opacity-90 uppercase">Day 3</span>
+<span class="font-label-md text-label-md font-bold mt-0.5">25 / 75</span>
+<span class="font-label-sm text-[10px] mt-0.5 text-outline">Sun</span>
+</button>
+<button class="day-chip flex flex-col items-center p-2 rounded-xl bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-all text-center" onclick="selectDay(4)">
+<span class="font-label-sm text-label-sm opacity-90 uppercase">Day 4</span>
+<span class="font-label-md text-label-md font-bold mt-0.5">0 / 100</span>
+<span class="font-label-sm text-[10px] mt-0.5 text-outline">Kibble</span>
+</button>
+</div>
+<!-- Segmented Bar Ratio -->
+<div class="bg-surface-container-low p-space-md rounded-lg mb-3">
+<div class="flex items-center justify-between text-label-md font-label-md mb-1.5">
+<span class="text-primary font-semibold flex items-center gap-1">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container inline-block"></span>
+            75% Royal Canin GI Wet
+          </span>
+<span class="text-tertiary-container font-semibold flex items-center gap-1">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-fixed-dim inline-block"></span>
+            25% Familiar Kibble
+          </span>
+</div>
+<div class="w-full h-3 rounded-full overflow-hidden flex shadow-inner bg-surface-container">
+<div class="bg-primary-container h-full transition-all duration-300" style="width: 75%"></div>
+<div class="bg-tertiary-fixed-dim h-full transition-all duration-300" style="width: 25%"></div>
+</div>
+</div>
+<!-- Portion Guideline Note -->
+<div class="flex items-start gap-2 text-on-surface-variant bg-surface-container-low/60 p-space-sm rounded-lg mb-2">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">soup_kitchen</span>
+<p class="font-body-sm text-body-sm leading-relaxed">
+<span class="font-semibold text-on-surface">Portion Guideline:</span> Warm 1/4 can of GI wet food with 1 tsp warm water, mix with 1 tbsp familiar kibble. Split across 3 small meals.
+        </p>
+</div>
+<!-- Protocol Disclaimer -->
+<p class="font-label-sm text-[11px] text-outline italic text-center">
+        Illustrative transition plan only. Follow the fictional clinician instructions shown in the demo. Do not treat this prototype as real veterinary advice.
+      </p>
+</div>
+</div>
+<!-- 4. TODAY'S MEAL TRACKING -->
+<div class="px-gutter py-2">
+<!-- Header with CTA -->
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">Today's Feeding Log</h3>
+<p class="font-label-sm text-label-sm text-outline">Friday, November 6, 2026</p>
+</div>
+<button class="inline-flex items-center gap-1 px-4 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md font-semibold shadow hover:opacity-95 active:scale-95 transition-all" onclick="openLogSheet('Dinner')">
+<span class="material-symbols-outlined text-[18px]">add</span>
+        Log Meal
+      </button>
+</div>
+<!-- 3 Meal Slots -->
+<div class="space-y-space-sm">
+<!-- Breakfast (Completed) -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm transition-all">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2.5">
+<div class="w-10 h-10 rounded-full bg-primary-container/15 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">wb_twilight</span>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<h4 class="font-title-lg text-title-lg text-on-surface">Breakfast</h4>
+<span class="material-symbols-outlined text-primary text-[18px]" title="Logged">check_circle</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">08:30 AM • Completed</span>
+</div>
+</div>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold">
+            Eager Appetite
+          </span>
+</div>
+<div class="mt-3 grid grid-cols-2 gap-2 bg-surface-container-low p-space-sm rounded-lg">
+<div>
+<span class="font-label-sm text-[11px] text-outline block">Food Mixture</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">75% GI Wet + 25% Kibble</span>
+</div>
+<div>
+<span class="font-label-sm text-[11px] text-outline block">Offered / Eaten</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">45g offered • <span class="text-primary font-bold">42g eaten</span> (93%)</span>
+</div>
+</div>
+<div class="mt-2.5 flex items-center justify-between text-body-sm font-body-sm pt-2">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary">verified</span>
+<span>Post-meal emesis: <strong class="text-on-surface font-semibold">None observed</strong></span>
+</div>
+<button class="text-primary font-label-sm text-label-sm font-semibold flex items-center gap-0.5" onclick="toggleDetails('breakfast-notes')">
+            Notes <span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+<div class="mt-2 pt-2 text-on-surface-variant text-body-sm font-body-sm bg-surface-container-lowest rounded p-2 hidden" id="breakfast-notes">
+<p class="italic">“Finished promptly, purred afterward at window.”</p>
+</div>
+</div>
+<!-- Lunch (Completed) -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm transition-all">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2.5">
+<div class="w-10 h-10 rounded-full bg-primary-container/15 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">light_mode</span>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<h4 class="font-title-lg text-title-lg text-on-surface">Lunch</h4>
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">01:15 PM • Completed</span>
+</div>
+</div>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold">
+            Normal Appetite
+          </span>
+</div>
+<div class="mt-3 grid grid-cols-2 gap-2 bg-surface-container-low p-space-sm rounded-lg">
+<div>
+<span class="font-label-sm text-[11px] text-outline block">Food Mixture</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">75% GI Wet + 25% Kibble</span>
+</div>
+<div>
+<span class="font-label-sm text-[11px] text-outline block">Offered / Eaten</span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">40g offered • <span class="text-primary font-bold">38g eaten</span> (95%)</span>
+</div>
+</div>
+<div class="mt-2.5 flex items-center justify-between text-body-sm font-body-sm pt-2">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary">verified</span>
+<span>Post-meal emesis: <strong class="text-on-surface font-semibold">None observed</strong></span>
+</div>
+<button class="text-primary font-label-sm text-label-sm font-semibold flex items-center gap-0.5" onclick="toggleDetails('lunch-notes')">
+            Notes <span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+<div class="mt-2 pt-2 text-on-surface-variant text-body-sm font-body-sm bg-surface-container-lowest rounded p-2 hidden" id="lunch-notes">
+<p class="italic">“Warmed in microwave for 5 sec, ate steadily.”</p>
+</div>
+</div>
+<!-- Dinner (Upcoming / Pending) -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm relative overflow-hidden">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2.5">
+<div class="w-10 h-10 rounded-full bg-tertiary-container/15 text-tertiary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">bedtime</span>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<h4 class="font-title-lg text-title-lg text-on-surface">Dinner</h4>
+<span class="inline-flex px-2 py-0.2 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-[10px] font-bold">Pending</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Scheduled for 06:30 PM</span>
+</div>
+</div>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+            Target: ~40g
+          </span>
+</div>
+<div class="mt-3 flex items-center justify-between p-space-sm bg-surface-container-low rounded-lg">
+<div class="text-body-sm font-body-sm text-on-surface-variant">
+<span class="font-semibold text-on-surface">Plan:</span> 75% GI Wet + 25% Kibble
+          </div>
+<button class="px-3.5 py-1.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md font-semibold hover:opacity-90 active:scale-95 transition-all shadow-sm flex items-center gap-1" onclick="openLogSheet('Dinner')">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+            Record Dinner Entry
+          </button>
+</div>
+</div>
+</div>
+</div>
+<!-- 5. APPETITE & TOLERANCE INSIGHTS -->
+<div class="px-gutter py-2">
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-sm">
+<div class="flex items-center justify-between gap-2 mb-3">
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">Tolerance &amp; Appetite Insights</h3>
+<span class="font-label-sm text-label-sm text-outline">Real-time Recovery Metrics</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[12px]">analytics</span>
+          Day 1 Summary
+        </span>
+</div>
+<!-- Mini-Dashboard Grid -->
+<div class="grid grid-cols-2 gap-2.5 mb-3">
+<!-- Meals Logged -->
+<div class="bg-surface-container-low p-space-md rounded-lg flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">restaurant_menu</span>
+            Meals Logged
+          </span>
+<div class="mt-2">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">2 <span class="text-label-md text-outline font-normal">/ 3 scheduled</span></span>
+<div class="w-full bg-surface-container-highest h-1.5 rounded-full mt-1.5">
+<div class="bg-primary-container h-full rounded-full" style="width: 66%"></div>
+</div>
+</div>
+</div>
+<!-- Clearance Rate -->
+<div class="bg-surface-container-low p-space-md rounded-lg flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">check_box</span>
+            Food Clearance
+          </span>
+<div class="mt-2">
+<span class="font-headline-sm text-headline-sm font-bold text-primary">94%</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant block mt-0.5">80g eaten / 85g offered</span>
+</div>
+</div>
+<!-- Appetite Score -->
+<div class="bg-surface-container-low p-space-md rounded-lg flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">sentiment_satisfied</span>
+            Appetite Score
+          </span>
+<div class="mt-2">
+<span class="font-title-lg text-title-lg font-bold text-on-surface flex items-center gap-1">
+              High / Normal
+              <span class="material-symbols-outlined text-primary text-[18px]">trending_up</span>
+</span>
+<span class="font-label-sm text-[11px] text-outline block mt-0.5">Steady recovery curve</span>
+</div>
+</div>
+<!-- Emesis Count -->
+<div class="bg-surface-container-low p-space-md rounded-lg flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">health_and_safety</span>
+            Vomiting Episodes
+          </span>
+<div class="mt-2">
+<span class="font-headline-sm text-headline-sm font-bold text-primary">0 <span class="text-label-md text-outline font-normal">in 48h</span></span>
+<span class="font-label-sm text-[11px] text-outline block mt-0.5">GI tolerance stable</span>
+</div>
+</div>
+</div>
+<!-- Hydration Snapshot -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">water_drop</span>
+<span class="font-body-sm text-body-sm text-on-surface">Hydration: <strong class="font-semibold">Stable</strong> (Fountain drinking verified)</span>
+</div>
+<span class="material-symbols-outlined text-primary text-[18px]">done</span>
+</div>
+<!-- Data Source Badge -->
+<div class="mt-3 text-center">
+<span class="inline-flex items-center gap-1 font-label-sm text-[10px] uppercase tracking-wider text-outline">
+<span class="material-symbols-outlined text-[12px]">info</span>
+          Owner-Reported Observations — Illustrative Demo Data
+        </span>
+</div>
+</div>
+</div>
+<!-- 6. DAILY WELLNESS & OBSERVATIONS -->
+<div class="px-gutter py-2">
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-sm">
+<div class="flex items-center justify-between mb-3">
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">Daily Wellness Check</h3>
+<span class="font-label-sm text-label-sm text-outline">Nov 6, 2026</span>
+</div>
+<!-- Interactive Pills: Water Intake -->
+<div class="mb-3">
+<label class="font-label-md text-label-md font-semibold text-on-surface block mb-1.5 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">water_drop</span>
+          Water Intake
+        </label>
+<div class="flex flex-wrap gap-1.5" id="water-intake-group">
+<button class="opt-pill active px-3 py-1.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-semibold transition-all" onclick="selectOption(this, 'water')">Normal</button>
+<button class="opt-pill px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm transition-all" onclick="selectOption(this, 'water')">Less than usual</button>
+<button class="opt-pill px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm transition-all" onclick="selectOption(this, 'water')">More than usual</button>
+<button class="opt-pill px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm transition-all" onclick="selectOption(this, 'water')">Unsure</button>
+</div>
+</div>
+<!-- Interactive Pills: Stool Quality -->
+<div class="mb-3">
+<label class="font-label-md text-label-md font-semibold text-on-surface block mb-1.5 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">medical_information</span>
+          Stool Quality
+        </label>
+<div class="flex flex-wrap gap-1.5" id="stool-group">
+<button class="opt-pill active px-3 py-1.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-semibold transition-all" onclick="selectOption(this, 'stool')">Normal</button>
+<button class="opt-pill px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm transition-all" onclick="selectOption(this, 'stool')">Soft</button>
+<button class="opt-pill px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm transition-all" onclick="selectOption(this, 'stool')">Loose</button>
+<button class="opt-pill px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm transition-all" onclick="selectOption(this, 'stool')">Not observed</button>
+</div>
+</div>
+<!-- Interactive Pills: Energy Level -->
+<div class="mb-3">
+<label class="font-label-md text-label-md font-semibold text-on-surface block mb-1.5 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">bolt</span>
+          Energy &amp; Demeanor
+        </label>
+<div class="flex flex-wrap gap-1.5" id="energy-group">
+<button class="opt-pill active px-3 py-1.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-semibold transition-all" onclick="selectOption(this, 'energy')">Active / Relaxed</button>
+<button class="opt-pill px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm transition-all" onclick="selectOption(this, 'energy')">Quiet</button>
+<button class="opt-pill px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm transition-all" onclick="selectOption(this, 'energy')">Lethargic</button>
+</div>
+</div>
+<!-- Daily Notes Input -->
+<div class="mb-3">
+<label class="font-label-md text-label-md font-semibold text-on-surface block mb-1">Observation Notes</label>
+<textarea class="w-full bg-surface-container-low rounded-xl p-space-md text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary transition-all resize-none" rows="2">Drinking well from the water fountain; no retching or stomach spasms noticed.</textarea>
+</div>
+<!-- Gentle Medical Warning Box -->
+<div class="bg-secondary-fixed/50 p-space-md rounded-xl flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[22px] shrink-0 mt-0.5">warning</span>
+<p class="font-body-sm text-body-sm text-on-secondary-fixed-variant leading-relaxed">
+<strong>Clinic Alert Protocol:</strong> If Luna experiences repeated vomiting, refusal to eat for &gt;12 hours, or acute lethargy, call Pine Valley Feline Sanctuary or 24/7 ER immediately.
+        </p>
+</div>
+</div>
+</div>
+<!-- 7. CHRONOLOGICAL MEAL HISTORY -->
+<div class="px-gutter py-2">
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-sm">
+<div class="flex items-center justify-between mb-3">
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">Meal History</h3>
+<span class="font-label-sm text-label-sm text-outline">Recent Intake Logs</span>
+</div>
+<!-- Filter Pills -->
+<div class="flex items-center gap-1 bg-surface-container-low p-1 rounded-full text-label-sm font-label-sm">
+<button class="hist-filter active px-2.5 py-1 rounded-full bg-surface-container-lowest text-primary font-semibold shadow-sm transition-all" onclick="filterHistory('today', this)">Today</button>
+<button class="hist-filter px-2.5 py-1 rounded-full text-on-surface-variant hover:text-on-surface transition-all" onclick="filterHistory('3days', this)">3 Days</button>
+<button class="hist-filter px-2.5 py-1 rounded-full text-on-surface-variant hover:text-on-surface transition-all" onclick="filterHistory('all', this)">All</button>
+</div>
+</div>
+<!-- List of entries -->
+<div class="space-y-2" id="history-container">
+<!-- Entry 1 -->
+<div class="p-space-sm bg-surface-container-low rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[16px]">restaurant</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-title-lg text-[15px] font-semibold text-on-surface">Lunch • 38g Eaten</span>
+<span class="font-label-sm text-[11px] px-1.5 py-0.2 bg-primary/10 text-primary rounded-full">Day 1</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline truncate block">1:15 PM • 75% GI Wet / 25% Kibble • Normal appetite</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="w-7 h-7 rounded-full text-on-surface-variant hover:text-primary hover:bg-surface flex items-center justify-center transition-colors" onclick="editMeal('Lunch')">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+</button>
+</div>
+</div>
+<!-- Entry 2 -->
+<div class="p-space-sm bg-surface-container-low rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[16px]">restaurant</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-title-lg text-[15px] font-semibold text-on-surface">Breakfast • 42g Eaten</span>
+<span class="font-label-sm text-[11px] px-1.5 py-0.2 bg-primary/10 text-primary rounded-full">Day 1</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline truncate block">8:30 AM • 75% GI Wet / 25% Kibble • Eager appetite</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="w-7 h-7 rounded-full text-on-surface-variant hover:text-primary hover:bg-surface flex items-center justify-center transition-colors" onclick="editMeal('Breakfast')">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 8. INTERACTIVE MEAL LOGGING BOTTOM SHEET (Modal Overlay) -->
+<div class="fixed inset-0 z-50 bg-on-surface/40 backdrop-blur-sm hidden flex flex-col justify-end transition-opacity duration-300" id="log-meal-sheet">
+<div class="bg-surface-container-lowest rounded-t-xl p-space-lg max-w-lg mx-auto w-full shadow-2xl max-h-[751px] overflow-y-auto">
+<!-- Sheet Header -->
+<div class="flex items-center justify-between pb-3 mb-2">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">add_task</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Log Luna's Meal</h3>
+<span class="font-label-sm text-label-sm text-outline">Simulation Form Entry</span>
+</div>
+</div>
+<button class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center transition-colors" onclick="closeLogSheet()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Meal Selection Tabs -->
+<div class="mb-4">
+<label class="font-label-md text-label-md font-semibold text-on-surface block mb-1.5">Meal Window</label>
+<div class="grid grid-cols-4 gap-1.5" id="sheet-meal-tabs">
+<button class="sheet-meal-btn py-2 rounded-xl bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-semibold transition-all" onclick="setSheetMeal('Breakfast', this)" type="button">Breakfast</button>
+<button class="sheet-meal-btn py-2 rounded-xl bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-semibold transition-all" onclick="setSheetMeal('Lunch', this)" type="button">Lunch</button>
+<button class="sheet-meal-btn active py-2 rounded-xl bg-primary text-on-primary font-label-sm text-label-sm font-semibold transition-all" onclick="setSheetMeal('Dinner', this)" type="button">Dinner</button>
+<button class="sheet-meal-btn py-2 rounded-xl bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-semibold transition-all" onclick="setSheetMeal('Snack', this)" type="button">Snack</button>
+</div>
+</div>
+<!-- Feeding Time -->
+<div class="mb-4">
+<label class="font-label-md text-label-md font-semibold text-on-surface block mb-1.5">Feeding Time</label>
+<input class="w-full bg-surface-container-low rounded-xl px-4 py-2.5 text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary" id="sheet-time" type="text" value="06:30 PM"/>
+</div>
+<!-- Food Type Toggle -->
+<div class="mb-4">
+<label class="font-label-md text-label-md font-semibold text-on-surface block mb-1.5">Food Composition</label>
+<div class="space-y-1.5" id="sheet-food-group">
+<button class="w-full p-2.5 rounded-xl bg-primary/10 text-primary font-label-sm text-label-sm font-semibold flex items-center justify-between food-btn active transition-all" onclick="setFoodType(this)" type="button">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+              75% GI Wet / 25% Kibble (Day 1 Recommendation)
+            </span>
+<span class="material-symbols-outlined text-[16px]">check</span>
+</button>
+<button class="w-full p-2.5 rounded-xl bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-semibold flex items-center justify-between food-btn transition-all" onclick="setFoodType(this)" type="button">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">soup_kitchen</span>
+              100% Royal Canin GI Wet Food
+            </span>
+</button>
+<button class="w-full p-2.5 rounded-xl bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-semibold flex items-center justify-between food-btn transition-all" onclick="setFoodType(this)" type="button">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">grain</span>
+              100% Usual Dry Kibble
+            </span>
+</button>
+</div>
+</div>
+<!-- Steppers: Amount Offered and Eaten -->
+<div class="grid grid-cols-2 gap-3 mb-4">
+<div class="bg-surface-container-low p-space-sm rounded-xl">
+<span class="font-label-sm text-label-sm text-outline block mb-1">Offered (grams)</span>
+<div class="flex items-center justify-between">
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center font-bold shadow-sm" onclick="adjustAmount('offered', -5)" type="button">-</button>
+<span class="font-title-lg text-title-lg font-bold text-on-surface" id="amount-offered">40g</span>
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center font-bold shadow-sm" onclick="adjustAmount('offered', 5)" type="button">+</button>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-xl">
+<span class="font-label-sm text-label-sm text-outline block mb-1">Eaten (grams)</span>
+<div class="flex items-center justify-between">
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center font-bold shadow-sm" onclick="adjustAmount('eaten', -5)" type="button">-</button>
+<span class="font-title-lg text-title-lg font-bold text-primary" id="amount-eaten">38g</span>
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center font-bold shadow-sm" onclick="adjustAmount('eaten', 5)" type="button">+</button>
+</div>
+</div>
+</div>
+<!-- Appetite Radio Buttons -->
+<div class="mb-4">
+<label class="font-label-md text-label-md font-semibold text-on-surface block mb-1.5">Appetite Assessment</label>
+<div class="grid grid-cols-4 gap-1.5" id="sheet-appetite-group">
+<button class="appetite-btn p-2 rounded-xl bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-semibold transition-all text-center" onclick="setAppetite(this, 'Eager')" type="button">Eager</button>
+<button class="appetite-btn active p-2 rounded-xl bg-primary text-on-primary font-label-sm text-label-sm font-semibold transition-all text-center" onclick="setAppetite(this, 'Normal')" type="button">Normal</button>
+<button class="appetite-btn p-2 rounded-xl bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-semibold transition-all text-center" onclick="setAppetite(this, 'Hesitant')" type="button">Hesitant</button>
+<button class="appetite-btn p-2 rounded-xl bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-semibold transition-all text-center" onclick="setAppetite(this, 'Refused')" type="button">Refused</button>
+</div>
+</div>
+<!-- Post-meal Emesis Check -->
+<div class="mb-4 bg-surface-container-low p-space-sm rounded-xl flex items-center justify-between">
+<div>
+<span class="font-label-md text-label-md font-semibold text-on-surface block">Post-meal Emesis / Vomiting?</span>
+<span class="font-label-sm text-[11px] text-outline">Observed within 1 hour after eating</span>
+</div>
+<div class="flex items-center gap-1.5" id="emesis-toggle-group">
+<button class="emesis-btn active px-3 py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-semibold transition-all" onclick="setEmesis(false, this)" type="button">No</button>
+<button class="emesis-btn px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm transition-all" onclick="setEmesis(true, this)" type="button">Yes</button>
+</div>
+</div>
+<!-- Notes Text Area -->
+<div class="mb-5">
+<label class="font-label-md text-label-md font-semibold text-on-surface block mb-1">Owner Observations (Optional)</label>
+<textarea class="w-full bg-surface-container-low rounded-xl p-3 text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary transition-all resize-none" id="sheet-notes" placeholder="E.g., Ate willingly, purred after eating, no tummy gurgles..." rows="2"></textarea>
+</div>
+<!-- Modal Action Buttons -->
+<div class="flex items-center gap-2 pt-2">
+<button class="flex-1 py-3 rounded-full bg-primary-container text-on-primary font-title-lg text-title-lg font-bold shadow-md hover:opacity-95 active:scale-[0.98] transition-all flex items-center justify-center gap-1.5" onclick="saveMealLog()" type="button">
+<span class="material-symbols-outlined text-[20px]">save</span>
+          Save Meal Log
+        </button>
+<button class="px-5 py-3 rounded-full bg-surface-container text-on-surface-variant font-label-lg text-label-lg font-semibold hover:bg-surface-container-high transition-colors" onclick="closeLogSheet()" type="button">
+          Cancel
+        </button>
+</div>
+</div>
+</div>
+<!-- Interactive Feedback Toast -->
+<div class="fixed top-20 left-1/2 -translate-x-1/2 z-50 bg-inverse-surface text-inverse-on-surface px-4 py-2.5 rounded-full shadow-lg font-label-md text-label-md flex items-center gap-2 transition-all duration-300 opacity-0 pointer-events-none transform -translate-y-2" id="demo-toast">
+<span class="material-symbols-outlined text-primary-fixed-dim text-[18px]">check_circle</span>
+<span id="toast-text">Meal Logged Successfully (Simulation)</span>
+</div>
+</div>
+<script>
+  // Interactive Bottom Sheet Controllers
+  function openLogSheet(mealName) {
+    const sheet = document.getElementById('log-meal-sheet');
+    sheet.classList.remove('hidden');
+    // If meal name passed, highlight button
+    if (mealName) {
+      const buttons = document.querySelectorAll('.sheet-meal-btn');
+      buttons.forEach(btn => {
+        if (btn.textContent.trim().toLowerCase() === mealName.toLowerCase()) {
+          btn.classList.add('active', 'bg-primary', 'text-on-primary');
+          btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        } else {
+          btn.classList.remove('active', 'bg-primary', 'text-on-primary');
+          btn.classList.add('bg-surface-container', 'text-on-surface-variant');
+        }
+      });
+    }
+  }
+
+  function closeLogSheet() {
+    const sheet = document.getElementById('log-meal-sheet');
+    sheet.classList.add('hidden');
+  }
+
+  function setSheetMeal(name, el) {
+    document.querySelectorAll('.sheet-meal-btn').forEach(btn => {
+      btn.classList.remove('active', 'bg-primary', 'text-on-primary');
+      btn.classList.add('bg-surface-container', 'text-on-surface-variant');
+    });
+    el.classList.add('active', 'bg-primary', 'text-on-primary');
+    el.classList.remove('bg-surface-container', 'text-on-surface-variant');
+  }
+
+  function setFoodType(el) {
+    document.querySelectorAll('#sheet-food-group .food-btn').forEach(btn => {
+      btn.classList.remove('active', 'bg-primary/10', 'text-primary');
+      btn.classList.add('bg-surface-container', 'text-on-surface-variant');
+      const icon = btn.querySelector('.material-symbols-outlined:last-child');
+      if (icon && icon.textContent === 'check') icon.remove();
+    });
+    el.classList.add('active', 'bg-primary/10', 'text-primary');
+    el.classList.remove('bg-surface-container', 'text-on-surface-variant');
+    const checkSpan = document.createElement('span');
+    checkSpan.className = 'material-symbols-outlined text-[16px]';
+    checkSpan.textContent = 'check';
+    el.appendChild(checkSpan);
+  }
+
+  let offeredAmount = 40;
+  let eatenAmount = 38;
+
+  function adjustAmount(type, delta) {
+    if (type === 'offered') {
+      offeredAmount = Math.max(5, offeredAmount + delta);
+      document.getElementById('amount-offered').textContent = offeredAmount + 'g';
+    } else {
+      eatenAmount = Math.max(0, Math.min(offeredAmount, eatenAmount + delta));
+      document.getElementById('amount-eaten').textContent = eatenAmount + 'g';
+    }
+  }
+
+  function setAppetite(el, level) {
+    document.querySelectorAll('.appetite-btn').forEach(btn => {
+      btn.classList.remove('active', 'bg-primary', 'text-on-primary');
+      btn.classList.add('bg-surface-container', 'text-on-surface-variant');
+    });
+    el.classList.add('active', 'bg-primary', 'text-on-primary');
+    el.classList.remove('bg-surface-container', 'text-on-surface-variant');
+  }
+
+  function setEmesis(hasEmesis, el) {
+    document.querySelectorAll('.emesis-btn').forEach(btn => {
+      btn.classList.remove('active', 'bg-primary', 'text-on-primary');
+      btn.classList.add('bg-surface-container', 'text-on-surface-variant');
+    });
+    el.classList.add('active', 'bg-primary', 'text-on-primary');
+    el.classList.remove('bg-surface-container', 'text-on-surface-variant');
+  }
+
+  function saveMealLog() {
+    closeLogSheet();
+    showToast('Meal Logged Successfully (Simulation)');
+  }
+
+  function showToast(message) {
+    const toast = document.getElementById('demo-toast');
+    const toastText = document.getElementById('toast-text');
+    toastText.textContent = message;
+    toast.classList.remove('opacity-0', 'pointer-events-none', '-translate-y-2');
+    toast.classList.add('opacity-100', 'translate-y-0');
+    setTimeout(() => {
+      toast.classList.add('opacity-0', 'pointer-events-none', '-translate-y-2');
+      toast.classList.remove('opacity-100', 'translate-y-0');
+    }, 2800);
+  }
+
+  function selectOption(btn, category) {
+    const group = btn.parentElement;
+    group.querySelectorAll('.opt-pill').forEach(b => {
+      b.classList.remove('active', 'bg-primary', 'text-on-primary', 'font-semibold');
+      b.classList.add('bg-surface-container', 'text-on-surface-variant');
+    });
+    btn.classList.add('active', 'bg-primary', 'text-on-primary', 'font-semibold');
+    btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+    showToast('Observation updated (Simulation)');
+  }
+
+  function toggleDetails(id) {
+    const el = document.getElementById(id);
+    if (el) el.classList.toggle('hidden');
+  }
+
+  function selectDay(dayNumber) {
+    const chips = document.querySelectorAll('#day-selector-group .day-chip');
+    chips.forEach((c, idx) => {
+      if (idx === dayNumber - 1) {
+        c.classList.add('active', 'bg-primary', 'text-on-primary');
+        c.classList.remove('bg-surface-container', 'text-on-surface-variant');
+      } else {
+        c.classList.remove('active', 'bg-primary', 'text-on-primary');
+        c.classList.add('bg-surface-container', 'text-on-surface-variant');
+      }
+    });
+    showToast(`Viewing Day ${dayNumber} Protocol Guidelines`);
+  }
+
+  function filterHistory(filter, btn) {
+    document.querySelectorAll('.hist-filter').forEach(b => {
+      b.classList.remove('active', 'bg-surface-container-lowest', 'text-primary', 'font-semibold', 'shadow-sm');
+      b.classList.add('text-on-surface-variant');
+    });
+    btn.classList.add('active', 'bg-surface-container-lowest', 'text-primary', 'font-semibold', 'shadow-sm');
+    btn.classList.remove('text-on-surface-variant');
+    showToast(`Filtered History: ${filter}`);
+  }
+
+  function editMeal(name) {
+    openLogSheet(name);
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(12,28,50,0.06)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-20 px-space-xs max-w-lg mx-auto"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="care" href="#"><span class="material-symbols-outlined text-[24px]">medical_services</span><span class="font-label-sm text-label-sm mt-0.5">Care</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="meal-tracking-appetite-log" href="#"><span class="material-symbols-outlined text-[24px]">restaurant</span><span class="font-label-sm text-label-sm mt-0.5">Meals</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="records" href="#"><span class="material-symbols-outlined text-[24px]">description</span><span class="font-label-sm text-label-sm mt-0.5">Records</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-space-xs rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined text-[24px]">pets</span><span class="font-label-sm text-label-sm mt-0.5">Profile</span></a></div></nav></body></html>

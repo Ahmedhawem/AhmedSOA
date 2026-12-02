@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-fixed-variant": "#8c1520", "secondary-fixed-dim": "#ffb3b0", "primary-fixed-dim": "#79d4e2", "on-tertiary-container": "#fff9f5", "on-secondary-container": "#6d0010", "on-primary-container": "#effdff", "on-secondary-fixed": "#410006", "surface-container-lowest": "#ffffff", "surface-dim": "#cbdbf9", "surface-container": "#e7eeff", "error-container": "#ffdad6", "secondary-fixed": "#ffdad8", "tertiary": "#765500", "primary-container": "#087f8c", "background": "#f9f9ff", "primary-fixed": "#95f1ff", "on-surface": "#0c1c32", "tertiary-fixed-dim": "#f4be4e", "primary": "#00646f", "on-error": "#ffffff", "tertiary-fixed": "#ffdea4", "on-primary": "#ffffff", "surface-container-high": "#dee8ff", "surface-container-low": "#f0f3ff", "on-tertiary-fixed": "#261900", "surface-bright": "#f9f9ff", "surface": "#f9f9ff", "on-secondary": "#ffffff", "on-tertiary-fixed-variant": "#5d4200", "outline": "#6e797b", "on-tertiary": "#ffffff", "on-primary-fixed": "#001f24", "inverse-primary": "#79d4e2", "surface-container-highest": "#d5e3ff", "inverse-surface": "#223148", "outline-variant": "#bdc9ca", "inverse-on-surface": "#ebf1ff", "surface-variant": "#d5e3ff", "surface-tint": "#006874", "error": "#ba1a1a", "on-background": "#0c1c32", "tertiary-container": "#956c00", "secondary": "#ae2f34", "secondary-container": "#ff6b6b", "on-surface-variant": "#3e494a", "on-primary-fixed-variant": "#004f57", "on-error-container": "#93000a" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "gutter": "1.5rem", "margin": "1.5rem", "space-xl": "2.5rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "space-lg": "1.5rem" }, "fontFamily": { "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Manrope"], "display-lg-mobile": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "body-lg": ["Manrope"], "label-sm": ["Manrope"], "label-md": ["Manrope"], "title-lg": ["Plus Jakarta Sans"], "body-md": ["Manrope"], "label-lg": ["Manrope"] }, "fontSize": { "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "title-lg": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center gap-space-sm"><div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[22px]">pets</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight leading-none">PawCare</span><span class="font-label-sm text-label-sm text-outline tracking-wider uppercase leading-none mt-1">Veterinarian Hub</span></div></div><div class="px-space-md py-space-xs"><div class="bg-surface-container-low rounded-DEFAULT px-space-md py-space-sm flex items-center justify-between"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Facility Switch</span><div class="flex items-center gap-1.5 mt-0.5"><span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span><span class="font-label-md text-label-md text-on-surface font-bold truncate max-w-[150px]">Pine Valley Feline</span></div></div><button class="p-1 rounded-full hover:bg-surface-container text-on-surface-variant" title="Quick Switch Clinic" type="button"><span class="material-symbols-outlined text-[20px]">swap_horiz</span></button></div></div><div class="px-space-md pt-space-xs"><div class="rounded-DEFAULT bg-surface-container-high px-space-md py-2 flex items-center justify-between text-on-surface"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[18px]">assignment_late</span><span class="font-label-sm text-label-sm font-semibold">Triage Queue</span></div><span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary text-on-secondary font-bold">5 Urgent</span></div></div><nav class="flex flex-col gap-1 px-space-md mt-space-md" data-active-classes="bg-primary text-on-primary font-semibold shadow-[0_4px_12px_rgba(8,127,140,0.18)]"><a class="px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-label-lg text-label-lg leading-normal" data-path="overview" href="#">Overview</a><a class="px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-label-lg text-label-lg leading-normal" data-path="appointments" href="#"><span>Appointments</span><span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-bold">Active</span></a><a class="px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-label-lg text-label-lg leading-normal" data-path="medical-records" href="#">Medical Records</a><a class="px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-label-lg text-label-lg leading-normal" data-path="clinical-notes" href="#">Clinical Notes</a><a class="px-space-md py-2.5 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-label-lg text-label-lg leading-normal" data-path="profile-practice-settings" href="#">Profile / Practice Settings</a></nav></div><div class="p-space-md flex flex-col gap-space-sm"><div class="rounded-DEFAULT bg-surface-container-low p-space-md flex flex-col gap-1"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Environment</span><span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-bold uppercase">Demo</span></div><span class="font-label-md text-label-md font-semibold text-on-surface mt-1">DEMO-CLINIC-005</span><span class="font-body-sm text-body-sm text-outline">Pine Valley Feline Sanctuary</span></div><div class="flex items-center justify-between px-space-sm py-1 text-outline"><span class="font-label-sm text-label-sm">SEC-V3 Governed</span><span class="material-symbols-outlined text-[16px]">verified_user</span></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg gap-space-md"><div class="flex items-center gap-space-md flex-1"><div class="hidden lg:flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">Pine Valley Feline Sanctuary</span><span class="font-label-sm text-label-sm text-outline leading-tight">Clinic Clinical &amp; Reception Workspace • DEMO-CLINIC-005</span></div><div class="hidden md:flex items-center gap-1.5 px-space-md py-1 rounded-full bg-secondary-container/20 text-on-secondary-container"><span class="material-symbols-outlined text-[16px] text-secondary">shield</span><span class="font-label-sm text-label-sm font-semibold">SEC-V3 Governed • Reception Triage Active</span></div><div class="relative flex-1 max-w-xs xl:max-w-md"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span><input class="w-full bg-surface-container-low rounded-full pl-9 pr-space-md py-1.5 font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Search patient, record ID, or owner..." type="search"/></div></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-1 bg-surface-container-low p-1 rounded-full"><button class="px-space-md py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-semibold shadow-sm transition-all" type="button">In Clinic</button><button class="px-space-md py-1 rounded-full text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm font-semibold transition-all" type="button">Surgery</button></div><button class="relative p-2 rounded-full hover:bg-surface-container transition-colors text-on-surface-variant hover:text-on-surface" title="Notifications" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 rounded-full bg-secondary ring-2 ring-surface-container-lowest"></span></button><div class="h-8 w-px bg-surface-container-high"></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="flex flex-col text-right hidden sm:flex"><span class="font-label-lg text-label-lg font-bold text-on-surface leading-tight">Dr. Melissa Aris, DVM, DACVS</span><span class="font-label-sm text-label-sm text-outline leading-tight">Medical Director</span></div><div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center text-on-primary font-bold font-label-md text-label-md shadow-sm">MA</div></div></div></header><main class="w-full pt-16 bg-surface flex-1"><div class="flex flex-col w-full relative">
+<!-- BACKGROUND LAYER: Blurred & Dimmed Reception Triage Screen -->
+<div aria-hidden="true" class="w-full opacity-35 filter blur-[6px] pointer-events-none select-none p-space-lg space-y-space-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px]">clinical_notes</span>
+</div>
+<div>
+<span class="font-headline-md text-headline-md text-on-surface">Reception Triage &amp; Intake Queue</span>
+<p class="font-body-md text-body-md text-outline">Pine Valley Feline Sanctuary • DEMO-CLINIC-005</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="px-space-md py-1.5 rounded-full bg-secondary-container/20 text-on-secondary-container font-label-md text-label-md">5 Cases Requiring Action</span>
+</div>
+</div>
+<!-- Mock Background Table / Cards -->
+<div class="grid grid-cols-12 gap-space-md">
+<div class="col-span-8 bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">LU</div>
+<div>
+<p class="font-title-lg text-title-lg text-on-surface font-bold">Luna • DEMO-APT-2026-0042</p>
+<p class="font-body-sm text-body-sm text-outline">Sarah Jenkins • Digestive Concerns • Requested Nov 2, 10:30 AM</p>
+</div>
+</div>
+<span class="px-space-md py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm uppercase font-bold">Awaiting Triage</span>
+</div>
+<div class="h-28 rounded-DEFAULT bg-surface-container-low p-space-md flex flex-col justify-center">
+<p class="font-label-md text-label-md text-outline uppercase font-semibold">Triage Assessment Summary</p>
+<p class="font-body-md text-body-md text-on-surface mt-1">Patient exhibiting moderate lethargy and 48hr food aversion. Laparoscopy prep conflicts with Suite B original requested time.</p>
+</div>
+</div>
+<div class="col-span-4 bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-sm space-y-space-md">
+<span class="font-title-lg text-title-lg text-on-surface font-bold">Clinician Schedule Overview</span>
+<div class="space-y-2">
+<div class="p-2.5 rounded-DEFAULT bg-surface-container-low flex justify-between items-center text-body-sm font-body-sm">
+<span>Dr. Melissa Aris</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Suite B Blocked</span>
+</div>
+<div class="p-2.5 rounded-DEFAULT bg-surface-container-low flex justify-between items-center text-body-sm font-body-sm">
+<span>Sora Tanaka, CVT</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">On Deck</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- FIXED MODAL OVERLAY BACKDROP -->
+<div class="fixed inset-0 z-50 bg-[#0c1c32]/60 backdrop-blur-md flex items-center justify-center p-4 sm:p-6 overflow-y-auto">
+<!-- MODAL CONTAINER (Max-Width 1020px) -->
+<div class="relative w-full max-w-[1020px] bg-surface-container-lowest rounded-[24px] shadow-[0_20px_50px_rgba(12,28,50,0.28)] flex flex-col my-auto transition-all duration-300 max-h-[942px]" id="proposal-modal-card">
+<!-- PERSISTENT DEMO SIMULATION BANNER -->
+<div class="w-full bg-amber-500/10 px-space-lg py-2 rounded-t-[24px] flex items-center justify-between text-tertiary">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">science</span>
+<span class="font-label-sm text-label-sm tracking-wide font-bold uppercase">
+            Demo Simulation — No Real Appointment Booking or Notification
+          </span>
+</div>
+<span class="font-label-sm text-label-sm text-outline hidden md:inline">Fictional test environment DEMO-CLINIC-005</span>
+</div>
+<!-- MAIN MODAL SCROLLABLE AREA -->
+<div class="flex flex-col overflow-y-auto px-6 sm:px-8 pt-5 pb-6 space-y-5" id="modal-interactive-content">
+<!-- MODAL HEADER -->
+<div class="flex items-start justify-between gap-4">
+<div class="flex items-start gap-3.5">
+<div class="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-primary-container flex items-center justify-center text-on-primary shadow-md flex-shrink-0">
+<span class="material-symbols-outlined text-[26px]">edit_calendar</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h1 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Propose Alternative Appointment Time</h1>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold">Triage Action</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">
+                Find a suitable examination slot for Luna and send a proposed time to Sarah Jenkins for confirmation.
+              </p>
+</div>
+</div>
+<div class="flex items-center gap-2 flex-shrink-0">
+<span class="font-label-sm text-label-sm text-outline hidden sm:inline px-2 py-1 rounded bg-surface-container-low font-mono">ESC</span>
+<button class="w-9 h-9 rounded-full bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface-variant transition-colors" id="modal-close-x" title="Close Modal">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+</div>
+<!-- PATIENT & REQUEST IDENTITY STRIP -->
+<div class="rounded-DEFAULT bg-surface-container-low p-3.5 flex flex-wrap items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm bg-surface-container-high" data-alt="Close up photograph of a gentle domestic shorthair cat with calico and tabby markings wearing a clean veterinary clinic identification collar, soft daylighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2XEsVLtmoqVlmRy0_6XQmaPCRMGfUdBiDlbAgTZmovVjM4stSnNntxpv3EqlA8QILd-vtb4Y77mXkn0xOmH9e8GhNDGG22WQ3PziO31eBmidxmjTYCSONF1jA71EMggacHelRXCA59sohKDsHgVeYnpJ99o57wFZ7DmVWwy2wYz6KdFHJhBGFcJHSAjeubkmpZ9qPSeTlN-cPzLGRl7hhXV08h3eFJHKyt6u1ksI"/>
+<span class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[13px]">pets</span>
+</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-title-lg text-title-lg text-on-surface font-bold leading-none">Luna</span>
+<span class="font-label-md text-label-md text-outline">• Domestic Shorthair • 4y 2m (Spayed Female)</span>
+</div>
+<div class="flex items-center gap-3 mt-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-primary">person</span>
+                  Sarah Jenkins <span class="text-outline">(SMS: 541-555-0184)</span>
+</span>
+<span>•</span>
+<span class="font-mono text-outline">DEMO-APT-2026-0042</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 rounded-full bg-secondary-container/20 text-on-secondary-container font-label-sm text-label-sm font-bold flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+              AWAITING CLINICIAN TRIAGE
+            </span>
+</div>
+</div>
+<!-- ORIGINAL REQUEST CONTEXT BOX -->
+<div class="rounded-DEFAULT bg-amber-500/10 p-3.5 flex items-start gap-3 text-amber-900">
+<span class="material-symbols-outlined text-[20px] text-tertiary flex-shrink-0 mt-0.5">warning</span>
+<div class="flex-1 text-body-sm font-body-sm">
+<div class="flex flex-wrap items-center justify-between gap-2">
+<span class="font-label-md text-label-md font-bold text-tertiary uppercase">Original Requested Slot: Tomorrow, Nov 2, 2026 at 10:30 AM (Suite B • 30 min)</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed text-label-sm font-label-sm font-semibold">Slot Conflict</span>
+</div>
+<p class="text-on-surface-variant mt-1 leading-snug">
+              Requested exam suite is unavailable due to an emergency feline laparoscopy preparation. Proposing an alternative slot will notify Sarah Jenkins via SMS/Portal to accept or pick another date without canceling her record.
+            </p>
+</div>
+</div>
+<!-- TWO-COLUMN SCHEDULING BODY -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+<!-- LEFT COLUMN: Calendar & Time Slots Picker (7 cols on lg) -->
+<div class="lg:col-span-7 flex flex-col gap-4">
+<!-- November 2026 Interactive Mini-Calendar -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-4 shadow-sm bg-surface-container-low/40">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-primary">calendar_month</span>
+<span class="font-title-lg text-title-lg text-on-surface font-bold">November 2026</span>
+</div>
+<div class="flex items-center gap-1">
+<button class="px-2.5 py-1 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-label-sm text-label-sm transition-colors" id="btn-cal-today" type="button">Today</button>
+<button class="w-7 h-7 rounded-full hover:bg-surface-container flex items-center justify-center text-outline transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">chevron_left</span></button>
+<button class="w-7 h-7 rounded-full hover:bg-surface-container flex items-center justify-center text-outline transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">chevron_right</span></button>
+</div>
+</div>
+<!-- Day Name Headers -->
+<div class="grid grid-cols-7 text-center font-label-sm text-label-sm text-outline mb-2">
+<span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+</div>
+<!-- Calendar Dates Grid -->
+<div class="grid grid-cols-7 gap-1.5 text-center font-label-md text-label-md" id="calendar-days-grid">
+<!-- Past Dates (greyed out) -->
+<button class="h-9 rounded-full flex flex-col items-center justify-center text-outline/40 cursor-not-allowed" disabled="" type="button">1</button>
+<button class="h-9 rounded-full flex flex-col items-center justify-center text-outline/40 cursor-not-allowed bg-error-container/20" disabled="" type="button">
+<span>2</span>
+<span class="w-1 h-1 rounded-full bg-error"></span>
+</button>
+<button class="cal-day-btn h-9 rounded-full flex flex-col items-center justify-center hover:bg-surface-container text-on-surface transition-all relative" data-date="Nov 3, 2026" type="button">
+<span>3</span>
+<span class="w-1 h-1 rounded-full bg-primary"></span>
+</button>
+<!-- Selected Date: Wednesday, Nov 4, 2026 -->
+<button class="cal-day-btn cal-day-selected h-9 rounded-full flex flex-col items-center justify-center bg-primary text-on-primary font-bold shadow-sm transition-all" data-date="Nov 4, 2026" type="button">
+<span>4</span>
+<span class="w-1 h-1 rounded-full bg-primary-fixed"></span>
+</button>
+<button class="cal-day-btn h-9 rounded-full flex flex-col items-center justify-center hover:bg-surface-container text-on-surface transition-all relative" data-date="Nov 5, 2026" type="button">
+<span>5</span>
+<span class="w-1 h-1 rounded-full bg-primary"></span>
+</button>
+<button class="cal-day-btn h-9 rounded-full flex flex-col items-center justify-center hover:bg-surface-container text-on-surface transition-all relative" data-date="Nov 6, 2026" type="button">
+<span>6</span>
+<span class="w-1 h-1 rounded-full bg-tertiary"></span>
+</button>
+<button class="h-9 rounded-full flex flex-col items-center justify-center text-outline/40 cursor-not-allowed" disabled="" type="button">7</button>
+<!-- Row 2 -->
+<button class="h-9 rounded-full flex flex-col items-center justify-center text-outline/40 cursor-not-allowed" disabled="" type="button">8</button>
+<button class="cal-day-btn h-9 rounded-full flex flex-col items-center justify-center hover:bg-surface-container text-on-surface transition-all" data-date="Nov 9, 2026" type="button"><span>9</span><span class="w-1 h-1 rounded-full bg-primary"></span></button>
+<button class="cal-day-btn h-9 rounded-full flex flex-col items-center justify-center hover:bg-surface-container text-on-surface transition-all" data-date="Nov 10, 2026" type="button"><span>10</span><span class="w-1 h-1 rounded-full bg-primary"></span></button>
+<button class="cal-day-btn h-9 rounded-full flex flex-col items-center justify-center hover:bg-surface-container text-on-surface transition-all" data-date="Nov 11, 2026" type="button"><span>11</span><span class="w-1 h-1 rounded-full bg-primary"></span></button>
+<button class="cal-day-btn h-9 rounded-full flex flex-col items-center justify-center hover:bg-surface-container text-on-surface transition-all" data-date="Nov 12, 2026" type="button"><span>12</span><span class="w-1 h-1 rounded-full bg-primary"></span></button>
+<button class="cal-day-btn h-9 rounded-full flex flex-col items-center justify-center hover:bg-surface-container text-on-surface transition-all" data-date="Nov 13, 2026" type="button"><span>13</span><span class="w-1 h-1 rounded-full bg-tertiary"></span></button>
+<button class="h-9 rounded-full flex flex-col items-center justify-center text-outline/40 cursor-not-allowed" disabled="" type="button">14</button>
+</div>
+<!-- Calendar Legend -->
+<div class="flex items-center justify-between pt-3 mt-2 font-label-sm text-label-sm text-outline">
+<div class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-primary"></span><span>Available</span></div>
+<div class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-tertiary"></span><span>Limited Slots</span></div>
+<div class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-outline/40"></span><span>Full / Closed</span></div>
+<div class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-primary ring-2 ring-primary-fixed"></span><span>Selected</span></div>
+</div>
+</div>
+<!-- Available Time Slots Section -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-4 shadow-sm space-y-3 bg-surface-container-low/40">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-title-lg text-title-lg text-on-surface font-bold" id="slot-section-date-label">Wednesday, Nov 4, 2026</span>
+<span class="font-body-sm text-body-sm text-outline block">5 feline examination slots available</span>
+</div>
+<div class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">auto_awesome</span>
+                  Parent Pref: Morning (10am–12pm)
+                </div>
+</div>
+<!-- MORNING SLOTS -->
+<div class="space-y-1.5">
+<span class="font-label-sm text-label-sm text-outline uppercase font-bold tracking-wider">Morning Slots</span>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-2" id="morning-slots-grid">
+<button class="time-slot-btn px-3 py-2 rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container transition-all flex flex-col items-center justify-center shadow-sm" data-slot="09:00 AM" type="button">
+<span class="font-label-md text-label-md font-bold text-on-surface">09:00 AM</span>
+<span class="font-label-sm text-label-sm text-outline">Available</span>
+</button>
+<button class="time-slot-btn px-3 py-2 rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container transition-all flex flex-col items-center justify-center shadow-sm" data-slot="09:30 AM" type="button">
+<span class="font-label-md text-label-md font-bold text-on-surface">09:30 AM</span>
+<span class="font-label-sm text-label-sm text-outline">Available</span>
+</button>
+<button class="time-slot-btn px-3 py-2 rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container transition-all flex flex-col items-center justify-center shadow-sm relative overflow-hidden" data-slot="10:00 AM" type="button">
+<span class="absolute top-0 right-0 px-1.5 py-0.2 rounded-bl bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-[9px] font-bold">MATCH</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">10:00 AM</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Recommended</span>
+</button>
+<!-- 11:00 AM: Pre-selected slot -->
+<button class="time-slot-btn slot-selected px-3 py-2 rounded-DEFAULT bg-primary text-on-primary transition-all flex flex-col items-center justify-center shadow-md ring-2 ring-primary-fixed" data-slot="11:00 AM" type="button">
+<div class="flex items-center gap-1 font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-[15px]">check_circle</span>
+<span>11:00 AM</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary-fixed">Selected Time</span>
+</button>
+<button class="px-3 py-2 rounded-DEFAULT bg-surface-container-high/60 text-outline cursor-not-allowed flex flex-col items-center justify-center opacity-70" disabled="" type="button">
+<span class="font-label-md text-label-md line-through">11:30 AM</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Pre-Op Prep</span>
+</button>
+</div>
+</div>
+<!-- AFTERNOON SLOTS -->
+<div class="space-y-1.5 pt-1">
+<span class="font-label-sm text-label-sm text-outline uppercase font-bold tracking-wider">Afternoon Slots</span>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-2" id="afternoon-slots-grid">
+<button class="time-slot-btn px-3 py-2 rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container transition-all flex flex-col items-center justify-center shadow-sm" data-slot="02:00 PM" type="button">
+<span class="font-label-md text-label-md font-bold text-on-surface">02:00 PM</span>
+<span class="font-label-sm text-label-sm text-outline">Available</span>
+</button>
+<button class="time-slot-btn px-3 py-2 rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container transition-all flex flex-col items-center justify-center shadow-sm" data-slot="02:30 PM" type="button">
+<span class="font-label-md text-label-md font-bold text-on-surface">02:30 PM</span>
+<span class="font-label-sm text-label-sm text-outline">Available</span>
+</button>
+<button class="time-slot-btn px-3 py-2 rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container transition-all flex flex-col items-center justify-center shadow-sm" data-slot="03:30 PM" type="button">
+<span class="font-label-md text-label-md font-bold text-on-surface">03:30 PM</span>
+<span class="font-label-sm text-label-sm text-tertiary font-semibold">1 Suite Left</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Appointment Configuration & Message (5 cols on lg) -->
+<div class="lg:col-span-5 flex flex-col gap-4">
+<!-- Duration Selector -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-3.5 shadow-sm space-y-2 bg-surface-container-low/40">
+<label class="font-label-sm text-label-sm text-outline uppercase font-bold flex items-center justify-between">
+<span>Examination Duration</span>
+<span class="text-primary font-semibold font-label-sm">Standard Feline Consult</span>
+</label>
+<div class="grid grid-cols-3 gap-2" id="duration-toggle-group">
+<button class="duration-btn py-1.5 px-3 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold shadow-sm transition-all" data-duration="30 min" type="button">30 min</button>
+<button class="duration-btn py-1.5 px-3 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface-variant font-label-md text-label-md font-semibold transition-all" data-duration="45 min" type="button">45 min</button>
+<button class="duration-btn py-1.5 px-3 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface-variant font-label-md text-label-md font-semibold transition-all" data-duration="60 min" type="button">60 min</button>
+</div>
+</div>
+<!-- Clinical Resource Allocation -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-3.5 shadow-sm space-y-3 bg-surface-container-low/40">
+<span class="font-label-sm text-label-sm text-outline uppercase font-bold block">Assigned Clinical Resources</span>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-primary">stethoscope</span>
+                  Attending Clinician
+                </label>
+<div class="px-3 py-2 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-sm text-body-sm flex items-center justify-between">
+<span class="font-semibold truncate">Dr. Melissa Aris, DVM, DACVS</span>
+<span class="font-label-sm text-label-sm text-outline">Lead Vet</span>
+</div>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-primary">meeting_room</span>
+                  Exam Suite
+                </label>
+<div class="px-3 py-2 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-sm text-body-sm flex items-center justify-between">
+<span>Suite B — Feline Pheromone Diffused</span>
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+</div>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-primary">support_agent</span>
+                  Assigned Vet Tech
+                </label>
+<div class="px-3 py-2 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-sm text-body-sm flex items-center justify-between">
+<span class="truncate">Sora Tanaka, CVT (Anesthesia &amp; Triage)</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Assigned</span>
+</div>
+</div>
+</div>
+<!-- Message to Sarah Jenkins (Editable) -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-3.5 shadow-sm space-y-2 bg-surface-container-low/40">
+<div class="flex items-center justify-between">
+<label class="font-label-sm text-label-sm text-outline uppercase font-bold flex items-center gap-1.5" for="proposal-message-text">
+<span class="material-symbols-outlined text-[16px] text-primary">chat_bubble</span>
+                  Message to Sarah Jenkins
+                </label>
+<span class="font-label-sm text-label-sm text-outline" id="msg-char-counter">318 / 500</span>
+</div>
+<textarea class="w-full bg-surface-container-lowest rounded-DEFAULT p-3 font-body-sm text-body-sm text-on-surface shadow-inner resize-none focus:outline-none focus:ring-2 focus:ring-primary leading-relaxed" id="proposal-message-text" rows="4">Hello Sarah,
+Thank you for contacting Pine Valley Feline Sanctuary about Luna.
+Unfortunately, your originally requested appointment time is unavailable. We would like to offer you an alternative examination time on Wednesday, Nov 4, at 11:00 AM.
+Please review the proposed date and time below and let us know whether it works for you.
+We look forward to seeing Luna!</textarea>
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">sms</span>
+                  Automated SMS + Pet Portal Dispatch
+                </span>
+<button class="text-primary hover:underline font-semibold" id="btn-reset-msg" type="button">Reset Template</button>
+</div>
+</div>
+<!-- Proposal Summary Preview Card -->
+<div class="rounded-DEFAULT bg-primary-fixed/20 p-3.5 space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Proposal Summary Preview</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold">Pending Response</span>
+</div>
+<div class="space-y-1 text-body-sm font-body-sm">
+<div class="flex justify-between items-center text-on-surface">
+<span class="text-outline">Patient:</span>
+<span class="font-semibold">Luna (Parent: Sarah Jenkins)</span>
+</div>
+<div class="flex justify-between items-center text-on-surface">
+<span class="text-outline">Proposed Slot:</span>
+<span class="font-bold text-primary" id="summary-slot-text">Wed, Nov 4, 2026 @ 11:00 AM (30 min)</span>
+</div>
+<div class="flex justify-between items-center text-on-surface">
+<span class="text-outline">Clinician &amp; Suite:</span>
+<span>Dr. M. Aris • Suite B</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- MODAL FOOTER ACTION BAR (Sticky Bottom) -->
+<div class="px-6 sm:px-8 py-4 bg-surface-container-low rounded-b-[24px] flex flex-wrap items-center justify-between gap-3" id="modal-footer-bar">
+<button class="px-space-md py-2.5 rounded-full hover:bg-surface-container text-on-surface-variant font-label-lg text-label-lg transition-colors flex items-center gap-1.5" id="btn-cancel-modal" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+          Cancel &amp; Return to Triage
+        </button>
+<div class="flex items-center gap-2 sm:gap-3">
+<button class="px-4 py-2.5 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-lg text-label-lg shadow-sm transition-all flex items-center gap-1.5" id="btn-save-draft" type="button">
+<span class="material-symbols-outlined text-[18px]">bookmark_border</span>
+<span>Save Draft Proposal</span>
+</button>
+<button class="px-6 py-2.5 rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg font-bold shadow-md hover:shadow-lg transition-all flex items-center gap-2 active:scale-95" id="btn-send-proposal" type="button">
+<span>Send Alternative Proposal</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+</div>
+<!-- SUCCESS CONFIRMATION STATE (Initially Hidden) -->
+<div class="hidden p-8 sm:p-12 flex-col items-center text-center space-y-6" id="success-confirmation-view">
+<div class="w-20 h-20 rounded-full bg-primary/10 flex items-center justify-center text-primary shadow-inner animate-bounce">
+<span class="material-symbols-outlined text-[44px]">check_circle</span>
+</div>
+<div class="space-y-2 max-w-md">
+<span class="px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm font-bold uppercase">
+            Dispatched via Feline Triage Hub
+          </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Alternative Proposal Dispatched!</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            A proposal notification link has been transmitted via SMS to <strong class="text-on-surface">Sarah Jenkins (541-555-0184)</strong>. Luna’s triage status is now updated to await parent confirmation.
+          </p>
+</div>
+<!-- Success Ticket Summary -->
+<div class="w-full max-w-lg bg-surface-container-low rounded-DEFAULT p-5 space-y-3 text-left">
+<div class="flex items-center justify-between pb-2">
+<span class="font-label-sm text-label-sm text-outline uppercase font-bold">Proposal Tracking Reference</span>
+<span class="font-mono text-label-md text-label-md font-bold text-primary">DEMO-PROP-2026-0018</span>
+</div>
+<div class="grid grid-cols-2 gap-3 text-body-sm font-body-sm">
+<div>
+<span class="text-outline block text-label-sm font-label-sm">Patient &amp; Parent</span>
+<span class="font-semibold text-on-surface">Luna • Sarah Jenkins</span>
+</div>
+<div>
+<span class="text-outline block text-label-sm font-label-sm">Proposed Examination Slot</span>
+<span class="font-bold text-primary" id="success-final-slot">Wed, Nov 4, 2026 @ 11:00 AM (30 min)</span>
+</div>
+<div>
+<span class="text-outline block text-label-sm font-label-sm">Assigned Lead Clinician</span>
+<span class="font-semibold text-on-surface">Dr. Melissa Aris, DVM (Suite B)</span>
+</div>
+<div>
+<span class="text-outline block text-label-sm font-label-sm">Triage Lifecycle Status</span>
+<span class="px-2 py-0.5 rounded-full bg-amber-500/10 text-tertiary font-label-sm font-bold inline-block">Pending Parent Response</span>
+</div>
+</div>
+<div class="pt-2">
+<p class="font-label-sm text-label-sm text-outline italic">
+              * DEMO SIMULATION NOTICE: All messaging and record alterations are simulated for Pine Valley Feline Sanctuary evaluation.
+            </p>
+</div>
+</div>
+<!-- Action Button -->
+<div class="pt-2">
+<button class="px-8 py-3 rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg font-bold shadow-md transition-all" id="btn-done-triage" type="button">
+            Done &amp; Back to Reception Queue
+          </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function initModalInteraction() {
+    let selectedDate = "Wednesday, Nov 4, 2026";
+    let selectedTime = "11:00 AM";
+    let selectedDuration = "30 min";
+
+    const summarySlotText = document.getElementById("summary-slot-text");
+    const slotSectionDateLabel = document.getElementById("slot-section-date-label");
+    const textarea = document.getElementById("proposal-message-text");
+    const charCounter = document.getElementById("msg-char-counter");
+    const btnSend = document.getElementById("btn-send-proposal");
+    const btnSaveDraft = document.getElementById("btn-save-draft");
+    const btnCancel = document.getElementById("btn-cancel-modal");
+    const btnCloseX = document.getElementById("modal-close-x");
+    const interactiveContent = document.getElementById("modal-interactive-content");
+    const footerBar = document.getElementById("modal-footer-bar");
+    const successView = document.getElementById("success-confirmation-view");
+    const successFinalSlot = document.getElementById("success-final-slot");
+    const btnDoneTriage = document.getElementById("btn-done-triage");
+    const btnResetMsg = document.getElementById("btn-reset-msg");
+
+    function updateSummary() {
+      if (summarySlotText) {
+        summarySlotText.textContent = selectedDate + " @ " + selectedTime + " (" + selectedDuration + ")";
+      }
+      if (successFinalSlot) {
+        successFinalSlot.textContent = selectedDate + " @ " + selectedTime + " (" + selectedDuration + ")";
+      }
+    }
+
+    // Interactive Day Selection
+    document.querySelectorAll(".cal-day-btn").forEach(btn => {
+      btn.addEventListener("click", function() {
+        document.querySelectorAll(".cal-day-btn").forEach(b => {
+          b.classList.remove("cal-day-selected", "bg-primary", "text-on-primary", "font-bold", "shadow-sm");
+          b.classList.add("hover:bg-surface-container", "text-on-surface");
+        });
+        this.classList.add("cal-day-selected", "bg-primary", "text-on-primary", "font-bold", "shadow-sm");
+        this.classList.remove("hover:bg-surface-container", "text-on-surface");
+        
+        const rawDate = this.getAttribute("data-date");
+        selectedDate = rawDate === "Nov 4, 2026" ? "Wednesday, Nov 4, 2026" : rawDate;
+        if (slotSectionDateLabel) slotSectionDateLabel.textContent = selectedDate;
+        updateSummary();
+      });
+    });
+
+    // Interactive Time Slot Selection
+    document.querySelectorAll(".time-slot-btn").forEach(btn => {
+      btn.addEventListener("click", function() {
+        document.querySelectorAll(".time-slot-btn").forEach(b => {
+          b.classList.remove("slot-selected", "bg-primary", "text-on-primary", "ring-2", "ring-primary-fixed", "shadow-md");
+          b.classList.add("bg-surface-container-lowest", "text-on-surface");
+          const labelSpan = b.querySelector(".slot-status");
+          if (labelSpan) labelSpan.textContent = "Available";
+        });
+
+        this.classList.remove("bg-surface-container-lowest", "text-on-surface");
+        this.classList.add("slot-selected", "bg-primary", "text-on-primary", "ring-2", "ring-primary-fixed", "shadow-md");
+        
+        selectedTime = this.getAttribute("data-slot");
+        updateSummary();
+      });
+    });
+
+    // Duration Selector Toggles
+    document.querySelectorAll(".duration-btn").forEach(btn => {
+      btn.addEventListener("click", function() {
+        document.querySelectorAll(".duration-btn").forEach(b => {
+          b.classList.remove("bg-primary", "text-on-primary", "shadow-sm", "font-bold");
+          b.classList.add("bg-surface-container-low", "text-on-surface-variant", "font-semibold");
+        });
+        this.classList.remove("bg-surface-container-low", "text-on-surface-variant", "font-semibold");
+        this.classList.add("bg-primary", "text-on-primary", "shadow-sm", "font-bold");
+        selectedDuration = this.getAttribute("data-duration");
+        updateSummary();
+      });
+    });
+
+    // Character counter for message
+    if (textarea && charCounter) {
+      textarea.addEventListener("input", function() {
+        charCounter.textContent = this.value.length + " / 500";
+      });
+    }
+
+    // Reset Template
+    if (btnResetMsg && textarea) {
+      btnResetMsg.addEventListener("click", function() {
+        textarea.value = "Hello Sarah,\nThank you for contacting Pine Valley Feline Sanctuary about Luna.\nUnfortunately, your originally requested appointment time is unavailable. We would like to offer you an alternative examination time on " + selectedDate + " at " + selectedTime + ".\nPlease review the proposed date and time below and let us know whether it works for you.\nWe look forward to seeing Luna!";
+        if (charCounter) charCounter.textContent = textarea.value.length + " / 500";
+      });
+    }
+
+    // Send Alternative Proposal -> Transition to Success
+    if (btnSend) {
+      btnSend.addEventListener("click", function() {
+        btnSend.disabled = true;
+        btnSend.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span> Dispatching...';
+        
+        setTimeout(() => {
+          if (interactiveContent && footerBar && successView) {
+            interactiveContent.classList.add("hidden");
+            footerBar.classList.add("hidden");
+            successView.classList.remove("hidden");
+            successView.classList.add("flex");
+          }
+        }, 400);
+      });
+    }
+
+    // Save Draft Simulation
+    if (btnSaveDraft) {
+      btnSaveDraft.addEventListener("click", function() {
+        const origText = btnSaveDraft.innerHTML;
+        btnSaveDraft.innerHTML = '<span class="material-symbols-outlined text-[18px] text-primary">check</span> Draft Saved';
+        setTimeout(() => {
+          btnSaveDraft.innerHTML = origText;
+        }, 1800);
+      });
+    }
+
+    // Close or Done actions simulation
+    function dismissModal() {
+      const modal = document.getElementById("proposal-modal-card");
+      if (modal) {
+        modal.classList.add("scale-95", "opacity-0");
+        setTimeout(() => {
+          // Re-enable for continuous viewing in preview
+          modal.classList.remove("scale-95", "opacity-0");
+          if (interactiveContent && footerBar && successView) {
+            interactiveContent.classList.remove("hidden");
+            footerBar.classList.remove("hidden");
+            successView.classList.add("hidden");
+            successView.classList.remove("flex");
+            if (btnSend) {
+              btnSend.disabled = false;
+              btnSend.innerHTML = '<span>Send Alternative Proposal</span><span class="material-symbols-outlined text-[18px]">send</span>';
+            }
+          }
+        }, 300);
+      }
+    }
+
+    if (btnCancel) btnCancel.addEventListener("click", dismissModal);
+    if (btnCloseX) btnCloseX.addEventListener("click", dismissModal);
+    if (btnDoneTriage) btnDoneTriage.addEventListener("click", dismissModal);
+
+    // Keyboard ESC Dismiss
+    document.addEventListener("keydown", function(e) {
+      if (e.key === "Escape") {
+        dismissModal();
+      }
+    });
+  })();
+</script></main></div></body></html>

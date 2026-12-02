@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+
+<html lang="en" data-required-role="VETERINARIAN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link rel="stylesheet" href="../../assets/auth-screens/pawcare_veterinarian_dashboard_daily_workload.css"/><script src="../../assets/auth-session.js"></script><script defer src="../../assets/vet-appointments.js"></script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest shadow-[0_1px_8px_rgba(32,47,70,0.06)] z-50 flex flex-col justify-between py-6"><div class="flex flex-col gap-6"><div class="px-6 flex items-center gap-3"><img alt="Modern, friendly, and trustworthy vector-style logo for 'PawCare', a digital veterinary and pet-care platform. Combine a stylized paw print with a heart or subtle veterinary medical cross inside the main pad. Use Vibrant Teal (#087F8C) as the primary mark color, Coral (#FF6B6B) for the heart accent, and Midnight Navy (#202F46) for clean, rounded geometric typography. Clean white background, flat vector aesthetic, high contrast, no clutter.. Design context: - Primary color: #087f8c
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-full
+. The logo should be visually consistent with these brand tokens." class="h-8 w-auto object-contain" src="../../assets/pawcare-logo.png"/><div class="flex flex-col"><span class="font-title-lg text-title-lg text-on-surface tracking-tight leading-none">PawCare</span><span class="font-label-sm text-label-sm text-primary tracking-wide uppercase font-semibold mt-1">Clinical Care</span></div></div><div class="px-4"><div class="bg-surface-container-low p-space-sm rounded-DEFAULT flex flex-col gap-1"><div class="flex items-center gap-1.5 text-primary"><span class="material-symbols-outlined text-[16px]">verified</span><span class="font-label-md text-label-md truncate font-semibold">Pine Valley Sanctuary</span></div><span class="font-label-sm text-label-sm text-on-surface-variant font-mono">DEMO-CLINIC-005</span></div></div><nav class="flex flex-col gap-1 px-4" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><a aria-current="page" class="flex items-center gap-3 px-4 py-2.5 rounded-DEFAULT transition-all bg-primary-container text-on-primary-container font-semibold shadow-[0_1px_8px_rgba(0,0,0,0.04)]" data-path="overview" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span>Overview</span></a><a class="flex items-center gap-3 px-4 py-2.5 rounded-DEFAULT text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container hover:text-on-surface transition-all" data-path="appointments" href="#"><span class="material-symbols-outlined text-[20px]">calendar_today</span><span>Appointments</span></a><a class="flex items-center gap-3 px-4 py-2.5 rounded-DEFAULT text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container hover:text-on-surface transition-all" data-path="patients" href="#"><span class="material-symbols-outlined text-[20px]">pets</span><span>Patients</span></a><a class="flex items-center gap-3 px-4 py-2.5 rounded-DEFAULT text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container hover:text-on-surface transition-all" data-path="treatments-and-vaccines" href="#"><span class="material-symbols-outlined text-[20px]">vaccines</span><span>Treatments &amp; Vaccines</span></a><a class="flex items-center gap-3 px-4 py-2.5 rounded-DEFAULT text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container hover:text-on-surface transition-all" data-path="consultations" href="#"><span class="material-symbols-outlined text-[20px]">video_camera_front</span><span>Consultations</span></a><a class="flex items-center gap-3 px-4 py-2.5 rounded-DEFAULT text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container hover:text-on-surface transition-all" data-path="clinic-settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Clinic Settings</span></a></nav></div><div class="px-4 flex flex-col gap-2"><div class="bg-surface-container-high/60 rounded-DEFAULT p-space-sm flex items-center justify-between"><div class="flex items-center gap-2"><span class="h-2.5 w-2.5 rounded-full bg-primary animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface">Triage Mode Active</span></div><span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">24/7</span></div><div class="flex items-center gap-3 px-3 py-2 text-on-surface-variant"><span class="material-symbols-outlined text-[18px]">help_outline</span><span class="font-body-sm text-body-sm">Clinical Protocol v4.2</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(32,47,70,0.06)] z-40 flex items-center justify-between px-8"><div class="flex items-center gap-4 flex-1 max-w-lg"><div class="relative w-full"><span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span><input class="w-full bg-surface-container-lowest font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant pl-10 pr-4 py-2 rounded-full shadow-[0_1px_4px_rgba(32,47,70,0.04)] focus:outline-none focus:ring-2 focus:ring-primary-container" placeholder="Search feline patient, microchip ID, or owner..." type="text"/></div></div><div class="flex items-center gap-5"><button aria-label="Notifications" class="relative p-2 rounded-full hover:bg-surface-container text-on-surface-variant transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-secondary-container"></span></button><div class="h-6 w-px bg-outline-variant/30"></div><div class="flex items-center gap-3"><div class="flex flex-col text-right"><span class="font-label-lg text-label-lg text-on-surface font-semibold leading-tight">Dr. Melissa Aris</span><span class="font-label-sm text-label-sm text-primary font-medium">Head Feline Specialist</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative w-full pt-16 bg-surface px-8 pb-12"><div class="flex flex-col w-full">
+<!-- Simulation Notice Top Bar -->
+<div class="w-full bg-secondary-container/15 text-on-secondary-container px-6 py-2.5 rounded-DEFAULT mb-6 flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[18px] text-secondary">science</span>
+<span class="font-label-md text-label-md tracking-wider uppercase font-bold text-secondary">DEMO SIMULATION • DEMO-CLINIC-005</span>
+<span class="hidden md:inline font-body-sm text-body-sm text-on-surface-variant font-medium">Fictional clinical workload prototype. No real patient data modified.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-block w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Live Sandbox Engine</span>
+</div>
+</div>
+<!-- Dashboard Hero & Quick Protocol Action Bar -->
+<div class="w-full flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-8">
+<div class="flex flex-col">
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-sm text-label-sm text-primary tracking-widest uppercase font-semibold">Pine Valley Feline Sanctuary</span>
+<span class="text-outline-variant font-bold">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Attending DVM Desk</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight font-bold">Good morning, Dr. Melissa Aris</h1>
+<div class="flex items-center gap-3 mt-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_month</span>
+<span class="font-title-lg text-title-lg text-on-surface font-semibold">Friday, Nov 20, 2026</span>
+<span class="text-outline-variant">|</span>
+<span class="font-body-md text-body-md">Shift Schedule: 08:30 – 17:30 (Day Lead)</span>
+</div>
+</div>
+<!-- Quick Actions Array -->
+<div class="flex flex-wrap items-center gap-3">
+<button class="group flex items-center gap-2 px-4 py-2.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">add_circle</span>
+<span>+ New Walk-in</span>
+</button>
+<button class="group flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+<span>+ Quick SOAP Note</span>
+</button>
+<button class="group flex items-center gap-2 px-4 py-2.5 rounded-full bg-secondary-container text-on-secondary font-label-lg text-label-lg shadow-sm hover:bg-secondary hover:shadow transition-all" type="button">
+<span class="material-symbols-outlined text-[18px] animate-pulse">crisis_alert</span>
+<span>Emergency Alert</span>
+</button>
+</div>
+</div>
+<!-- Key Metrics Row (4 Metrics) -->
+<div id="vetUnsupportedMetrics" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5 mb-8">
+<!-- Card 1: Today's Appointments -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-5 shadow-[0_4px_20px_rgba(32,47,70,0.06)] flex flex-col justify-between relative overflow-hidden group hover:-translate-y-0.5 transition-all">
+<div class="absolute -right-4 -top-4 w-20 h-20 bg-primary/5 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant font-semibold">Today's Appointments</span>
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">calendar_today</span>
+</div>
+</div>
+<div class="flex items-baseline gap-3 mb-3">
+<span class="font-display-lg text-display-lg font-bold text-on-surface leading-none">8</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">feline consultations</span>
+</div>
+<!-- Mini Progress Breakdown -->
+<div class="w-full bg-surface-container-low h-2 rounded-full overflow-hidden flex gap-0.5 mb-2">
+<div class="h-full bg-primary" style="width: 37.5%;" title="3 Completed"></div>
+<div class="h-full bg-secondary-container" style="width: 12.5%;" title="1 In Progress"></div>
+<div class="h-full bg-outline-variant" style="width: 50%;" title="4 Pending"></div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="text-primary font-semibold">3 Done</span>
+<span class="text-secondary font-semibold">1 Active</span>
+<span>4 Pending</span>
+</div>
+</div>
+<!-- Card 2: Active Inpatients -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-5 shadow-[0_4px_20px_rgba(32,47,70,0.06)] flex flex-col justify-between relative overflow-hidden group hover:-translate-y-0.5 transition-all">
+<div class="absolute -right-4 -top-4 w-20 h-20 bg-primary-fixed-dim/20 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant font-semibold">Active Inpatients</span>
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">pets</span>
+</div>
+</div>
+<div class="flex items-baseline gap-3 mb-3">
+<span class="font-display-lg text-display-lg font-bold text-on-surface leading-none">4</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">in Recovery Suites</span>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm pt-2 bg-surface-container-low/50 px-3 py-1.5 rounded-full">
+<span class="text-on-surface font-medium">ICU Pod: 1</span>
+<span class="text-outline-variant">•</span>
+<span class="text-on-surface font-medium">Post-Op: 2</span>
+<span class="text-outline-variant">•</span>
+<span class="text-primary font-semibold">Stable: 1</span>
+</div>
+</div>
+<!-- Card 3: Pending Lab Results -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-5 shadow-[0_4px_20px_rgba(32,47,70,0.06)] flex flex-col justify-between relative overflow-hidden group hover:-translate-y-0.5 transition-all">
+<div class="absolute -right-4 -top-4 w-20 h-20 bg-tertiary-fixed-dim/30 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant font-semibold">Pending Labs</span>
+<div class="w-9 h-9 rounded-full bg-tertiary-fixed/40 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[20px]">biotech</span>
+</div>
+</div>
+<div class="flex items-baseline gap-3 mb-3">
+<span class="font-display-lg text-display-lg font-bold text-on-surface leading-none">5</span>
+<span class="font-body-sm text-body-sm text-tertiary font-semibold">Awaiting DVM sign-off</span>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm pt-2 bg-surface-container-low/50 px-3 py-1.5 rounded-full">
+<span class="text-tertiary font-semibold">1 Chem/CBC Ready</span>
+<span class="text-outline-variant">•</span>
+<span class="text-on-surface-variant">4 Sent Out</span>
+</div>
+</div>
+<!-- Card 4: Urgent Triage Alerts -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-5 shadow-[0_4px_20px_rgba(32,47,70,0.06)] flex flex-col justify-between relative overflow-hidden group hover:-translate-y-0.5 transition-all">
+<div class="absolute -right-4 -top-4 w-20 h-20 bg-secondary/10 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant font-semibold">Urgent Triage</span>
+<div class="w-9 h-9 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">notification_important</span>
+</div>
+</div>
+<div class="flex items-baseline gap-3 mb-3">
+<span class="font-display-lg text-display-lg font-bold text-secondary leading-none">1</span>
+<span class="font-body-sm text-body-sm text-secondary font-semibold">Triage pending queue</span>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm bg-secondary/10 text-secondary px-3 py-1.5 rounded-full font-semibold">
+<span>Feline FLUTD Protocol</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Main Section Split Layout: 8 cols (Queue) / 4 cols (Actions & Alerts) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- LEFT PANEL (Cols 1-8): Today's Appointment Queue -->
+<div class="lg:col-span-8 flex flex-col gap-6">
+<div class="bg-surface-container-lowest rounded-DEFAULT p-6 shadow-[0_4px_24px_rgba(32,47,70,0.06)]">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5">
+<div class="flex items-center gap-3">
+<div class="w-2.5 h-6 bg-primary-container rounded-full"></div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Appointment Queue &amp; Daily Rounds</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Continuous real-time schedule for Exam Suite &amp; Sanctuary Rounds</span>
+</div>
+</div>
+<!-- Filter Tabs -->
+<div class="flex items-center bg-surface-container-low p-1 rounded-full text-label-md font-label-md">
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-primary font-semibold shadow-sm">All (8)</button>
+<button class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface transition-colors">In Exam (1)</button>
+<button class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface transition-colors">Pending (4)</button>
+</div>
+</div>
+<!-- Appointment Timeline List -->
+<div class="flex flex-col gap-4 mt-2">
+<!-- Queue Item 1: In Exam Room 2 (Luna Jenkins) -->
+<div class="bg-surface-container-low/70 rounded-DEFAULT p-5 transition-all shadow-sm hover:shadow-md flex flex-col gap-4">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div class="flex items-center gap-3">
+<span class="font-title-lg text-title-lg font-bold text-primary font-mono">09:00 AM</span>
+<span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary font-label-md text-label-md font-semibold flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-surface animate-ping"></span>
+                  In Exam Room 2
+                </span>
+<span class="px-2.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-semibold">Post-Op Spay</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">CHIP #9851410023401</span>
+</div>
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-full overflow-hidden bg-surface-container-high flex-shrink-0 shadow-inner">
+<img class="w-full h-full object-cover" data-alt="A portrait photograph of Luna, a clean healthy 4-year-old grey domestic shorthair feline with calm yellow-green eyes sitting serenely inside a bright sunlit clinical examination room with soft teal blankets and clean medical equipment in blurred background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDecI40Ohv0SGOnKUmUuHt82I0Ud3wKw7DWEXqJ8XAov_BWCiAnfH-l8Tij_1X802Zy8VovTOPtERiD7R18hV5caZTRQ8zTj7_bdbbAuUuGua5GhZC2RKAFPtBn1N8uKabblDWrJg57-TjmQf865wF51N_kr5UCVVliRj3Xf40UnJNdSpYumb7M2QF0l7ff5H7Lmzi0rZIWYNkTYarQEVWJLsi7lwCHSVid16qA1Xk"/>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface">Luna Jenkins</h3>
+<span class="text-on-surface-variant text-body-sm font-body-sm">4y 2m • Domestic Shorthair (F)</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant">Reason: Post-op Spay Check &amp; Preventive Suture Review</span>
+<div class="flex items-center gap-2 text-label-sm font-label-sm text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[15px] text-primary">person</span>
+<span>Client: <span class="text-on-surface font-semibold">Sarah Jenkins</span> (Arrived: 08:52 AM)</span>
+</div>
+</div>
+</div>
+<!-- Item Actions -->
+<div class="flex items-center gap-2 self-end sm:self-center">
+<button class="px-3.5 py-2 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md font-semibold transition-all shadow-sm" type="button">
+                  View Chart
+                </button>
+<button class="px-4 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md font-semibold shadow-md hover:shadow-lg hover:bg-primary-container transition-all flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px]">clinical_notes</span>
+<span>Open SOAP Note</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Queue Item 2: Checked In (Barnaby) -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-5 transition-all shadow-[0_2px_12px_rgba(32,47,70,0.04)] hover:shadow-md flex flex-col gap-4">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div class="flex items-center gap-3">
+<span class="font-title-lg text-title-lg font-bold text-on-surface font-mono">10:30 AM</span>
+<span class="px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md font-semibold flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span>
+                  Checked In (Lobby)
+                </span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-medium">Preventive</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">SANCTUARY-ID #PV-882</span>
+</div>
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-full overflow-hidden bg-surface-container-high flex-shrink-0 shadow-inner">
+<img class="w-full h-full object-cover" data-alt="A close up photo of Barnaby, an adorable 2-year-old ginger Domestic Mediumhair cat with warm amber eyes looking curiouly, seated comfortably on a clinic bench in a modern veterinary hospital with gentle ambient teal illumination." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE7I-NTnRAHofhe66YIZGq05IEid-Yp-MJBmXW5_Bgk0IH8Qud9Bu8759PGnbKtp0bl1TeAzuGn_EXPD9XRtWUNYHsDNOlsuFAU9qP8Cu70CAsXKByWFQJHwQ8PspIpvVu9wx-kRMkUnOzhcWX-DpooF-QUK28nZAeqDuKCRUTphZgkUrydlA-aInL5J-T_y-x3XCJ3yNcKNYrgRomwcwzJuqZNtaTqzKJyF9h1bo"/>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface">Barnaby</h3>
+<span class="text-on-surface-variant text-body-sm font-body-sm">2y • Domestic Mediumhair (M/N)</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant">Reason: Pre-Adoption Wellness Certificate &amp; FVRCP Booster</span>
+<div class="flex items-center gap-2 text-label-sm font-label-sm text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[15px] text-primary">volunteer_activism</span>
+<span>Foster Parent: <span class="text-on-surface font-semibold">David Vance</span> (Pine Valley Foster Suite B)</span>
+</div>
+</div>
+</div>
+<!-- Item Actions -->
+<div class="flex items-center gap-2 self-end sm:self-center">
+<button class="px-3.5 py-2 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md font-semibold transition-all" type="button">
+                  Details
+                </button>
+<button class="px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-md text-label-md font-semibold shadow-sm hover:shadow transition-all flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+<span>Start Consult</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Queue Item 3: Confirmed (Oliver) -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-5 transition-all shadow-[0_2px_12px_rgba(32,47,70,0.04)] hover:shadow-md flex flex-col gap-4">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div class="flex items-center gap-3">
+<span class="font-title-lg text-title-lg font-bold text-on-surface-variant font-mono">11:45 AM</span>
+<span class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md font-semibold flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+                  Confirmed
+                </span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-medium">Chronic Care</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">CHIP #9851410098112</span>
+</div>
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-full overflow-hidden bg-surface-container-high flex-shrink-0 shadow-inner">
+<img class="w-full h-full object-cover" data-alt="A portrait shot of Oliver, a handsome 7-year-old British Shorthair cat with dense silvery-blue fur and large expressive copper eyes, resting comfortably on a warm fleece blanket in a veterinarian office setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbHFxEfNMXN2GXgHEQUo3sy2-8loR--fpl99_iYX2OvmtT7ILelozvmoqEpDSrTiOE4XBbd9svigiF3c2JM57Jo4v6AenCD2MxT6d4T7cBjtB0-N08pEl2QDyYldlW-V4TOIHJwURDP0KLKBWvH4bQU1VZCuDx_pySg9SRVFsrCQ2hntREsqvmENntiMpmdyDXL-Pv4Is4QPc68y_Gth7T8jFGkWGC0-08GrmrPlI"/>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface">Oliver</h3>
+<span class="text-on-surface-variant text-body-sm font-body-sm">7y • British Shorthair (M)</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant">Reason: Renal Function Staging (IRIS Stage II) &amp; SDMA Review</span>
+<div class="flex items-center gap-2 text-label-sm font-label-sm text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[15px] text-primary">person</span>
+<span>Client: <span class="text-on-surface font-semibold">Elena Rostova</span> (ETA: 11:35 AM)</span>
+</div>
+</div>
+</div>
+<!-- Item Actions -->
+<div class="flex items-center gap-2 self-end sm:self-center">
+<button class="px-3.5 py-2 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md font-semibold transition-all" type="button">
+                  History
+                </button>
+<button class="px-3.5 py-2 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md font-medium cursor-not-allowed" type="button">
+                  Awaiting Arrival
+                </button>
+</div>
+</div>
+</div>
+<!-- Queue Item 4: Confirmed Afternoon (Cleo) -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-5 transition-all shadow-[0_2px_12px_rgba(32,47,70,0.04)] hover:shadow-md flex flex-col gap-4">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div class="flex items-center gap-3">
+<span class="font-title-lg text-title-lg font-bold text-on-surface-variant font-mono">02:00 PM</span>
+<span class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md font-semibold flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+                  Confirmed
+                </span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-medium">Dental Special</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">CHIP #9851410077443</span>
+</div>
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-full overflow-hidden bg-surface-container-high flex-shrink-0 shadow-inner">
+<img class="w-full h-full object-cover" data-alt="A clear portrait of Cleo, a 1-year-old sleek Seal Point Siamese cat with piercing blue eyes, relaxed posture, clean whiskers, in a veterinary wellness exam environment with soft white and subtle teal accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXLXV4ky3vyXbl1owZujPyGdyDVcaFSQ125h3X-j8n2x1LH7wRT94gUwizNJuWDhg04gJNJAzo9tzCOUl3Ly46DhOnU1VPbjcNp2Zb_D3V4Kz8ocCLhWBTR4544iSBsyIxH8nhaNpo2Qisdf0yawkeu8AOFU-WuVSSYGbHfbkQ2kxbVSKEf1cgVk4D8neap0THAL3pLlDQmtH__dIR_whvEMXdOBDFDlAqd0LPKYA"/>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface">Cleo</h3>
+<span class="text-on-surface-variant text-body-sm font-body-sm">1y • Siamese (F)</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant">Reason: Juvenile Gingivitis Evaluation &amp; Dental Prophylaxis Assessment</span>
+<div class="flex items-center gap-2 text-label-sm font-label-sm text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[15px] text-primary">person</span>
+<span>Client: <span class="text-on-surface font-semibold">Marcus Brody</span></span>
+</div>
+</div>
+</div>
+<!-- Item Actions -->
+<div class="flex items-center gap-2 self-end sm:self-center">
+<button class="px-3.5 py-2 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md font-semibold transition-all" type="button">
+                  History
+                </button>
+<button class="px-3.5 py-2 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md font-medium cursor-not-allowed" type="button">
+                  Awaiting Arrival
+                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Inpatient Sanctuary Ward Status (Quick glance table) -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-6 shadow-[0_4px_24px_rgba(32,47,70,0.06)]">
+<div class="flex items-center justify-between pb-4">
+<div class="flex items-center gap-3">
+<div class="w-2.5 h-6 bg-primary rounded-full"></div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Sanctuary Inpatient Care Pods</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Post-Op &amp; Sanctuary Recovery monitoring</span>
+</div>
+</div>
+<span class="font-label-md text-label-md text-primary font-semibold">4 / 6 Beds Occupied</span>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider bg-surface-container-low/60 rounded-lg">
+<th class="py-2.5 px-4 font-semibold">Patient &amp; Suite</th>
+<th class="py-2.5 px-4 font-semibold">Condition / Procedure</th>
+<th class="py-2.5 px-4 font-semibold">Vitals / Hydration</th>
+<th class="py-2.5 px-4 font-semibold">Next Med Due</th>
+<th class="py-2.5 px-4 font-semibold text-right">Care Protocol</th>
+</tr>
+</thead>
+<tbody class="font-body-sm text-body-sm">
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-3 px-4">
+<div class="flex items-center gap-2.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<div>
+<span class="font-label-lg text-label-lg font-bold text-on-surface block leading-tight">Mochi</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ICU Pod 01 (Post-Cystotomy)</span>
+</div>
+</div>
+</td>
+<td class="py-3 px-4 text-on-surface">Urinary Blockage Recovery</td>
+<td class="py-3 px-4">
+<span class="font-mono text-primary font-semibold">HR 168 • T 100.8°F</span>
+</td>
+<td class="py-3 px-4">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container/20 text-on-secondary-container font-label-sm text-label-sm font-semibold">Buprenorphine @ 10:00</span>
+</td>
+<td class="py-3 px-4 text-right">
+<button class="font-label-md text-label-md text-primary hover:underline font-semibold">Log Chart</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-3 px-4">
+<div class="flex items-center gap-2.5">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<div>
+<span class="font-label-lg text-label-lg font-bold text-on-surface block leading-tight">Felix</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Suite 03 (Dental SX)</span>
+</div>
+</div>
+</td>
+<td class="py-3 px-4 text-on-surface">Full Extraction Follow-up</td>
+<td class="py-3 px-4">
+<span class="font-mono text-primary font-semibold">HR 154 • T 101.4°F</span>
+</td>
+<td class="py-3 px-4">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Onsior @ 13:00</span>
+</td>
+<td class="py-3 px-4 text-right">
+<button class="font-label-md text-label-md text-primary hover:underline font-semibold">Log Chart</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- RIGHT PANEL (Cols 9-12): Clinical Action Panel & Urgent Alerts -->
+<div class="lg:col-span-4 flex flex-col gap-6">
+<!-- Pending Lab Panel Action Card -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-6 shadow-[0_4px_24px_rgba(32,47,70,0.06)] relative overflow-hidden">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-primary">clinical_notes</span>
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface">Lab Approval Desk</h3>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-container/15 text-primary font-label-sm text-label-sm font-bold">1 Ready</span>
+</div>
+<div class="bg-surface-container-low rounded-DEFAULT p-4 mb-4 flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Luna Jenkins</span>
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-semibold">Chemistry &amp; CBC</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pre-surgical panel scanned normal. ALT 52 U/L, CREA 1.3 mg/dL, WBC 7.4. All markers within reference baseline.</p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-outline font-mono">IDEXX-REF-7718</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+              Ready to Sign
+            </span>
+</div>
+</div>
+<button class="w-full py-2.5 rounded-full bg-primary text-on-primary font-label-md text-label-md font-semibold shadow hover:bg-primary-container transition-all flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Review &amp; E-Sign Results</span>
+</button>
+</div>
+<!-- Fast Tele-Check-in Queue (Telehealth) -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-6 shadow-[0_4px_24px_rgba(32,47,70,0.06)]">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-tertiary">contactless</span>
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface">Fast Tele-Check-ins</h3>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">2 Pending</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">48-hour post-treatment video check-ins and recovery image photos submitted by owners.</p>
+<div class="flex flex-col gap-3">
+<!-- Tele-item 1 -->
+<div class="p-3 rounded-DEFAULT bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary font-bold">
+<span class="material-symbols-outlined text-[20px]">photo_camera</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Milo (Ear Hematoma)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Owner sent 2 surgical photos</span>
+</div>
+</div>
+<button class="p-2 rounded-full hover:bg-surface-container text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+<!-- Tele-item 2 -->
+<div class="p-3 rounded-DEFAULT bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-tertiary font-bold">
+<span class="material-symbols-outlined text-[20px]">videocam</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">Ziggy (Limp Follow-up)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Gait evaluation video (15s)</span>
+</div>
+</div>
+<button class="p-2 rounded-full hover:bg-surface-container text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Recent Clinic Activity Stream -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-6 shadow-[0_4px_24px_rgba(32,47,70,0.06)]">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-[20px] text-primary">history</span>
+<h3 class="font-title-lg text-title-lg font-bold text-on-surface">Live Activity Stream</h3>
+</div>
+<div class="relative pl-6 space-y-4">
+<!-- Timeline Vertical Guide -->
+<div class="absolute left-2.5 top-2 bottom-2 w-0.5 bg-surface-container"></div>
+<!-- Event 1 -->
+<div class="relative flex flex-col">
+<span class="absolute -left-[19px] top-1 w-2.5 h-2.5 rounded-full bg-primary ring-4 ring-surface-container-lowest"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">08:52 AM</span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Luna Jenkins arrived &amp; checked into Exam 2</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Triage vitals recorded by Tech Jackson (Temp: 101.2°F)</span>
+</div>
+<!-- Event 2 -->
+<div class="relative flex flex-col">
+<span class="absolute -left-[19px] top-1 w-2.5 h-2.5 rounded-full bg-secondary ring-4 ring-surface-container-lowest"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">08:35 AM</span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">ICU Pod 01 Medication Administered</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Mochi received SQ fluids 100mL + Buprenorphine dose</span>
+</div>
+<!-- Event 3 -->
+<div class="relative flex flex-col">
+<span class="absolute -left-[19px] top-1 w-2.5 h-2.5 rounded-full bg-outline-variant ring-4 ring-surface-container-lowest"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">08:15 AM</span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Morning Sanctuary Rounds Completed</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dr. Aris verified all 14 resident felines in Sanctuary Wing A</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+
+<html lang="en" data-required-role="OWNER" data-pawcare-palette="deep"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link rel="stylesheet" href="../../assets/pawcare-tailwind.css"/><script src="../../assets/auth-session.js"></script><script defer src="../../assets/appointment-booking.js"></script><style>html.pawcare-auth-pending body{visibility:hidden!important}</style></head><body class="bg-background font-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(32,47,70,0.06)]"><div class="h-20 max-w-[1280px] mx-auto px-gutter flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-xl"><a class="flex items-center gap-space-sm" data-path="pawcare-public-clinic-registry-search-page" href="#"><img alt="PawCare Logo" class="h-8 w-auto object-contain" src="../../assets/pawcare-logo.png"/><span class="font-title-lg text-title-lg text-on-surface tracking-tight">PawCare</span></a><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-primary font-bold"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" data-path="pawcare-public-clinic-registry-search-page" href="#">Find Care</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" data-path="adopt-pet-matches" href="#">Adopt</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" data-path="pet-health-vault" href="#">Pet Health Vault</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" data-path="for-clinics-partner" href="#">For Clinics</a></nav></div><div class="hidden md:flex items-center flex-1 max-w-md mx-space-md"><div class="w-full flex items-center bg-surface-container-low rounded-full px-space-md py-space-xs shadow-[inset_0_1px_3px_rgba(32,47,70,0.04)]"><span class="material-symbols-outlined text-outline text-[20px] mr-space-xs">search</span><input class="w-full bg-transparent font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none" placeholder="Search clinics, specialties, or city..." type="text"/><span class="material-symbols-outlined text-outline text-[18px] ml-space-xs cursor-pointer hover:text-primary transition-colors">near_me</span></div></div><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center justify-center font-label-lg text-label-lg text-primary hover:text-on-surface-variant transition-colors px-space-sm py-space-xs" data-path="inspect-credentials-audit-chain" href="#">Verify Registry</a><a class="inline-flex items-center justify-center font-label-lg text-label-lg bg-primary text-on-primary hover:bg-primary-container hover:text-on-primary-container px-space-lg py-space-sm rounded-full shadow-[0_4px_16px_rgba(8,127,140,0.2)] transition-all" data-path="appointment-request-pine-valley-feline-sanctuary" href="#">Book Visit</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0 cursor-pointer"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-background flex-1"><div class="flex flex-col w-full">
+<!-- Persistent Demo Disclaimer Banner -->
+<div class="w-full bg-secondary-container/15 text-on-surface border-b border-secondary/10 px-gutter py-space-sm">
+<div class="max-w-[1280px] mx-auto flex items-start sm:items-center gap-space-sm text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5 sm:mt-0">warning</span>
+<p class="leading-relaxed">
+<strong class="font-bold text-secondary tracking-wide uppercase mr-1">Demo Simulation:</strong>
+        Pet Owner Appointment Request Prototype • All pet profiles, schedules, triage prompts, and clinic submissions represent illustrative demonstration data. No actual appointment is reserved, no veterinarian review has occurred, and no medical diagnosis or emergency triage is provided.
+      </p>
+</div>
+</div>
+<!-- Main Container -->
+<div class="max-w-[1280px] w-full mx-auto px-gutter py-space-lg flex flex-col gap-space-lg">
+<!-- Breadcrumb & Back Navigation -->
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<nav class="flex items-center gap-2 text-label-md font-label-md text-on-surface-variant flex-wrap">
+<a class="hover:text-primary transition-colors" href="#">Find Care</a>
+<span class="text-outline text-xs">/</span>
+<a class="hover:text-primary transition-colors" href="#">Oregon</a>
+<span class="text-outline text-xs">/</span>
+<a class="hover:text-primary transition-colors" href="#">Hood River</a>
+<span class="text-outline text-xs">/</span>
+<a class="hover:text-primary transition-colors font-medium" href="#">Pine Valley Feline Sanctuary</a>
+<span class="text-outline text-xs">/</span>
+<span class="text-primary font-bold">Request Appointment</span>
+</nav>
+<a class="inline-flex items-center gap-2 text-label-md font-label-md text-primary bg-surface-container-low hover:bg-surface-container px-space-md py-1.5 rounded-full transition-all shadow-sm" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+        Back to Clinic Profile
+      </a>
+</div>
+<!-- Clinic Summary Card with Real Photo Atmosphere Inspiration -->
+<div class="relative bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-sm overflow-hidden flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-lg">
+<div class="absolute -top-16 -right-16 w-64 h-64 bg-primary-fixed/30 rounded-full blur-3xl pointer-events-none"></div>
+<div class="flex flex-col sm:flex-row items-start sm:items-center gap-space-md relative z-10">
+<div class="relative w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden shrink-0 shadow-inner bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Warm, sunlit feline exam room at Pine Valley Feline Sanctuary featuring a friendly veterinarian in a teal scrub uniform gently examining a tabby cat resting on a soft cream mat, adjacent to a wooden cat climber in Hood River Oregon." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLdgo44zw2Pa8CayfXg8jXp1rkqywHHS15skXcX8dLNmli8DqjIaSJTYGgWqu9FyFExTeUBFm1I588BhOdobzfDZIWWy5GR_cdoxJ3uU0Kqf18mN9SHVt6IDta42dgItfvikdMBaQTVtb2Y3zkLxbTO7hZYAPvoy4vHOHwJCPmJzcm6UhAqMZHQ_JPpSJ8RpOxsxYaFo1X3qJmkBWI9MSswgJ93lu3OtBZOE7YY48"/>
+<span class="absolute bottom-1 right-1 bg-surface-container-lowest/90 rounded-full p-1 shadow-sm flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[14px]">pets</span>
+</span>
+</div>
+<div class="flex flex-col">
+<div class="flex flex-wrap items-center gap-2 mb-1">
+<span class="font-label-sm text-label-sm bg-primary/10 text-primary px-2.5 py-0.5 rounded-full font-bold">DEMO-CLINIC-005</span>
+<span class="font-label-sm text-label-sm bg-tertiary-fixed/40 text-tertiary-container px-2.5 py-0.5 rounded-full flex items-center gap-1 font-semibold">
+<span class="material-symbols-outlined text-[14px]">workspace_premium</span> Cat Friendly Gold Practice
+            </span>
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface-variant px-2 py-0.5 rounded-full">Tier-1 Accredited</span>
+</div>
+<h1 class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">Pine Valley Feline Sanctuary</h1>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-1.5 mt-0.5">
+<span class="material-symbols-outlined text-primary text-[18px]">location_on</span>
+            1048 Orchard Rd, Hood River, OR (97031) • Specialized Feline Medicine &amp; Surgery
+          </p>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row lg:flex-col items-start lg:items-end gap-2 relative z-10 w-full lg:w-auto">
+<div class="flex items-center gap-2 bg-surface-container-low px-3 py-1.5 rounded-full">
+<span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Triage Desk: Active 8:00 AM – 6:30 PM PST</span>
+</div>
+<a class="font-label-sm text-label-sm text-primary hover:underline flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+          Verify License &amp; Credential Audit (PVFS-DEMO-2026-001)
+        </a>
+</div>
+</div>
+<!-- Multi-Step Interactive Progress Bar -->
+<div class="w-full bg-surface-container-lowest rounded-DEFAULT p-space-md sm:p-space-lg shadow-sm">
+<div class="flex items-center justify-between overflow-x-auto pb-2 sm:pb-0 gap-4" id="stepperContainer">
+<!-- Step 1 -->
+<button class="step-btn group flex items-center gap-3 shrink-0 text-left cursor-pointer" data-step="1" onclick="goToStep(1)" type="button">
+<div class="step-badge w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center font-title-lg text-title-lg shadow-sm transition-all">1</div>
+<div class="flex flex-col">
+<span class="step-sub text-[11px] uppercase tracking-wider font-semibold text-primary">Stage 1</span>
+<span class="step-name font-label-lg text-label-lg text-on-surface font-bold">Select Pet</span>
+</div>
+</button>
+<div class="h-[2px] flex-1 min-w-[20px] bg-primary/20 rounded-full"></div>
+<!-- Step 2 -->
+<button class="step-btn group flex items-center gap-3 shrink-0 text-left cursor-pointer opacity-70" data-step="2" onclick="goToStep(2)" type="button">
+<div class="step-badge w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-title-lg text-title-lg transition-all">2</div>
+<div class="flex flex-col">
+<span class="step-sub text-[11px] uppercase tracking-wider font-semibold text-outline">Stage 2</span>
+<span class="step-name font-label-lg text-label-lg text-on-surface-variant font-medium">Visit Reason</span>
+</div>
+</button>
+<div class="h-[2px] flex-1 min-w-[20px] bg-surface-container rounded-full"></div>
+<!-- Step 3 -->
+<button class="step-btn group flex items-center gap-3 shrink-0 text-left cursor-pointer opacity-70" data-step="3" onclick="goToStep(3)" type="button">
+<div class="step-badge w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-title-lg text-title-lg transition-all">3</div>
+<div class="flex flex-col">
+<span class="step-sub text-[11px] uppercase tracking-wider font-semibold text-outline">Stage 3</span>
+<span class="step-name font-label-lg text-label-lg text-on-surface-variant font-medium">Triage &amp; SOAP</span>
+</div>
+</button>
+<div class="h-[2px] flex-1 min-w-[20px] bg-surface-container rounded-full"></div>
+<!-- Step 4 -->
+<button class="step-btn group flex items-center gap-3 shrink-0 text-left cursor-pointer opacity-70" data-step="4" onclick="goToStep(4)" type="button">
+<div class="step-badge w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-title-lg text-title-lg transition-all">4</div>
+<div class="flex flex-col">
+<span class="step-sub text-[11px] uppercase tracking-wider font-semibold text-outline">Stage 4</span>
+<span class="step-name font-label-lg text-label-lg text-on-surface-variant font-medium">Date &amp; Time</span>
+</div>
+</button>
+<div class="h-[2px] flex-1 min-w-[20px] bg-surface-container rounded-full"></div>
+<!-- Step 5 -->
+<button class="step-btn group flex items-center gap-3 shrink-0 text-left cursor-pointer opacity-70" data-step="5" onclick="goToStep(5)" type="button">
+<div class="step-badge w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-title-lg text-title-lg transition-all">5</div>
+<div class="flex flex-col">
+<span class="step-sub text-[11px] uppercase tracking-wider font-semibold text-outline">Stage 5</span>
+<span class="step-name font-label-lg text-label-lg text-on-surface-variant font-medium">Owner Info</span>
+</div>
+</button>
+<div class="h-[2px] flex-1 min-w-[20px] bg-surface-container rounded-full"></div>
+<!-- Step 6 -->
+<button class="step-btn group flex items-center gap-3 shrink-0 text-left cursor-pointer opacity-70" data-step="6" onclick="goToStep(6)" type="button">
+<div class="step-badge w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-title-lg text-title-lg transition-all">6</div>
+<div class="flex flex-col">
+<span class="step-sub text-[11px] uppercase tracking-wider font-semibold text-outline">Stage 6</span>
+<span class="step-name font-label-lg text-label-lg text-on-surface-variant font-medium">Review &amp; Send</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Active Step Flow Viewport -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Primary Multi-step Form Card (8 Columns) -->
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<!-- ============================================== -->
+<!-- STEP 1: SELECT YOUR PET -->
+<!-- ============================================== -->
+<section class="step-panel bg-surface-container-lowest rounded-DEFAULT p-space-lg sm:p-space-xl shadow-sm flex flex-col gap-space-lg" id="step1-panel">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-surface-container pb-space-md">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Step 1: Which cat is visiting today?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Choose from your registered feline companions or register a new cat profile.</p>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container-low text-primary font-bold px-3 py-1 rounded-full w-fit">Family Account #9021</span>
+</div>
+<!-- Pet Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<!-- Luna (Selected) -->
+<label class="pet-card relative flex flex-col p-space-md rounded-2xl cursor-pointer transition-all bg-surface-container-low ring-2 ring-primary shadow-md">
+<input checked="" class="hidden" name="selectedPet" onchange="handlePetSelect(this)" type="radio" value="Luna"/>
+<div class="flex items-center gap-space-sm mb-space-sm">
+<div class="relative w-14 h-14 rounded-full overflow-hidden bg-primary-fixed shrink-0">
+<img class="w-full h-full object-cover" data-alt="Close-up portrait of a sweet domestic shorthair brown tabby cat with calm expressive green eyes resting comfortably on a soft blanket." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5bvr44d_XT12iZvE8G1nXxEEi7EzXr2oAmZLlx9qpehjMVXKqK-B3qUv_wSqQzVcQel31bO2XZp2hIXC0NVDD76r_lAkaGYdlSuw4d5-3nK9k2GF_RAC2pLME3KO48VppYf8YwnN857HiFc_98yvrW2z4X-skzEI_2QV0xDRygXPqpeXvCV1voqB-536rHtyNAY7WrfUY5MP5TXzEmfamg8_ViTfkESk-hBMeaqY"/>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-headline-sm text-on-surface">Luna</span>
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Domestic Shorthair • 4 yrs</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-1 text-[11px] font-semibold text-on-surface-variant mt-auto pt-2 border-t border-outline-variant/30">
+<span class="bg-surface-container-lowest px-2 py-0.5 rounded-full">Female Spayed</span>
+<span class="bg-surface-container-lowest px-2 py-0.5 rounded-full">Microchip #9851410293</span>
+<span class="bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">Vault Up-to-Date</span>
+</div>
+</label>
+<!-- Milo -->
+<label class="pet-card relative flex flex-col p-space-md rounded-2xl cursor-pointer transition-all bg-surface-container-lowest hover:bg-surface-container-low shadow-sm">
+<input class="hidden" name="selectedPet" onchange="handlePetSelect(this)" type="radio" value="Milo"/>
+<div class="flex items-center gap-space-sm mb-space-sm">
+<div class="relative w-14 h-14 rounded-full overflow-hidden bg-surface-container shrink-0">
+<img class="w-full h-full object-cover" data-alt="Fluffy silver Maine Coon cat with handsome ear tufts and amber eyes sitting gracefully in a cozy indoor setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDolozymmw3GVECddFmUyKt3G9JwaWQF0wQgAT_KvoXSILxzl1S72i1JsOghBkq552KEgKtese-2h1ghLPb8koOy6PnoHLm-QCIJmOqs358au970Q1_lZKYmcZCp5RXSzhDBLVhvdBS6ySU7AytZWub7hyhBlnrxdaCRqxAmilxsgm7mLoQ7aDyh2hQGs2mGFSP1_wY1JfPnuTAHAU3kZFlwdZ_I0fb57Hpr2eOjOc"/>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">Milo</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Maine Coon • 2 yrs</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-1 text-[11px] font-semibold text-on-surface-variant mt-auto pt-2 border-t border-outline-variant/30">
+<span class="bg-surface-container-low px-2 py-0.5 rounded-full">Male Neutered</span>
+<span class="bg-surface-container-low px-2 py-0.5 rounded-full">Longhair Care</span>
+</div>
+</label>
+<!-- Bella (Canine - Incompatible / Disabled notice) -->
+<div class="relative flex flex-col p-space-md rounded-2xl bg-surface-container-low/40 opacity-75 border border-dashed border-outline-variant">
+<div class="flex items-center gap-space-sm mb-space-xs">
+<div class="w-14 h-14 rounded-full overflow-hidden bg-surface-container shrink-0 filter grayscale">
+<img class="w-full h-full object-cover" data-alt="Golden Retriever dog smiling gently with tongue out in a sunny garden yard." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiP7VliB3Awqi4gdsNVbadC-sA9Fh3OioXTgmxyRCfjzZlGZ4zDlFpy1zi9Bdiywet-FyDAMPTPZQwVJbVp6nPqVrFHlkydf5XHAoHhBDJAuB8L05QCslDqm99iYRT7aMv4F6DCMroufe0FDJR3zQSHB4bAdcK5oS2Jb5LZleSI8Q7Xqw-_mrpGc5rQq-dicNE7SVfhMr_pfSraOc0yqFgduwac_OYaqoqk0jg-Uk"/>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface-variant">Bella</span>
+<span class="font-label-sm text-label-sm text-outline">Golden Retriever • 5 yrs</span>
+</div>
+</div>
+<div class="bg-secondary-fixed/30 text-on-secondary-fixed-variant p-2 rounded-xl text-[12px] mt-2 flex items-start gap-1.5 leading-snug">
+<span class="material-symbols-outlined text-[16px] shrink-0 text-secondary">info</span>
+<span>Pine Valley is a feline-only certified sanctuary. For Bella, please schedule with our affiliated partner <strong>Cascade Canine Health</strong>.</span>
+</div>
+</div>
+<!-- Add Cat Button -->
+<button class="flex flex-col items-center justify-center p-space-lg rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all text-primary font-label-lg text-label-lg gap-2 border-2 border-dashed border-primary/30" type="button">
+<span class="material-symbols-outlined text-[28px] bg-primary/10 p-2 rounded-full">add</span>
+<span>Register a New Cat</span>
+</button>
+</div>
+<div class="flex justify-end pt-space-md border-t border-surface-container">
+<button class="inline-flex items-center gap-2 bg-primary text-on-primary hover:bg-primary-container font-label-lg text-label-lg px-space-lg py-3 rounded-full transition-all shadow-md" onclick="goToStep(2)" type="button">
+              Continue to Visit Reason
+              <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- ============================================== -->
+<!-- STEP 2: VISIT REASON & CARE CATEGORY -->
+<!-- ============================================== -->
+<section class="step-panel hidden bg-surface-container-lowest rounded-DEFAULT p-space-lg sm:p-space-xl shadow-sm flex flex-col gap-space-lg" id="step2-panel">
+<div class="flex flex-col gap-1 border-b border-surface-container pb-space-md">
+<h2 class="font-headline-md text-headline-md text-on-surface">Step 2: Reason for Consultation</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Select the primary clinical domain so our feline triage team can assign the appropriate exam suite and timing.</p>
+</div>
+<!-- Reason Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-space-sm" id="reasonGrid">
+<button class="reason-card flex flex-col items-start p-space-md rounded-2xl bg-surface-container-low hover:bg-surface-container text-left transition-all" onclick="selectReason('wellness', this)" type="button">
+<span class="material-symbols-outlined text-primary text-[28px] mb-2">favorite</span>
+<span class="font-headline-sm text-[16px] text-on-surface font-semibold">General Wellness</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Routine check-up, weight check, and physical wellness.</span>
+</button>
+<button class="reason-card flex flex-col items-start p-space-md rounded-2xl bg-surface-container-low hover:bg-surface-container text-left transition-all" onclick="selectReason('preventive', this)" type="button">
+<span class="material-symbols-outlined text-primary text-[28px] mb-2">elderly</span>
+<span class="font-headline-sm text-[16px] text-on-surface font-semibold">Senior &amp; Preventive</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Comprehensive geriatric screen, renal baseline, arthritis.</span>
+</button>
+<button class="reason-card flex flex-col items-start p-space-md rounded-2xl bg-surface-container-low hover:bg-surface-container text-left transition-all" onclick="selectReason('vaccines', this)" type="button">
+<span class="material-symbols-outlined text-primary text-[28px] mb-2">vaccines</span>
+<span class="font-headline-sm text-[16px] text-on-surface font-semibold">Vaccines &amp; Parasites</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Rabies, FVRCP boosters, parasite prevention refills.</span>
+</button>
+<!-- Pre-selected Demo Choice -->
+<button class="reason-card active ring-2 ring-primary bg-primary/10 flex flex-col items-start p-space-md rounded-2xl text-left transition-all" onclick="selectReason('digestive', this)" type="button">
+<span class="material-symbols-outlined text-primary text-[28px] mb-2">vital_signs</span>
+<span class="font-headline-sm text-[16px] text-primary font-bold">Digestive &amp; GI</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Vomiting, inappetence, hairballs, stool irregularities.</span>
+</button>
+<button class="reason-card flex flex-col items-start p-space-md rounded-2xl bg-surface-container-low hover:bg-surface-container text-left transition-all" onclick="selectReason('dermatology', this)" type="button">
+<span class="material-symbols-outlined text-primary text-[28px] mb-2">pest_control</span>
+<span class="font-headline-sm text-[16px] text-on-surface font-semibold">Skin &amp; Coat</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Over-grooming, itchy ears, bald spots, flea allergy dermatitis.</span>
+</button>
+<button class="reason-card flex flex-col items-start p-space-md rounded-2xl bg-surface-container-low hover:bg-surface-container text-left transition-all" onclick="selectReason('surgical', this)" type="button">
+<span class="material-symbols-outlined text-primary text-[28px] mb-2">healing</span>
+<span class="font-headline-sm text-[16px] text-on-surface font-semibold">Post-Op Re-check</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Incision review, suture removal, medication adjustment.</span>
+</button>
+</div>
+<!-- Description Textarea -->
+<div class="flex flex-col gap-2">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">
+              Please describe in your own words what brings Luna in today:
+            </label>
+<textarea class="w-full bg-surface-container-low p-space-md rounded-2xl font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary transition-all resize-none" id="reasonDescription" placeholder="E.g., Luna has vomited twice over the past two days and is showing less interest in her wet food..." rows="3">Luna has vomited clear bile twice in the past 36 hours and has left half of her usual breakfast untouched. She is still drinking water but seems less active than normal.</textarea>
+</div>
+<div class="flex items-center justify-between pt-space-md border-t border-surface-container">
+<button class="inline-flex items-center gap-2 text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg px-space-md py-2.5 rounded-full transition-all" onclick="goToStep(1)" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+              Back
+            </button>
+<button class="inline-flex items-center gap-2 bg-primary text-on-primary hover:bg-primary-container font-label-lg text-label-lg px-space-lg py-3 rounded-full transition-all shadow-md" onclick="goToStep(3)" type="button">
+              Continue to Triage Intake
+              <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- ============================================== -->
+<!-- STEP 3: STRUCTURED SYMPTOMS & TRIAGE INTAKE -->
+<!-- ============================================== -->
+<section class="step-panel hidden bg-surface-container-lowest rounded-DEFAULT p-space-lg sm:p-space-xl shadow-sm flex flex-col gap-space-lg" id="step3-panel">
+<!-- Critical Emergency Callout -->
+<div class="bg-secondary-fixed/40 text-on-secondary-fixed-variant p-space-md rounded-2xl flex items-start gap-space-sm border border-secondary/20 shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[26px] shrink-0 mt-0.5">e911_emergency</span>
+<div class="flex flex-col gap-1 text-body-sm font-body-sm leading-relaxed">
+<strong class="font-bold text-secondary uppercase tracking-wider text-[12px]">Urgent Medical Safety Warning</strong>
+<p>
+                This form is an <em>administrative appointment intake</em> and does NOT provide acute medical triage. If your cat is experiencing <strong>open-mouth breathing, acute male urinary straining with zero urine, collapsed state, severe trauma, continuous seizures, or suspected toxicity</strong>, do NOT wait for form review: transport immediately to Columbia River Emergency Vet or call Pine Valley triage at <strong>(541) 555-0192</strong> immediately.
+              </p>
+</div>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Step 3: Clinical Symptom Screening (SOAP Intake)</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Check all observed symptoms so Dr. Aris and our clinical team can prepare diagnostic readiness.</p>
+</div>
+<!-- Structured Symptom Multi-Select Chips -->
+<div class="flex flex-col gap-2">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Active Observed Signs:</span>
+<div class="flex flex-wrap gap-2.5" id="symptomChips">
+<button class="symptom-chip active bg-primary text-on-primary px-3.5 py-1.5 rounded-full font-label-md text-label-md flex items-center gap-1.5 transition-all" onclick="toggleChip(this)" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span> Decreased Appetite
+              </button>
+<button class="symptom-chip active bg-primary text-on-primary px-3.5 py-1.5 rounded-full font-label-md text-label-md flex items-center gap-1.5 transition-all" onclick="toggleChip(this)" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span> Vomiting (2x in 24-36h)
+              </button>
+<button class="symptom-chip bg-surface-container-low text-on-surface hover:bg-surface-container px-3.5 py-1.5 rounded-full font-label-md text-label-md flex items-center gap-1.5 transition-all" onclick="toggleChip(this)" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">add</span> Lethargy / Hiding
+              </button>
+<button class="symptom-chip bg-surface-container-low text-on-surface hover:bg-surface-container px-3.5 py-1.5 rounded-full font-label-md text-label-md flex items-center gap-1.5 transition-all" onclick="toggleChip(this)" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">add</span> Litter Box Straining
+              </button>
+<button class="symptom-chip bg-surface-container-low text-on-surface hover:bg-surface-container px-3.5 py-1.5 rounded-full font-label-md text-label-md flex items-center gap-1.5 transition-all" onclick="toggleChip(this)" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">add</span> Sneezing / Eye Discharge
+              </button>
+<button class="symptom-chip bg-surface-container-low text-on-surface hover:bg-surface-container px-3.5 py-1.5 rounded-full font-label-md text-label-md flex items-center gap-1.5 transition-all" onclick="toggleChip(this)" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">add</span> Noticeable Weight Loss
+              </button>
+<button class="symptom-chip bg-surface-container-low text-on-surface hover:bg-surface-container px-3.5 py-1.5 rounded-full font-label-md text-label-md flex items-center gap-1.5 transition-all" onclick="toggleChip(this)" type="button">
+<span class="material-symbols-outlined text-[16px] text-outline">add</span> Limping or Stiff Movement
+              </button>
+</div>
+</div>
+<!-- Duration and Intake Details Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg bg-surface-container-low/50 p-space-md rounded-2xl">
+<!-- Duration -->
+<div class="flex flex-col gap-2">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">How long have symptoms persisted?</label>
+<div class="grid grid-cols-2 gap-2" id="durationGroup">
+<button class="duration-btn py-2 px-3 rounded-xl bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center hover:bg-surface-container" onclick="selectDuration(this, '&lt; 24 Hours')" type="button">Under 24 Hours</button>
+<button class="duration-btn active py-2 px-3 rounded-xl bg-primary text-on-primary font-label-sm text-label-sm text-center font-bold shadow-sm" onclick="selectDuration(this, '1–3 Days')" type="button">1 – 3 Days</button>
+<button class="duration-btn py-2 px-3 rounded-xl bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center hover:bg-surface-container" onclick="selectDuration(this, '4–7 Days')" type="button">4 – 7 Days</button>
+<button class="duration-btn py-2 px-3 rounded-xl bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center hover:bg-surface-container" onclick="selectDuration(this, '&gt; 1 Week')" type="button">Over 1 Week</button>
+</div>
+</div>
+<!-- Appetite & Water Intake -->
+<div class="flex flex-col gap-2">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">Current Appetite &amp; Hydration:</label>
+<select class="w-full bg-surface-container-lowest p-2.5 rounded-xl font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" id="appetiteSelect">
+<option value="Normal">Normal eating and drinking</option>
+<option selected="" value="Mildly Reduced">Mildly Reduced (~50% consumption)</option>
+<option value="Severely Decreased">Severely Decreased (&lt;25% consumption)</option>
+<option value="Refusing All Food">Refusing All Food / Anorexic</option>
+</select>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Vital for liver lipidosis risk evaluation in cats.</span>
+</div>
+<!-- Energy & Behavior -->
+<div class="flex flex-col gap-2">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">Energy &amp; Demeanor:</label>
+<select class="w-full bg-surface-container-lowest p-2.5 rounded-xl font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" id="energySelect">
+<option value="Bright, Alert, Responsive">Bright, Alert, Active</option>
+<option selected="" value="Slightly Quiet / Less Active">Slightly Quiet / Seeking more naps</option>
+<option value="Withdrawn / Hiding under bed">Withdrawn / Hiding under furniture</option>
+<option value="Extremely Depressed / Weak">Severely Lethargic / Unresponsive</option>
+</select>
+</div>
+<!-- Current Medications -->
+<div class="flex flex-col gap-2">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">Current Medications / Supplements:</label>
+<input class="w-full bg-surface-container-lowest p-2.5 rounded-xl font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary placeholder:text-outline" id="medicationsInput" type="text" value="NexGard COMBO (flea/tick/heartworm) administered on 15th"/>
+</div>
+</div>
+<!-- Urgency Radio Blocks -->
+<div class="flex flex-col gap-2">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Owner-Perceived Urgency:</span>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm" id="urgencyGroup">
+<label class="urgency-option flex flex-col p-3 rounded-2xl bg-surface-container-low cursor-pointer hover:bg-surface-container">
+<div class="flex items-center justify-between mb-1">
+<span class="font-title-lg text-title-lg text-on-surface">Routine</span>
+<input class="accent-primary" name="urgency" type="radio" value="Routine (1–2 weeks)"/>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Scheduled well in advance (within 1–2 weeks).</span>
+</label>
+<label class="urgency-option active ring-2 ring-primary bg-primary/10 flex flex-col p-3 rounded-2xl cursor-pointer">
+<div class="flex items-center justify-between mb-1">
+<span class="font-title-lg text-title-lg text-primary font-bold">Soon</span>
+<input checked="" class="accent-primary" name="urgency" type="radio" value="Soon (Next 2–4 days)"/>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Requires evaluation within 2 to 4 days.</span>
+</label>
+<label class="urgency-option flex flex-col p-3 rounded-2xl bg-surface-container-low cursor-pointer hover:bg-surface-container">
+<div class="flex items-center justify-between mb-1">
+<span class="font-title-lg text-title-lg text-secondary font-bold">Urgent Next-Day</span>
+<input class="accent-secondary" name="urgency" type="radio" value="Urgent (Next available clinic day)"/>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">First available slot tomorrow morning.</span>
+</label>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md border-t border-surface-container">
+<button class="inline-flex items-center gap-2 text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg px-space-md py-2.5 rounded-full transition-all" onclick="goToStep(2)" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+              Back
+            </button>
+<button class="inline-flex items-center gap-2 bg-primary text-on-primary hover:bg-primary-container font-label-lg text-label-lg px-space-lg py-3 rounded-full transition-all shadow-md" onclick="goToStep(4)" type="button">
+              Continue to Scheduling
+              <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- ============================================== -->
+<!-- STEP 4: PREFERRED SCHEDULE & SLOTS -->
+<!-- ============================================== -->
+<section class="step-panel hidden bg-surface-container-lowest rounded-DEFAULT p-space-lg sm:p-space-xl shadow-sm flex flex-col gap-space-lg" id="step4-panel">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-surface-container pb-space-md">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Step 4: Date &amp; Doctor Preference</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Select preferred clinic appointment windows for Pine Valley feline suites.</p>
+</div>
+<span class="font-label-sm text-label-sm bg-tertiary-fixed/30 text-tertiary-container px-3 py-1 rounded-full font-semibold">
+              Illustrative Sample Availability
+            </span>
+</div>
+<!-- Date Selector (Calendar Strip) -->
+<div class="flex flex-col gap-2">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Select Day:</span>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" id="datePickerStrip">
+<button class="date-chip flex flex-col items-center p-3 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all" onclick="selectDate(this, 'Mon, Nov 3, 2026')" type="button">
+<span class="font-label-sm text-label-sm text-outline uppercase">Mon</span>
+<span class="font-headline-md text-headline-md text-on-surface font-bold">Nov 3</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">4 slots</span>
+</button>
+<button class="date-chip active ring-2 ring-primary bg-primary text-on-primary flex flex-col items-center p-3 rounded-2xl transition-all shadow-sm" onclick="selectDate(this, 'Tue, Nov 4, 2026')" type="button">
+<span class="font-label-sm text-label-sm text-primary-fixed uppercase font-semibold">Tue</span>
+<span class="font-headline-md text-headline-md text-on-primary font-bold">Nov 4</span>
+<span class="font-label-sm text-[11px] text-primary-fixed">6 slots</span>
+</button>
+<button class="date-chip flex flex-col items-center p-3 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all" onclick="selectDate(this, 'Wed, Nov 5, 2026')" type="button">
+<span class="font-label-sm text-label-sm text-outline uppercase">Wed</span>
+<span class="font-headline-md text-headline-md text-on-surface font-bold">Nov 5</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">2 slots</span>
+</button>
+<button class="date-chip flex flex-col items-center p-3 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all" onclick="selectDate(this, 'Thu, Nov 6, 2026')" type="button">
+<span class="font-label-sm text-label-sm text-outline uppercase">Thu</span>
+<span class="font-headline-md text-headline-md text-on-surface font-bold">Nov 6</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">5 slots</span>
+</button>
+</div>
+</div>
+<!-- Time Windows -->
+<div class="flex flex-col gap-2">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Preferred Time Window:</span>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-2" id="timeWindowGroup">
+<button class="window-btn active bg-primary text-on-primary p-3 rounded-2xl flex items-center justify-between text-left" onclick="selectWindow(this, 'Morning (8:00 AM – 11:30 AM)')" type="button">
+<div>
+<span class="font-title-lg text-title-lg block font-bold">Morning</span>
+<span class="font-body-sm text-[12px] opacity-90">8:00 AM – 11:30 AM</span>
+</div>
+<span class="material-symbols-outlined text-[20px]">wb_twilight</span>
+</button>
+<button class="window-btn bg-surface-container-low text-on-surface hover:bg-surface-container p-3 rounded-2xl flex items-center justify-between text-left" onclick="selectWindow(this, 'Midday (11:30 AM – 2:30 PM)')" type="button">
+<div>
+<span class="font-title-lg text-title-lg block font-medium">Midday</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">11:30 AM – 2:30 PM</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">sunny</span>
+</button>
+<button class="window-btn bg-surface-container-low text-on-surface hover:bg-surface-container p-3 rounded-2xl flex items-center justify-between text-left" onclick="selectWindow(this, 'Afternoon (2:30 PM – 6:30 PM)')" type="button">
+<div>
+<span class="font-title-lg text-title-lg block font-medium">Afternoon</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">2:30 PM – 6:30 PM</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">routine</span>
+</button>
+</div>
+</div>
+<!-- Specific Demo Slot Badges -->
+<div class="flex flex-col gap-2">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Select Target Demo Slot:</span>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm" id="slotPicker">
+<button class="slot-card active ring-2 ring-primary bg-primary/10 p-3 rounded-2xl text-left transition-all" onclick="selectSlot(this, '9:30 AM • Dr. Melissa Aris, DVM')" type="button">
+<span class="font-title-lg text-title-lg text-primary font-bold block">9:30 AM</span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Dr. Melissa Aris, DVM</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant block mt-0.5">Feline Internal Medicine Exam Suite</span>
+</button>
+<button class="slot-card bg-surface-container-low hover:bg-surface-container p-3 rounded-2xl text-left transition-all" onclick="selectSlot(this, '10:45 AM • Dr. Julian Chen, BVSc')" type="button">
+<span class="font-title-lg text-title-lg text-on-surface font-bold block">10:45 AM</span>
+<span class="font-label-sm text-label-sm text-on-surface">Dr. Julian Chen, BVSc</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant block mt-0.5">Gentle Feline Suite B</span>
+</button>
+<button class="slot-card bg-surface-container-low hover:bg-surface-container p-3 rounded-2xl text-left transition-all" onclick="selectSlot(this, '11:15 AM • Dr. Melissa Aris, DVM')" type="button">
+<span class="font-title-lg text-title-lg text-on-surface font-bold block">11:15 AM</span>
+<span class="font-label-sm text-label-sm text-on-surface">Dr. Melissa Aris, DVM</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant block mt-0.5">Feline Internal Medicine Exam Suite</span>
+</button>
+</div>
+</div>
+<!-- Low-Stress Special Arrival Request -->
+<div class="bg-surface-container-low p-space-md rounded-2xl flex flex-col gap-2">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">spa</span>
+              Cat Friendly Comfort Accommodations:
+            </span>
+<div class="flex flex-wrap gap-2 text-label-sm font-label-sm">
+<label class="inline-flex items-center gap-1.5 bg-surface-container-lowest px-3 py-1.5 rounded-full cursor-pointer">
+<input checked="" class="accent-primary" type="checkbox"/>
+<span>Feliway Pheromone Carrier Cover Ready</span>
+</label>
+<label class="inline-flex items-center gap-1.5 bg-surface-container-lowest px-3 py-1.5 rounded-full cursor-pointer">
+<input checked="" class="accent-primary" type="checkbox"/>
+<span>Direct Exam Room Transfer (Skip Waiting Area)</span>
+</label>
+<label class="inline-flex items-center gap-1.5 bg-surface-container-lowest px-3 py-1.5 rounded-full cursor-pointer">
+<input class="accent-primary" type="checkbox"/>
+<span>Pre-visit Gabapentin Guidance</span>
+</label>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md border-t border-surface-container">
+<button class="inline-flex items-center gap-2 text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg px-space-md py-2.5 rounded-full transition-all" onclick="goToStep(3)" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+              Back
+            </button>
+<button class="inline-flex items-center gap-2 bg-primary text-on-primary hover:bg-primary-container font-label-lg text-label-lg px-space-lg py-3 rounded-full transition-all shadow-md" onclick="goToStep(5)" type="button">
+              Continue to Pet Parent Info
+              <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- ============================================== -->
+<!-- STEP 5: PET OWNER CONTACT DETAILS -->
+<!-- ============================================== -->
+<section class="step-panel hidden bg-surface-container-lowest rounded-DEFAULT p-space-lg sm:p-space-xl shadow-sm flex flex-col gap-space-lg" id="step5-panel">
+<div class="flex flex-col gap-1 border-b border-surface-container pb-space-md">
+<h2 class="font-headline-md text-headline-md text-on-surface">Step 5: Pet Parent &amp; Confirmation Details</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">We will contact you via your preferred channel within 2–4 business hours to confirm this request.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">Pet Parent Full Name:</label>
+<input class="bg-surface-container-low p-3 rounded-xl font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" id="ownerName" type="text" value="Sarah Jenkins"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">Primary Contact Phone:</label>
+<input class="bg-surface-container-low p-3 rounded-xl font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" id="ownerPhone" type="tel" value="(541) 555-0184"/>
+</div>
+<div class="flex flex-col gap-1.5 md:col-span-2">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">Email Address (for Digital Medical Summary):</label>
+<input class="bg-surface-container-low p-3 rounded-xl font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" id="ownerEmail" type="email" value="sarah.jenkins@example-petparent.com"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">Preferred Confirmation Method:</label>
+<div class="flex items-center gap-4 py-2 font-label-md text-label-md">
+<label class="inline-flex items-center gap-1.5 cursor-pointer">
+<input checked="" class="accent-primary" name="commMethod" type="radio" value="SMS Text Message"/>
+<span>SMS Text Message</span>
+</label>
+<label class="inline-flex items-center gap-1.5 cursor-pointer">
+<input class="accent-primary" name="commMethod" type="radio" value="Phone Call"/>
+<span>Phone Call</span>
+</label>
+<label class="inline-flex items-center gap-1.5 cursor-pointer">
+<input class="accent-primary" name="commMethod" type="radio" value="Email"/>
+<span>Email</span>
+</label>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">Secondary / Emergency Contact:</label>
+<input class="bg-surface-container-low p-3 rounded-xl font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" id="ownerEmergency" type="text" value="David Jenkins • (541) 555-0185 (Spouse)"/>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md border-t border-surface-container">
+<button class="inline-flex items-center gap-2 text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg px-space-md py-2.5 rounded-full transition-all" onclick="goToStep(4)" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+              Back
+            </button>
+<button class="inline-flex items-center gap-2 bg-primary text-on-primary hover:bg-primary-container font-label-lg text-label-lg px-space-lg py-3 rounded-full transition-all shadow-md" onclick="goToStep(6)" type="button">
+              Review Appointment Summary
+              <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- ============================================== -->
+<!-- STEP 6: COMPREHENSIVE REVIEW & SUBMIT -->
+<!-- ============================================== -->
+<section class="step-panel hidden bg-surface-container-lowest rounded-DEFAULT p-space-lg sm:p-space-xl shadow-sm flex flex-col gap-space-lg" id="step6-panel">
+<div class="flex flex-col gap-1 border-b border-surface-container pb-space-md">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-primary"></span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Step 6: Review &amp; Finalize Request</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Review all clinical triage and timing entries prior to submitting to the Pine Valley reception queue.</p>
+</div>
+<!-- Structured Review Card -->
+<div class="bg-surface-container-low rounded-2xl p-space-lg flex flex-col gap-space-md">
+<!-- Header of Review -->
+<div class="flex flex-wrap items-center justify-between gap-2 border-b border-surface-container pb-space-sm">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-primary-fixed shrink-0">
+<img class="w-full h-full object-cover" data-alt="Portrait of domestic shorthair tabby cat Luna looking directly ahead with gentle focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBC8Js8fspWyVXeJpvHZ9BK1KGCGDO0h_LLmclg7sPhtLmWrxKKfZkzOYTQikO2ieO3xn8OG_jonuqXxQOJPSYL6IJBxKKbwFAqALehLSV12ipMv0EMG3e16tyzS81eF2zGsRBy-ykGNuJ4KBklr_SxbPY3C69fAXR5cr6yBpoBStiTtdi6HRiCvljMYTqAMWOVlbIiRkMAnB6ob3qgxQ9NTeqZmPsGAkD_zlNNAmM"/>
+</div>
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface" id="reviewPetName">Luna (Domestic Shorthair Cat • 4 yrs)</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Microchip: #9851410293 • Female Spayed</span>
+</div>
+</div>
+<button class="font-label-sm text-label-sm text-primary hover:underline" onclick="goToStep(1)" type="button">Edit Pet</button>
+</div>
+<!-- Key Info Matrix -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm text-outline block uppercase tracking-wider">Facility</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold block">Pine Valley Feline Sanctuary</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Hood River, OR (DEMO-CLINIC-005)</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline block uppercase tracking-wider">Primary Consultation</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold block" id="reviewReason">Digestive &amp; GI (Bile Vomiting)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="reviewDuration">Duration: 1–3 Days</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline block uppercase tracking-wider">Perceived Urgency</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm bg-primary/10 text-primary font-bold px-2.5 py-0.5 rounded-full mt-1" id="reviewUrgency">
+<span class="material-symbols-outlined text-[14px]">bolt</span> Soon (Next 2–4 days)
+                </span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline block uppercase tracking-wider">Requested Schedule</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold block" id="reviewSlot">Tuesday, Nov 4 @ 9:30 AM</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Morning Window (8:00 – 11:30 AM)</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline block uppercase tracking-wider">Attending Clinician</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold block">Dr. Melissa Aris, DVM</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Feline Specialty Medicine Lead</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline block uppercase tracking-wider">Pet Parent Contact</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold block" id="reviewContact">Sarah Jenkins • (541) 555-0184</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">SMS Text Confirmation Preferred</span>
+</div>
+</div>
+<!-- Notes preview -->
+<div class="bg-surface-container-lowest p-3 rounded-xl border border-surface-container">
+<span class="font-label-sm text-label-sm text-outline block mb-1">Owner Symptom Description:</span>
+<p class="font-body-sm text-body-sm text-on-surface italic" id="reviewNotes">
+                "Luna has vomited clear bile twice in the past 36 hours and has left half of her usual breakfast untouched. She is still drinking water but seems less active than normal."
+              </p>
+</div>
+</div>
+<!-- Mandatory Acknowledgment Checkbox -->
+<div class="bg-surface-container-low/70 p-space-md rounded-2xl flex items-start gap-3 border border-outline-variant/30">
+<input checked="" class="mt-1 w-5 h-5 rounded accent-primary cursor-pointer shrink-0" id="termsAgreement" type="checkbox"/>
+<label class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed cursor-pointer" for="termsAgreement">
+              I understand that this form is an <strong>appointment request</strong> and an administrative intake, not an instantly guaranteed booking. Pine Valley triage staff will review our scheduling queue and confirm my time window via SMS/Phone within <strong>2–4 business hours</strong>. In case of sudden deterioration or life-threatening distress, I will transport Luna directly to emergency care.
+            </label>
+</div>
+<!-- Actions -->
+<div class="flex items-center justify-between pt-space-md border-t border-surface-container">
+<button class="inline-flex items-center gap-2 text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg px-space-md py-2.5 rounded-full transition-all" onclick="goToStep(5)" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+              Edit Details
+            </button>
+<button class="inline-flex items-center gap-2 bg-primary text-on-primary hover:bg-primary-container font-label-lg text-label-lg px-space-xl py-3.5 rounded-full transition-all shadow-lg hover:shadow-xl" id="submitBtn" onclick="submitAppointmentRequest()" type="button">
+<span class="material-symbols-outlined text-[20px]">send</span>
+              Submit Appointment Request (Demo)
+            </button>
+</div>
+</section>
+<!-- ============================================== -->
+<!-- SUCCESS CONFIRMATION MODAL / PANEL (SUBMISSION STATE) -->
+<!-- ============================================== -->
+<section class="hidden bg-surface-container-lowest rounded-DEFAULT p-space-lg sm:p-space-xl shadow-xl flex flex-col gap-space-lg animate-fade-in" id="submissionSuccessPanel">
+<div class="flex flex-col items-center text-center p-space-lg bg-surface-container-low rounded-2xl relative overflow-hidden">
+<div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mb-space-sm shadow-sm">
+<span class="material-symbols-outlined text-[36px]">verified</span>
+</div>
+<span class="font-label-sm text-label-sm bg-primary/10 text-primary px-3 py-1 rounded-full font-bold uppercase tracking-wider mb-2">Demo Request Logged</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Appointment Request Received!</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-lg mt-1">
+              Your intake information for <strong>Luna</strong> has been successfully formatted and logged to the Pine Valley triage desk simulation queue.
+            </p>
+<div class="inline-flex items-center gap-2 bg-surface-container-lowest px-4 py-2 rounded-xl mt-4 font-label-md text-label-md shadow-sm">
+<span class="text-outline">Reference Tracking Code:</span>
+<strong class="font-bold text-primary font-mono text-[14px]">DEMO-APT-2026-0042</strong>
+</div>
+</div>
+<!-- What Happens Next Timeline -->
+<div class="flex flex-col gap-3">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">What happens next?</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm">
+<div class="p-4 rounded-2xl bg-surface-container-low flex flex-col gap-1.5">
+<div class="flex items-center gap-2 text-primary font-semibold font-label-md text-label-md">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center text-xs">1</span>
+<span>Triage Screen</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pine Valley certified veterinary nurse reviews Luna’s symptom report and duration history.</p>
+</div>
+<div class="p-4 rounded-2xl bg-surface-container-low flex flex-col gap-1.5">
+<div class="flex items-center gap-2 text-primary font-semibold font-label-md text-label-md">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center text-xs">2</span>
+<span>Direct SMS Confirmation</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">You receive an SMS confirmation for Tuesday @ 9:30 AM within 2–4 business hours.</p>
+</div>
+<div class="p-4 rounded-2xl bg-surface-container-low flex flex-col gap-1.5">
+<div class="flex items-center gap-2 text-primary font-semibold font-label-md text-label-md">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center text-xs">3</span>
+<span>Calm Exam Prep</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Feliway towel covering prepared for carrier drop-off upon arrival in Hood River.</p>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-wrap items-center justify-between gap-space-md pt-space-md border-t border-surface-container">
+<button class="inline-flex items-center gap-2 bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md px-space-md py-2.5 rounded-full transition-all" onclick="window.print()" type="button">
+<span class="material-symbols-outlined text-[18px]">print</span>
+              Print Summary Receipt
+            </button>
+<div class="flex items-center gap-2">
+<button class="inline-flex items-center gap-2 bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md px-space-md py-2.5 rounded-full transition-all" onclick="resetDemoFlow()" type="button">
+                New Request Simulation
+              </button>
+<a class="inline-flex items-center gap-2 bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md px-space-lg py-2.5 rounded-full transition-all shadow-md" href="#">
+<span class="material-symbols-outlined text-[18px]">home</span>
+                Return to Clinic Hub
+              </a>
+</div>
+</div>
+</section>
+</div>
+<!-- Contextual Sidebar: Clinic Information & Triage Direct Guide (4 Columns) -->
+<aside class="lg:col-span-4 flex flex-col gap-space-md">
+<!-- Practice Highlights Card -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Sanctuary Profile</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded-full">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span> Verified Safe
+            </span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[26px]">pets</span>
+</div>
+<div>
+<h4 class="font-title-lg text-title-lg text-on-surface">Dr. Melissa Aris, DVM</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Medical Director • 14 yrs Feline Care</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-3 rounded-2xl flex flex-col gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center justify-between">
+<span class="flex items-center gap-1 text-on-surface"><span class="material-symbols-outlined text-[16px] text-primary">schedule</span> Regular Hours:</span>
+<span class="font-semibold text-on-surface">8:00 AM – 6:30 PM</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="flex items-center gap-1 text-on-surface"><span class="material-symbols-outlined text-[16px] text-primary">sound_detection_dog_barking</span> Canine Patients:</span>
+<span class="text-secondary font-medium">Strictly Feline Only</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="flex items-center gap-1 text-on-surface"><span class="material-symbols-outlined text-[16px] text-primary">call</span> Emergency Tel:</span>
+<span class="font-bold text-on-surface">(541) 555-0192</span>
+</div>
+</div>
+<div class="flex flex-col gap-2 pt-2 border-t border-surface-container">
+<span class="font-label-md text-label-md font-bold text-on-surface">Clinic Amenities:</span>
+<ul class="flex flex-col gap-1.5 font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[16px]">check</span> Separate Feline Cat Trees in Exam Suites
+              </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[16px]">check</span> Low-Stress Synthetic Pheromone Diffusers
+              </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[16px]">check</span> Digital Ultrasound &amp; In-house Blood Chemistry
+              </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[16px]">check</span> Direct Curbside Patient Intake Available
+              </li>
+</ul>
+</div>
+</div>
+<!-- Location & Map Preview Card -->
+<div class="bg-surface-container-lowest rounded-DEFAULT p-space-lg shadow-sm flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm text-outline uppercase font-bold tracking-wider">Facility Location</span>
+<div class="w-full h-44 rounded-2xl bg-surface-container-high bg-cover bg-center overflow-hidden relative shadow-inner" data-location="Pine Valley Feline Sanctuary, 1048 Orchard Rd, Hood River, OR 97031" style="">
+<div class="absolute inset-0 bg-primary/5 flex items-center justify-center">
+<span class="bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1.5 rounded-full font-label-sm text-label-sm text-primary font-bold shadow-md flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">pin_drop</span> Hood River Orchard District
+              </span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Free reserved cat-carrier parking stalls directly adjacent to the west clinic ramp.
+          </p>
+</div>
+<!-- Quick Emergency Redirection -->
+<div class="bg-error-container/40 p-space-md rounded-DEFAULT flex flex-col gap-2 border border-error/15">
+<div class="flex items-center gap-2 text-error font-bold font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">medical_services</span>
+            After-Hours Emergency Hospital
+          </div>
+<p class="font-body-sm text-body-sm text-on-error-container leading-relaxed">
+            For critical respiratory, toxin, or urinary blockages past 6:30 PM, transfer immediately to:
+          </p>
+<div class="bg-surface-container-lowest p-2.5 rounded-xl font-label-sm text-label-sm text-on-surface">
+<strong>Columbia Gorge Pet Emergency Hospital</strong><br/>
+            Cascade Ave, Hood River • 24/7 Open • (541) 555-0911
+          </div>
+</div>
+</aside>
+</div>
+</div>
+</div>
+<!-- Step Navigation and Interactive Logic -->
+<script>
+  let currentStep = 1;
+
+  function goToStep(step) {
+    if (step < 1 || step > 6) return;
+    currentStep = step;
+
+    // Hide all step panels
+    document.querySelectorAll('.step-panel').forEach(panel => {
+      panel.classList.add('hidden');
+    });
+
+    // Show target step panel
+    const targetPanel = document.getElementById(`step${step}-panel`);
+    if (targetPanel) {
+      targetPanel.classList.remove('hidden');
+    }
+
+    // Hide success panel if navigating steps
+    const successPanel = document.getElementById('submissionSuccessPanel');
+    if (successPanel) successPanel.classList.add('hidden');
+
+    // Update stepper visual markers
+    document.querySelectorAll('.step-btn').forEach(btn => {
+      const btnStep = parseInt(btn.getAttribute('data-step'), 10);
+      const badge = btn.querySelector('.step-badge');
+      const sub = btn.querySelector('.step-sub');
+      const name = btn.querySelector('.step-name');
+
+      if (btnStep === step) {
+        btn.classList.remove('opacity-70');
+        badge.className = 'step-badge w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center font-title-lg text-title-lg shadow-sm transition-all';
+        sub.className = 'step-sub text-[11px] uppercase tracking-wider font-semibold text-primary';
+        name.className = 'step-name font-label-lg text-label-lg text-on-surface font-bold';
+      } else if (btnStep < step) {
+        btn.classList.remove('opacity-70');
+        badge.className = 'step-badge w-9 h-9 rounded-full bg-primary/20 text-primary flex items-center justify-center font-title-lg text-title-lg transition-all';
+        sub.className = 'step-sub text-[11px] uppercase tracking-wider font-semibold text-primary';
+        name.className = 'step-name font-label-lg text-label-lg text-on-surface font-medium';
+      } else {
+        btn.classList.add('opacity-70');
+        badge.className = 'step-badge w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-title-lg text-title-lg transition-all';
+        sub.className = 'step-sub text-[11px] uppercase tracking-wider font-semibold text-outline';
+        name.className = 'step-name font-label-lg text-label-lg text-on-surface-variant font-medium';
+      }
+    });
+
+    // Update review step content if moving to review
+    if (step === 6) {
+      updateReviewData();
+    }
+
+    // Scroll slightly up for mobile fluidity
+    window.scrollTo({ top: 180, behavior: 'smooth' });
+  }
+
+  function handlePetSelect(radio) {
+    document.querySelectorAll('.pet-card').forEach(card => {
+      card.classList.remove('ring-2', 'ring-primary', 'bg-surface-container-low', 'shadow-md');
+      card.classList.add('bg-surface-container-lowest');
+    });
+    const parent = radio.closest('.pet-card');
+    if (parent) {
+      parent.classList.remove('bg-surface-container-lowest');
+      parent.classList.add('ring-2', 'ring-primary', 'bg-surface-container-low', 'shadow-md');
+    }
+  }
+
+  function selectReason(reasonId, element) {
+    document.querySelectorAll('.reason-card').forEach(c => {
+      c.classList.remove('active', 'ring-2', 'ring-primary', 'bg-primary/10');
+      c.classList.add('bg-surface-container-low');
+      const title = c.querySelector('span.font-headline-sm');
+      if (title) title.className = 'font-headline-sm text-[16px] text-on-surface font-semibold';
+    });
+    element.classList.remove('bg-surface-container-low');
+    element.classList.add('active', 'ring-2', 'ring-primary', 'bg-primary/10');
+    const title = element.querySelector('span.font-headline-sm');
+    if (title) title.className = 'font-headline-sm text-[16px] text-primary font-bold';
+  }
+
+  function toggleChip(chip) {
+    chip.classList.toggle('active');
+    chip.classList.toggle('bg-primary');
+    chip.classList.toggle('text-on-primary');
+    chip.classList.toggle('bg-surface-container-low');
+    chip.classList.toggle('text-on-surface');
+
+    const icon = chip.querySelector('.material-symbols-outlined');
+    if (icon) {
+      if (chip.classList.contains('active')) {
+        icon.textContent = 'check';
+        icon.classList.remove('text-outline');
+      } else {
+        icon.textContent = 'add';
+        icon.classList.add('text-outline');
+      }
+    }
+  }
+
+  function selectDuration(btn, label) {
+    document.querySelectorAll('.duration-btn').forEach(b => {
+      b.className = 'duration-btn py-2 px-3 rounded-xl bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center hover:bg-surface-container';
+    });
+    btn.className = 'duration-btn active py-2 px-3 rounded-xl bg-primary text-on-primary font-label-sm text-label-sm text-center font-bold shadow-sm';
+  }
+
+  function selectDate(btn, dateString) {
+    document.querySelectorAll('.date-chip').forEach(b => {
+      b.className = 'date-chip flex flex-col items-center p-3 rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all';
+      const day = b.querySelector('.font-headline-md');
+      if (day) day.className = 'font-headline-md text-headline-md text-on-surface font-bold';
+    });
+    btn.className = 'date-chip active ring-2 ring-primary bg-primary text-on-primary flex flex-col items-center p-3 rounded-2xl transition-all shadow-sm';
+    const day = btn.querySelector('.font-headline-md');
+    if (day) day.className = 'font-headline-md text-headline-md text-on-primary font-bold';
+  }
+
+  function selectWindow(btn, windowLabel) {
+    document.querySelectorAll('.window-btn').forEach(b => {
+      b.className = 'window-btn bg-surface-container-low text-on-surface hover:bg-surface-container p-3 rounded-2xl flex items-center justify-between text-left';
+    });
+    btn.className = 'window-btn active bg-primary text-on-primary p-3 rounded-2xl flex items-center justify-between text-left';
+  }
+
+  function selectSlot(btn, slotInfo) {
+    document.querySelectorAll('.slot-card').forEach(b => {
+      b.className = 'slot-card bg-surface-container-low hover:bg-surface-container p-3 rounded-2xl text-left transition-all';
+    });
+    btn.className = 'slot-card active ring-2 ring-primary bg-primary/10 p-3 rounded-2xl text-left transition-all';
+  }
+
+  function updateReviewData() {
+    const selectedPet = document.querySelector('input[name="selectedPet"]:checked')?.value || 'Luna';
+    const desc = document.getElementById('reasonDescription')?.value || 'Digestive bile vomiting and reduced appetite.';
+    const notesElem = document.getElementById('reviewNotes');
+    if (notesElem) notesElem.textContent = `"${desc}"`;
+
+    const ownerName = document.getElementById('ownerName')?.value || 'Sarah Jenkins';
+    const ownerPhone = document.getElementById('ownerPhone')?.value || '(541) 555-0184';
+    const reviewContact = document.getElementById('reviewContact');
+    if (reviewContact) reviewContact.textContent = `${ownerName} • ${ownerPhone}`;
+  }
+
+  function submitAppointmentRequest() {
+    // Hide all step panels
+    document.querySelectorAll('.step-panel').forEach(panel => {
+      panel.classList.add('hidden');
+    });
+
+    // Reveal submission success view
+    const successPanel = document.getElementById('submissionSuccessPanel');
+    if (successPanel) {
+      successPanel.classList.remove('hidden');
+    }
+
+    // Scroll to success notification
+    window.scrollTo({ top: 180, behavior: 'smooth' });
+  }
+
+  function resetDemoFlow() {
+    goToStep(1);
+  }
+</script></main><footer class="w-full bg-surface-container-lowest mt-auto shadow-[0_-1px_8px_rgba(32,47,70,0.04)]"><div class="max-w-[1280px] mx-auto px-gutter py-space-xl"><div class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-5 gap-space-xl mb-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><img alt="PawCare Logo" class="h-7 w-auto object-contain" src="../../assets/pawcare-logo.png"/><span class="font-title-lg text-title-lg text-on-surface tracking-tight">PawCare</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm mt-space-xs">A trustworthy, family-friendly veterinary discovery and digital pet health coordination platform connecting pet parents to certified caregivers.</p><div class="flex items-center gap-space-sm mt-space-sm"><span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-primary bg-surface-container px-space-sm py-1 rounded-full"><span class="material-symbols-outlined text-[14px]">verified</span> Licensed Registry</span><span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-tertiary bg-tertiary-fixed/30 px-space-sm py-1 rounded-full"><span class="material-symbols-outlined text-[14px]">emergency</span> 24/7 Triage Directory</span></div></div><div><h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-md">Discover Care</h4><ul class="flex flex-col gap-space-sm font-body-md text-body-md text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="pawcare-public-clinic-registry-search-page" href="#">Emergency Veterinary Care</a></li><li><a class="hover:text-primary transition-colors" data-path="pine-valley-feline-sanctuary-public-clinic-profile" href="#">Pine Valley Feline Sanctuary</a></li><li><a class="hover:text-primary transition-colors" data-path="appointment-request-pine-valley-feline-sanctuary" href="#">Book Consultation</a></li><li><a class="hover:text-primary transition-colors" data-path="pawcare-public-clinic-registry-search-page" href="#">Mobile &amp; Home Visits</a></li></ul></div><div><h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-md">Pet Ecosystem</h4><ul class="flex flex-col gap-space-sm font-body-md text-body-md text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="adopt-pet-matches" href="#">Adoption Centers</a></li><li><a class="hover:text-primary transition-colors" data-path="pet-health-vault" href="#">Digital Medical Vault</a></li><li><a class="hover:text-primary transition-colors" data-path="for-clinics-partner" href="#">Provider Verification</a></li><li><a class="hover:text-primary transition-colors" data-path="inspect-credentials-audit-chain" href="#">Credential Audit Chain</a></li></ul></div><div><h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-md">Legal &amp; Safety</h4><ul class="flex flex-col gap-space-sm font-body-md text-body-md text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">Privacy Statement</a></li><li><a class="hover:text-primary transition-colors" href="#">Terms of Practice</a></li><li><a class="hover:text-primary transition-colors" href="#">Medical Disclaimer</a></li><li><a class="hover:text-primary transition-colors" href="#">State Regulatory Board</a></li></ul></div></div><div class="bg-surface-container-low rounded-DEFAULT p-space-md mb-space-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-secondary text-[22px]">info</span><p class="font-body-sm text-body-sm text-on-surface-variant"><strong class="text-on-surface">Regulatory Demo Disclaimer:</strong> PawCare Directory is a public demonstration registry for authorized veterinary service providers. Listed facilities are indexed for discovery and informational screening purposes.</p></div><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider flex-shrink-0">Demo Build v2.4</span></div><div class="flex flex-col md:flex-row items-center justify-between gap-space-md pt-space-md"><p class="font-body-sm text-body-sm text-on-surface-variant">© 2024 PawCare Inc. All clinical credentials verified via state board registry integrations.</p><div class="flex items-center gap-space-lg font-label-sm text-label-sm text-on-surface-variant"><a class="hover:text-primary transition-colors" href="#">Accessibility</a><a class="hover:text-primary transition-colors" href="#">Trust &amp; Security</a><a class="hover:text-primary transition-colors" href="#">Directory Guidelines</a></div></div></div></footer></body></html>

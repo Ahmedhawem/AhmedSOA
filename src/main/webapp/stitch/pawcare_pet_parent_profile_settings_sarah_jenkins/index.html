@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+
+<html lang="en" data-pawcare-palette="deep"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><link rel="stylesheet" href="../../assets/pawcare-tailwind.css"/><link rel="stylesheet" href="../../assets/pawcare-tailwind-plugins.css"/><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Modern, friendly, and trustworthy vector-style logo for 'PawCare', a digital veterinary and pet-care platform. Combine a stylized paw print with a heart or subtle veterinary medical cross inside the main pad. Use Vibrant Teal (#087F8C) as the primary mark color, Coral (#FF6B6B) for the heart accent, and Midnight Navy (#202F46) for clean, rounded geometric typography. Clean white background, flat vector aesthetic, high contrast, no clutter.. Design context: - Primary color: #087f8c - Font: plusJakartaSans - Mode: light - Roundness: rounded-full . The logo should be visually consistent with these brand tokens." class="h-8 w-auto object-contain" src="../../assets/pawcare-logo.png"/><span class="font-title-lg text-title-lg text-primary tracking-tight">PawCare</span><span class="font-body-md text-body-md text-outline-variant">|</span><h1 class="font-headline-sm text-headline-sm text-on-surface line-clamp-1">Care</h1></div><div class="flex items-center gap-space-xs"><button aria-label="Notifications" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full pb-10">
+<!-- 1. PERSISTENT DEMO GOVERNANCE BANNER -->
+<div class="px-gutter pt-3 pb-2">
+<div class="bg-surface-container-high text-on-surface rounded-DEFAULT p-3.5 flex items-start gap-3 shadow-sm">
+<div class="w-7 h-7 rounded-full bg-primary/10 flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-primary text-[18px]">verified_user</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Demo Simulation</span>
+<span class="font-body-sm text-body-sm text-outline">•</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">DEMO-CLINIC-005</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-snug">
+          Fictional pet parent profile. No data transmitted. Pine Valley Feline Sanctuary • Simulated Date: Nov 20, 2026.
+        </p>
+</div>
+</div>
+</div>
+<!-- 2. PET PARENT PROFILE HEADER -->
+<div class="px-gutter py-4">
+<div class="bg-surface-container-lowest rounded-lg p-5 shadow-sm flex flex-col items-center text-center relative overflow-hidden">
+<!-- Decorative ambient teal glow -->
+<div class="absolute -top-12 -right-12 w-32 h-32 bg-primary/5 rounded-full pointer-events-none blur-2xl"></div>
+<!-- Avatar with friendly teal ring -->
+<div class="relative mb-3">
+<div class="w-24 h-24 rounded-full p-1 bg-gradient-to-tr from-primary to-primary-fixed-dim shadow-md">
+<img alt="Sarah Jenkins profile avatar" class="w-full h-full rounded-full object-cover bg-surface-container" data-alt="A warm, cheerful 30-year-old woman named Sarah Jenkins smiling in natural sunlight wearing a warm cream casual cardigan. High quality documentary portrait, soft focus background, veterinary friendly color palette with subtle teal tones, peaceful and compassionate expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADOGxxT71XWWK9lb_YqlGVXrM4cnGva0lihP3OPrToTgGlEXy5Jwl5K7jNtOMrKrOteCBS3UYM8k_AaqopFGBYjGHaTYG6oMFrDo3Cg5Mzo1MpqZhMGd_7TJJp-M3PRz6SzzkaXPc5JrcwMCeTyEAgpAmxoz46lKzAc8ae1UIE3C4-GexrDFvjmBQOtJ_ZAvQugYLhr57FQUix2P1JXKfeBPxXTVbfiGMOWgRusOg"/>
+</div>
+<div class="absolute bottom-0 right-0 w-7 h-7 rounded-full bg-primary flex items-center justify-center shadow text-on-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+</div>
+<!-- User Names & Badges -->
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary mb-2">
+<span class="material-symbols-outlined text-[14px]">format_image_left</span>
+<span class="font-label-sm text-label-sm font-semibold tracking-wide">VERIFIED GUARDIAN</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-0.5" id="parent-display-name">Sarah Jenkins</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-2" id="parent-display-email">sarah.jenkins.demo@pinevalleycare.org</p>
+<div class="flex items-center justify-center gap-2 text-outline text-center mb-4">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span class="font-body-sm text-body-sm">Member since Oct 2024 • Pine Valley Care</span>
+</div>
+<!-- Edit Profile Trigger Button -->
+<button class="w-full h-12 px-space-lg rounded-full bg-primary/10 hover:bg-primary/15 text-primary font-label-lg text-label-lg transition-all flex items-center justify-center gap-2 active:scale-[0.98]" id="open-edit-profile-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+<span>Edit Profile</span>
+</button>
+</div>
+</div>
+<!-- 3. "MY REGISTERED PETS" SECTION -->
+<div class="px-gutter pt-2 pb-4">
+<div class="flex items-center justify-between mb-3">
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface">Registered Pets</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">1 companion under clinical supervision</p>
+</div>
+<button class="h-9 px-3.5 rounded-full bg-surface-container-high hover:bg-surface-container text-primary font-label-md text-label-md flex items-center gap-1 transition-colors" onclick="showToast('Add Pet flow simulated in demo mode')" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>Add Pet</span>
+</button>
+</div>
+<!-- Luna's Pet Card -->
+<div class="bg-surface-container-lowest rounded-lg p-4 shadow-sm relative overflow-hidden">
+<div class="flex items-start gap-4">
+<div class="w-20 h-20 rounded-2xl overflow-hidden shrink-0 shadow-sm bg-surface-container">
+<img alt="Luna the Domestic Shorthair cat" class="w-full h-full object-cover" data-alt="Close up portrait of Luna, an adorable domestic shorthair tabby cat with bright luminous green eyes, sleek brown and grey patterned fur, calm posture on a cozy soft cream blanket. Professional warm photography, natural diffuse veterinary clinic lighting, sharp focus on whiskers and eyes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDet9rup8ll9ZyWbdLPhaK13PxfzPRlRgveobdDm_YH3BijL55UNz-FERIwb-3lCO0eXPMIAq8kfFr_P0WGrmFLBBGhu00v8WE1288Iy3bsHPlCGRirg2SGO7mNF_UWpq1dtstAirs6WLmtFvWtUHxMUla2QI3X6_lhikOepq54q-afH6Oqeiqf5vqi6Vh242RQ0jFo6ptbD-0AophfoWgcJVXn8SLbKEsO9STwUl4"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1 mb-0.5">
+<h4 class="font-title-lg text-title-lg text-on-surface truncate">Luna Jenkins</h4>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-sm text-label-sm font-semibold shrink-0">
+              Due Today
+            </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Domestic Shorthair • 4y 2m • 4.10 kg</p>
+<div class="flex items-center gap-1.5 mt-1.5 text-outline">
+<span class="material-symbols-outlined text-[14px]">local_hospital</span>
+<span class="font-label-sm text-label-sm truncate">Pine Valley • ID: DEMO-005</span>
+</div>
+</div>
+</div>
+<!-- Treatment Due Badge Bar -->
+<div class="mt-3.5 p-2.5 rounded-DEFAULT bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0">medication</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium truncate">Revolution Plus (Topical)</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold shrink-0">Nov 20</span>
+</div>
+<!-- View Pet Profile Action -->
+<div class="mt-3 pt-3 flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<span class="font-label-sm text-label-sm text-primary font-medium">Active Care Plan</span>
+</div>
+<button class="font-label-md text-label-md text-primary font-semibold flex items-center gap-1 hover:underline" onclick="showToast('Navigating to Luna’s Medical Chart...')" type="button">
+<span>View Pet Profile</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- 4. CARE & REMINDER PREFERENCES (INTERACTIVE PROTOTYPE CONTROLS) -->
+<div class="px-gutter pt-2 pb-4">
+<div class="mb-3">
+<h3 class="font-title-lg text-title-lg text-on-surface">Care &amp; Notification Preferences</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Configure automated clinic and medication reminders</p>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-4 shadow-sm space-y-4">
+<!-- Push Preventive Reminders Toggle -->
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-start gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center shrink-0 mt-0.5 text-primary">
+<span class="material-symbols-outlined text-[20px]">notifications_active</span>
+</div>
+<div>
+<h5 class="font-label-lg text-label-lg text-on-surface">Push Preventive Reminders</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">In-app alerts for scheduled treatments like Revolution Plus</p>
+</div>
+</div>
+<button aria-checked="true" class="toggle-switch relative inline-flex h-7 w-12 shrink-0 cursor-pointer rounded-full bg-primary p-0.5 transition-colors duration-200 ease-in-out focus:outline-none" data-toggle="preventive" role="switch" type="button">
+<span class="pointer-events-none inline-block h-6 w-6 translate-x-5 transform rounded-full bg-white shadow-md ring-0 transition duration-200 ease-in-out"></span>
+</button>
+</div>
+<div class="h-[1px] bg-surface-container"></div>
+<!-- Morning Medication Window Selector -->
+<div>
+<div class="flex items-center gap-3 mb-2.5">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+</div>
+<div>
+<h5 class="font-label-lg text-label-lg text-on-surface">Medication Morning Window</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Target reminder window for daily regimen</p>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2 pl-12">
+<button class="time-chip h-10 rounded-full font-label-md text-label-md bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors text-center" data-time="8:00 AM" type="button">
+            8:00 AM
+          </button>
+<button class="time-chip h-10 rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm text-center font-bold" data-time="9:00 AM" type="button">
+            9:00 AM
+          </button>
+<button class="time-chip h-10 rounded-full font-label-md text-label-md bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors text-center" data-time="12:00 PM" type="button">
+            12:00 PM
+          </button>
+</div>
+</div>
+<div class="h-[1px] bg-surface-container"></div>
+<!-- Tele-Consultation SMS Reminders Toggle -->
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-start gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center shrink-0 mt-0.5 text-primary">
+<span class="material-symbols-outlined text-[20px]">video_camera_front</span>
+</div>
+<div>
+<h5 class="font-label-lg text-label-lg text-on-surface">Tele-Consultation Alerts</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">Receive 48h check-in &amp; virtual triage reminders</p>
+</div>
+</div>
+<button aria-checked="true" class="toggle-switch relative inline-flex h-7 w-12 shrink-0 cursor-pointer rounded-full bg-primary p-0.5 transition-colors duration-200 ease-in-out focus:outline-none" data-toggle="teleconsult" role="switch" type="button">
+<span class="pointer-events-none inline-block h-6 w-6 translate-x-5 transform rounded-full bg-white shadow-md ring-0 transition duration-200 ease-in-out"></span>
+</button>
+</div>
+<div class="h-[1px] bg-surface-container"></div>
+<!-- Preferred Communication Channel Segmented Selector -->
+<div>
+<div class="flex items-center gap-3 mb-2.5">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[20px]">cell_tower</span>
+</div>
+<div>
+<h5 class="font-label-lg text-label-lg text-on-surface">Preferred Channel</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Primary delivery method for reminders</p>
+</div>
+</div>
+<div class="flex rounded-full bg-surface-container p-1 gap-1">
+<button class="channel-btn flex-1 py-2 text-center rounded-full font-label-md text-label-md bg-surface-container-lowest text-primary shadow-sm font-semibold transition-all" data-channel="App Push" type="button">
+            App Push
+          </button>
+<button class="channel-btn flex-1 py-2 text-center rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-channel="Email" type="button">
+            Email
+          </button>
+<button class="channel-btn flex-1 py-2 text-center rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" data-channel="SMS" type="button">
+            SMS
+          </button>
+</div>
+</div>
+<div class="h-[1px] bg-surface-container"></div>
+<!-- Veterinary Clinic Sync Status -->
+<div class="flex items-start gap-3">
+<div class="w-9 h-9 rounded-full bg-primary/10 flex items-center justify-center shrink-0 mt-0.5 text-primary">
+<span class="material-symbols-outlined text-[20px]">sync</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<h5 class="font-label-lg text-label-lg text-on-surface truncate">Veterinary Clinic Sync</h5>
+<span class="inline-flex items-center px-1.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-bold">LIVE</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Pine Valley Feline Sanctuary • Auto-receives SOAP summaries &amp; diagnostic results
+          </p>
+</div>
+</div>
+</div>
+</div>
+<!-- 5. ACCOUNT, PRIVACY & LOCALIZATION -->
+<div class="px-gutter pt-2 pb-4">
+<div class="mb-3">
+<h3 class="font-title-lg text-title-lg text-on-surface">Account &amp; Security</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Security policies, clinical data export &amp; support</p>
+</div>
+<div class="bg-surface-container-lowest rounded-lg divide-y divide-surface-container shadow-sm overflow-hidden">
+<!-- Language Picker Trigger -->
+<button class="w-full p-4 flex items-center justify-between text-left hover:bg-surface-container-low transition-colors" id="open-language-btn" type="button">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">language</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Language</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="selected-language-label">English (US)</p>
+</div>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="font-label-md text-label-md">Change</span>
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</div>
+</button>
+<!-- Biometric App Lock -->
+<div class="p-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">fingerprint</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Security &amp; Passcode</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Biometric Lock (FaceID / Fingerprint)</p>
+</div>
+</div>
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-semibold">
+          Active
+        </span>
+</div>
+<!-- Export Clinical Records -->
+<button class="w-full p-4 flex items-center justify-between text-left hover:bg-surface-container-low transition-colors" onclick="showToast('Exporting Luna Jenkins Clinical History (PDF)...')" type="button">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">download</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Data Privacy &amp; Clinical Records</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Export Owner-Reported History (JSON / PDF)</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">chevron_right</span>
+</button>
+<!-- Clinical Emergency Hotline -->
+<a class="w-full p-4 flex items-center justify-between text-left hover:bg-surface-container-low transition-colors" href="tel:5550192834">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Clinical Support &amp; Emergency</p>
+<p class="font-body-sm text-body-sm text-secondary font-medium">Pine Valley 24/7 Hotline: (555) 019-2834</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-[18px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- 6. DEMO SIGN OUT ACTION -->
+<div class="px-gutter pt-2 pb-6 flex flex-col items-center">
+<button class="w-full h-12 rounded-full bg-secondary-container/10 hover:bg-secondary-container/20 text-secondary font-label-lg text-label-lg font-semibold flex items-center justify-center gap-2 transition-all active:scale-[0.98]" onclick="showToast('Sign-Out is simulated in this sandbox preview.')" type="button">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span>Sign Out (Demo Session)</span>
+</button>
+<p class="font-body-sm text-body-sm text-outline mt-3 text-center">
+      PawCare Client v4.8.2 • Build 2026.11.20-pvfs
+    </p>
+</div>
+<!-- TOAST NOTIFICATION POPUP (Hidden by default) -->
+<div class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 w-[90%] max-w-sm bg-inverse-surface text-inverse-on-surface px-4 py-3 rounded-full shadow-lg flex items-center gap-3 opacity-0 pointer-events-none transition-all duration-300 transform translate-y-3" id="toast-notification">
+<span class="material-symbols-outlined text-primary-fixed-dim text-[20px]">info</span>
+<span class="font-body-sm text-body-sm flex-1 truncate" id="toast-message">Preference updated</span>
+</div>
+<!-- EDIT PROFILE MODAL / BOTTOM SHEET -->
+<div class="fixed inset-0 z-50 bg-black/40 backdrop-blur-sm hidden flex items-end justify-center" id="edit-profile-modal">
+<div class="bg-surface-container-lowest w-full max-w-md rounded-t-lg p-6 shadow-2xl flex flex-col max-h-[751px] overflow-y-auto">
+<div class="w-12 h-1.5 bg-surface-container-high rounded-full mx-auto mb-4"></div>
+<div class="flex items-center justify-between mb-4">
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Edit Pet Parent Profile</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Update contact &amp; emergency guardian details</p>
+</div>
+<button class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant" id="close-edit-modal-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<form class="space-y-4" id="edit-profile-form">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5">Full Name</label>
+<input class="w-full h-12 px-4 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary shadow-none" id="input-name" type="text" value="Sarah Jenkins"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5">Email Address</label>
+<input class="w-full h-12 px-4 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary shadow-none" id="input-email" type="email" value="sarah.jenkins.demo@pinevalleycare.org"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5">Phone Number</label>
+<input class="w-full h-12 px-4 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary shadow-none" id="input-phone" type="tel" value="(555) 438-9102"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5">Alternate Emergency Contact</label>
+<input class="w-full h-12 px-4 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary shadow-none" id="input-emergency" type="text" value="David Jenkins (Spouse) • (555) 438-9103"/>
+</div>
+<div class="pt-2 flex gap-3">
+<button class="flex-1 h-12 rounded-full bg-surface-container text-on-surface font-label-lg text-label-lg" id="cancel-edit-btn" type="button">
+            Cancel
+          </button>
+<button class="flex-1 h-12 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-sm hover:bg-primary-container" type="submit">
+            Save (Demo)
+          </button>
+</div>
+</form>
+</div>
+</div>
+<!-- LANGUAGE PICKER MODAL -->
+<div class="fixed inset-0 z-50 bg-black/40 backdrop-blur-sm hidden flex items-end justify-center" id="language-modal">
+<div class="bg-surface-container-lowest w-full max-w-md rounded-t-lg p-6 shadow-2xl flex flex-col">
+<div class="w-12 h-1.5 bg-surface-container-high rounded-full mx-auto mb-4"></div>
+<div class="flex items-center justify-between mb-4">
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Select Language</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Localizes clinical terms and reminder notices</p>
+</div>
+<button class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant" id="close-language-modal-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="space-y-2 mb-4">
+<button class="lang-option w-full p-3.5 rounded-DEFAULT flex items-center justify-between bg-primary/10 text-primary font-label-lg text-label-lg" data-lang="English (US)" type="button">
+<span>English (US)</span>
+<span class="material-symbols-outlined text-[20px]">check</span>
+</button>
+<button class="lang-option w-full p-3.5 rounded-DEFAULT flex items-center justify-between bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg" data-lang="Español (América Latina)" type="button">
+<span>Español (América Latina)</span>
+</button>
+<button class="lang-option w-full p-3.5 rounded-DEFAULT flex items-center justify-between bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg" data-lang="Français (Canada)" type="button">
+<span>Français (Canada)</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- INTERACTIVE SCRIPTS -->
+<script>
+  // Toast Helper
+  let toastTimer;
+  function showToast(message) {
+    const toast = document.getElementById('toast-notification');
+    const toastMsg = document.getElementById('toast-message');
+    if (!toast || !toastMsg) return;
+    
+    toastMsg.textContent = message;
+    toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-3');
+    toast.classList.add('opacity-100', 'translate-y-0');
+    
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      toast.classList.remove('opacity-100', 'translate-y-0');
+      toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-3');
+    }, 2800);
+  }
+
+  // Toggle Switches Interaction
+  document.querySelectorAll('.toggle-switch').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const isChecked = btn.getAttribute('aria-checked') === 'true';
+      const circle = btn.querySelector('span');
+      if (isChecked) {
+        btn.setAttribute('aria-checked', 'false');
+        btn.classList.remove('bg-primary');
+        btn.classList.add('bg-outline-variant');
+        circle.classList.remove('translate-x-5');
+        circle.classList.add('translate-x-0');
+        showToast('Preference disabled in local state');
+      } else {
+        btn.setAttribute('aria-checked', 'true');
+        btn.classList.remove('bg-outline-variant');
+        btn.classList.add('bg-primary');
+        circle.classList.remove('translate-x-0');
+        circle.classList.add('translate-x-5');
+        showToast('Preference enabled in local state');
+      }
+    });
+  });
+
+  // Morning Window Time Chips
+  document.querySelectorAll('.time-chip').forEach((chip) => {
+    chip.addEventListener('click', () => {
+      document.querySelectorAll('.time-chip').forEach((c) => {
+        c.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm', 'font-bold');
+        c.classList.add('bg-surface-container', 'text-on-surface');
+      });
+      chip.classList.add('bg-primary', 'text-on-primary', 'shadow-sm', 'font-bold');
+      chip.classList.remove('bg-surface-container', 'text-on-surface');
+      showToast('Medication morning window set to ' + chip.getAttribute('data-time'));
+    });
+  });
+
+  // Preferred Communication Channel Buttons
+  document.querySelectorAll('.channel-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.channel-btn').forEach((b) => {
+        b.classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-sm', 'font-semibold');
+        b.classList.add('text-on-surface-variant');
+      });
+      btn.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm', 'font-semibold');
+      btn.classList.remove('text-on-surface-variant');
+      showToast('Preferred channel set to ' + btn.getAttribute('data-channel'));
+    });
+  });
+
+  // Edit Profile Modal
+  const editModal = document.getElementById('edit-profile-modal');
+  const openEditBtn = document.getElementById('open-edit-profile-btn');
+  const closeEditBtn = document.getElementById('close-edit-modal-btn');
+  const cancelEditBtn = document.getElementById('cancel-edit-btn');
+  const editForm = document.getElementById('edit-profile-form');
+
+  if (openEditBtn && editModal) {
+    openEditBtn.addEventListener('click', () => editModal.classList.remove('hidden'));
+    closeEditBtn.addEventListener('click', () => editModal.classList.add('hidden'));
+    cancelEditBtn.addEventListener('click', () => editModal.classList.add('hidden'));
+  }
+
+  if (editForm) {
+    editForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const newName = document.getElementById('input-name').value.trim();
+      const newEmail = document.getElementById('input-email').value.trim();
+      if (newName) document.getElementById('parent-display-name').textContent = newName;
+      if (newEmail) document.getElementById('parent-display-email').textContent = newEmail;
+      editModal.classList.add('hidden');
+      showToast('Profile changes saved locally');
+    });
+  }
+
+  // Language Picker Modal
+  const langModal = document.getElementById('language-modal');
+  const openLangBtn = document.getElementById('open-language-btn');
+  const closeLangBtn = document.getElementById('close-language-modal-btn');
+  const langLabel = document.getElementById('selected-language-label');
+
+  if (openLangBtn && langModal) {
+    openLangBtn.addEventListener('click', () => langModal.classList.remove('hidden'));
+    closeLangBtn.addEventListener('click', () => langModal.classList.add('hidden'));
+  }
+
+  document.querySelectorAll('.lang-option').forEach((opt) => {
+    opt.addEventListener('click', () => {
+      const selected = opt.getAttribute('data-lang');
+      if (langLabel) langLabel.textContent = selected;
+      document.querySelectorAll('.lang-option').forEach((o) => {
+        o.classList.remove('bg-primary/10', 'text-primary');
+        o.classList.add('bg-surface-container-low', 'text-on-surface');
+        const check = o.querySelector('.material-symbols-outlined');
+        if (check) check.remove();
+      });
+      opt.classList.add('bg-primary/10', 'text-primary');
+      opt.classList.remove('bg-surface-container-low', 'text-on-surface');
+      opt.insertAdjacentHTML('beforeend', '<span class="material-symbols-outlined text-[20px]">check</span>');
+      langModal.classList.add('hidden');
+      showToast('Language updated to ' + selected);
+    });
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/80 backdrop-blur-xl shadow-[0_-1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-label-md"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[22px]">home</span><span class="font-label-sm text-label-sm">Home</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="care" href="#"><span class="material-symbols-outlined text-[22px]">medical_services</span><span class="font-label-sm text-label-sm">Care</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="meals" href="#"><span class="material-symbols-outlined text-[22px]">restaurant</span><span class="font-label-sm text-label-sm">Meals</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="records" href="#"><span class="material-symbols-outlined text-[22px]">folder_shared</span><span class="font-label-sm text-label-sm">Records</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-12 text-on-surface-variant hover:text-primary transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined text-[22px]">account_circle</span><span class="font-label-sm text-label-sm">Profile</span></a></div></nav></body></html>
